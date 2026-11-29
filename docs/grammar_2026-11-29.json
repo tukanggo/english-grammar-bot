@@ -1,0 +1,428 @@
+{
+  "date": "2026-11-29",
+  "target_audience": "Primary & Secondary School (Ages 9-17)",
+  "topic": "中小学核心语法：非谓语动词全通关（to do / doing / done）",
+  "teaching_notes": "1.【核心概念】：非谓语动词就像动词的“变身卡”。在一句话中，只能有一个真正的“核心大队长”（谓语动词）。如果还想加入其他动词，它们就必须变身为动名词（doing）、不定式（to do）或分词（done），去担任名词、形容词或副词的角色。\n2.【口诀与公式】：\n- 常用结构公式：\n  ① To do（不定式）：表“目的”与“将要发生”（未来态）。\n  ② Doing（动名词/现在分词）：表“习惯/兴趣/进行”与“主动关联”。\n  ③ Done（过去分词）：表“被动/已经完成”（被动态）。\n- 记忆口诀：“一句不容二谓语，非谓变身来助力；To do 表将来与目的，Doing 表正在与兴趣，Done 表被动与过去。”\n3.【避坑指南】：\n① 介词后必加 doing（例如：look forward to doing 中的 to 是介词，千万别接原形！）；\n② 动词含义大变身（如 stop to do 是停下来去干另一件事，stop doing 是停止正在做的事）；\n③ 分词状语找主语（分词做状语时，必须看句子的主语是主动做该动作用 -ing，还是被动接受该动作用 -ed）。\n4.【经典例句】：\n- I want to visit the Great Wall next holiday.（我想下个假期去游览长城。——将来/目的）\n- She enjoys listening to music after dinner.（她喜欢饭后听音乐。——习惯/兴趣）\n- The lost cat found by Tom yesterday is very cute.（昨天被汤姆找到的流浪猫很可爱。——被动/完成）",
+  "questions": [
+    {
+      "id": 1,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "My sister wants _____ a sweet cake for Mum's birthday.",
+      "options": {
+        "A": "make",
+        "B": "making",
+        "C": "to make",
+        "D": "made"
+      },
+      "answer": "C",
+      "explanation": "考查固定搭配 want to do sth.（想要做某事），不定式 to make 作宾语。"
+    },
+    {
+      "id": 2,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Tim enjoys _____ basketball with his classmates after school.",
+      "options": {
+        "A": "play",
+        "B": "playing",
+        "C": "to play",
+        "D": "played"
+      },
+      "answer": "B",
+      "explanation": "考查固定搭配 enjoy doing sth.（喜欢/享受做某事），后接动名词 playing 作宾语。"
+    },
+    {
+      "id": 3,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Look! It is raining heavily outside. Don't forget _____ your umbrella.",
+      "options": {
+        "A": "to take",
+        "B": "taking",
+        "C": "take",
+        "D": "took"
+      },
+      "answer": "A",
+      "explanation": "forget to do sth. 表示“忘记要做某事（还没做）”；forget doing sth. 表示“忘记做过某事（已做过）”。提醒带伞是去带，用 to take。"
+    },
+    {
+      "id": 4,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Lucy is very good at _____ pictures. She won the first prize yesterday.",
+      "options": {
+        "A": "draw",
+        "B": "draws",
+        "C": "drawing",
+        "D": "to draw"
+      },
+      "answer": "C",
+      "explanation": "考查介词后接动名词。be good at 中的 at 是介词，后接动词-ing 形式 drawing。"
+    },
+    {
+      "id": 5,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "You look very tired. You need _____ a good rest.",
+      "options": {
+        "A": "take",
+        "B": "to take",
+        "C": "taking",
+        "D": "took"
+      },
+      "answer": "B",
+      "explanation": "考查 need to do sth.（需要做某事），主语是人，表示有必要去执行后面的动作。"
+    },
+    {
+      "id": 6,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The baby is sleeping. Please stop _____ so much noise.",
+      "options": {
+        "A": "make",
+        "B": "making",
+        "C": "to make",
+        "D": "made"
+      },
+      "answer": "B",
+      "explanation": "stop doing sth. 表示“停止正在做的事情”；stop to do sth. 表示“停下来去干另一件事”。此处指停止制造噪音，故用 making。"
+    },
+    {
+      "id": 7,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Thank you for _____ me with my English homework.",
+      "options": {
+        "A": "help",
+        "B": "helping",
+        "C": "to help",
+        "D": "helped"
+      },
+      "answer": "B",
+      "explanation": "考查固定句型 Thank you for doing sth.（感谢你做了某事），介词 for 后面接动名词 helping。"
+    },
+    {
+      "id": 8,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "We decided _____ to the ocean park this coming weekend.",
+      "options": {
+        "A": "go",
+        "B": "to go",
+        "C": "going",
+        "D": "went"
+      },
+      "answer": "B",
+      "explanation": "考查固定搭配 decide to do sth.（决定做某事），用动词不定式作宾语。"
+    },
+    {
+      "id": 9,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "I hope _____ a doctor when I grow up.",
+      "options": {
+        "A": "to become",
+        "B": "becoming",
+        "C": "become",
+        "D": "became"
+      },
+      "answer": "A",
+      "explanation": "考查固定搭配 hope to do sth.（希望做某事）。注意：hope 不能直接跟 hope sb. to do，但可接 to do。答案为 to become。"
+    },
+    {
+      "id": 10,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The children spent two hours _____ computer games yesterday afternoon.",
+      "options": {
+        "A": "play",
+        "B": "to play",
+        "C": "playing",
+        "D": "played"
+      },
+      "answer": "C",
+      "explanation": "考查结构 spend time (in) doing sth.（花费时间做某事），后接动名词 playing。"
+    },
+    {
+      "id": 11,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "My family plans _____ Beijing during the summer holiday.",
+      "options": {
+        "A": "visit",
+        "B": "to visit",
+        "C": "visiting",
+        "D": "visited"
+      },
+      "answer": "B",
+      "explanation": "考查固定搭配 plan to do sth.（计划做某事），使用动词不定式 to visit。"
+    },
+    {
+      "id": 12,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Have you finished _____ your homework yet, Peter?",
+      "options": {
+        "A": "write",
+        "B": "writing",
+        "C": "to write",
+        "D": "written"
+      },
+      "answer": "B",
+      "explanation": "考查固定搭配 finish doing sth.（完成做某事），用动名词 writing 作宾语。"
+    },
+    {
+      "id": 13,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Excuse me, can you tell me how _____ to the nearest railway station?",
+      "options": {
+        "A": "get",
+        "B": "to get",
+        "C": "getting",
+        "D": "got"
+      },
+      "answer": "B",
+      "explanation": "考查“疑问词 + 动词不定式”结构（how to get）作动词 tell 的直接宾语。"
+    },
+    {
+      "id": 14,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "It kept _____ all night, so the streets were very wet this morning.",
+      "options": {
+        "A": "rain",
+        "B": "to rain",
+        "C": "raining",
+        "D": "rained"
+      },
+      "answer": "C",
+      "explanation": "考查 keep doing sth.（持续/不断做某事），用动名词 raining 作宾语。"
+    },
+    {
+      "id": 15,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Our teacher made us _____ the classroom clean before we left.",
+      "options": {
+        "A": "keep",
+        "B": "to keep",
+        "C": "keeping",
+        "D": "kept"
+      },
+      "answer": "A",
+      "explanation": "考查使役动词 make 的用法：make sb. do sth.（让某人做某事），此处接不带 to 的动词原形 keep。"
+    },
+    {
+      "id": 16,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "We are all looking forward to _____ your email as soon as possible.",
+      "options": {
+        "A": "receive",
+        "B": "receiving",
+        "C": "to receive",
+        "D": "received"
+      },
+      "answer": "B",
+      "explanation": "考查常考易错点：look forward to 中的 to 是介词，后面必须接动名词形式 receiving。"
+    },
+    {
+      "id": 17,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "I regret _____ you that your job application has not been successful.",
+      "options": {
+        "A": "to inform",
+        "B": "informing",
+        "C": "inform",
+        "D": "informed"
+      },
+      "answer": "A",
+      "explanation": "regret to do sth. 意为“遗憾地通知/告知某事（即将说出坏消息）”；regret doing sth. 意为“后悔做过某事”。此处是正式通知坏消息，故选 to inform。"
+    },
+    {
+      "id": 18,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "I clearly remember _____ the door when I left the office, but now it is wide open!",
+      "options": {
+        "A": "locking",
+        "B": "to lock",
+        "C": "lock",
+        "D": "locked"
+      },
+      "answer": "A",
+      "explanation": "remember doing sth. 意为“记得做过某事（动作已发生）”；remember to do 意为“记得要做某事（还没做）”。根据句意“离开时锁过了”，应选 locking。"
+    },
+    {
+      "id": 19,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The young girl _____ under the big tree is waiting for her parents.",
+      "options": {
+        "A": "stand",
+        "B": "standing",
+        "C": "stood",
+        "D": "to stand"
+      },
+      "answer": "B",
+      "explanation": "考查现在分词作后置定语。girl 与 stand 之间是主动关系且动作正在进行，因此用现在分词 standing 修饰 girl。"
+    },
+    {
+      "id": 20,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The bridge _____ by the engineers last month has now opened to traffic.",
+      "options": {
+        "A": "build",
+        "B": "building",
+        "C": "built",
+        "D": "to build"
+      },
+      "answer": "C",
+      "explanation": "考查过去分词作后置定语。bridge 与 build 之间是被动关系且动作发生在过去，因此用过去分词 built 作定语。"
+    },
+    {
+      "id": 21,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "_____ the good news, the students jumped with excitement.",
+      "options": {
+        "A": "Hear",
+        "B": "Hearing",
+        "C": "Heard",
+        "D": "To hear"
+      },
+      "answer": "B",
+      "explanation": "考查分词作状语。句子的逻辑主语是 the students，与 hear 之间是主动关系，故用现在分词 Hearing 作时间/原因状语。"
+    },
+    {
+      "id": 22,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "_____ from the top of the hill, the modern city looks extremely beautiful.",
+      "options": {
+        "A": "Seeing",
+        "B": "Seen",
+        "C": "To see",
+        "D": "See"
+      },
+      "answer": "B",
+      "explanation": "考查过去分词作状语。句子的逻辑主语是 the modern city，与 see 之间是被动关系（城市被看），因此用过去分词 Seen。"
+    },
+    {
+      "id": 23,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "With all the tasks _____, he was finally able to relax and enjoy the weekend.",
+      "options": {
+        "A": "finishing",
+        "B": "finished",
+        "C": "to finish",
+        "D": "finish"
+      },
+      "answer": "B",
+      "explanation": "考查 with 的复合结构（with + 宾语 + 宾补）。tasks 与 finish 之间是被动且已完成关系，故选用过去分词 finished。"
+    },
+    {
+      "id": 24,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "My grandfather is used to _____ a walk in the garden after dinner every evening.",
+      "options": {
+        "A": "take",
+        "B": "taking",
+        "C": "took",
+        "D": "taken"
+      },
+      "answer": "B",
+      "explanation": "考查易混淆短语：be used to doing sth. 表示“习惯于做某事”（to 为介词，后接动名词 taking）；而 used to do 表示“过去常常做某事”。"
+    },
+    {
+      "id": 25,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The manager had his assistant _____ all the sales reports before the meeting.",
+      "options": {
+        "A": "check",
+        "B": "checking",
+        "C": "checked",
+        "D": "to check"
+      },
+      "answer": "A",
+      "explanation": "考查使役动词 have 的用法：have sb. do sth.（让/叫某人做某事），宾补用省去 to 的动词不定式原形 check。"
+    },
+    {
+      "id": 26,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "It is very generous of him _____ such a large sum of money to the hospital.",
+      "options": {
+        "A": "donate",
+        "B": "donating",
+        "C": "to donate",
+        "D": "donated"
+      },
+      "answer": "C",
+      "explanation": "考查句型 It is + adj. + of sb. to do sth.。形容词 generous 描述人的品质，真正的主语是用动词不定式 to donate。"
+    },
+    {
+      "id": 27,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The physics problem is too difficult for the students _____ in five minutes.",
+      "options": {
+        "A": "solve",
+        "B": "to solve",
+        "C": "solving",
+        "D": "solved"
+      },
+      "answer": "B",
+      "explanation": "考查 too... for sb. to do... 结构（太……以至于某人不能做……），应用不定式 to solve。"
+    },
+    {
+      "id": 28,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "He rushed all the way to the airport, only _____ that his flight had been cancelled.",
+      "options": {
+        "A": "find",
+        "B": "finding",
+        "C": "to find",
+        "D": "found"
+      },
+      "answer": "C",
+      "explanation": "考查“only + to do”作结果状语，表示意想不到、出乎意料或令人遗憾的结果（结果却发现……）。"
+    },
+    {
+      "id": 29,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "_____ all his homework, Tom went out to play football with his friends.",
+      "options": {
+        "A": "Finish",
+        "B": "Finishing",
+        "C": "Having finished",
+        "D": "Finished"
+      },
+      "answer": "C",
+      "explanation": "考查现在分词的完成式（Having done）。finish 这个动作发生在主句谓语动词 went out 之前，且与主语 Tom 是主动关系，故选 Having finished。"
+    },
+    {
+      "id": 30,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "To avoid _____ by the rain, you had better take a raincoat with you.",
+      "options": {
+        "A": "catching",
+        "B": "being caught",
+        "C": "to be caught",
+        "D": "caught"
+      },
+      "answer": "B",
+      "explanation": "考查 avoid 后接动名词作宾语（avoid doing），同时你与 catch（淋雨）之间是被动关系，所以需用动名词的被动形式 being caught。"
+    }
+  ]
+}
