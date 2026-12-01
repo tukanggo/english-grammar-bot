@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-01",
+  "target_audience": "Primary & Secondary School (Ages 9-17)",
+  "topic": "情态动词全景突破 (Modal Verbs: From Basic Rules to Advanced Deductions)",
+  "teaching_notes": "1. 【核心概念】：情态动词就像说话者的“语气与情绪助推器”！它们本身不能单独作谓语，必须和小伙伴“动词原形”手拉手，用来表示能力、许可、义务、推测或说话人的态度语气。\n\n2. 【语法公式与口诀】：\n- 基本公式：主语 + 情态动词 + 动词原形（Base Form）\n- 对过去的推测：情态动词 + have + 过去分词（done）\n- 记忆口诀：“情态动词性格怪，后接原形不加 s；变否定、提疑问，自己出马不用助（动词）。”\n\n3. 【中小学生易错点】：\n① 乱加 to 或乱改形式：误写成 can to do 或 must plays（情态动词后必须用动词原形，ought to, have to 除外）。\n② mustn't 与 needn't 混淆：mustn't 表示“绝对禁止”，而 needn't 表示“不必”。回答 Must I...? 时，否定用 No, you needn't.\n③ 过去推测误用一般过去时：对过去的肯定推测应用 must have done，对过去的遗憾责备用 should have done。\n\n4. 【经典例句】：\n① She can speak three languages fluently.（她能流利地说三门语言。——表示能力）\n② You mustn't feed the animals in the zoo.（你绝对不能在动物园喂动物。——表示禁止）\n③ Look at the wet ground! It must have rained last night.（看这湿漉漉的地面！昨晚肯定下雨了。——对过去的肯定推测）",
+  "questions": [
+    {
+      "id": 1,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Look! Tim ___ swim across the big pool very fast.",
+      "options": {
+        "A": "can",
+        "B": "must to",
+        "C": "cans",
+        "D": "is can"
+      },
+      "answer": "A",
+      "explanation": "本题考查情态动词表示“能力”的基础用法。can 后面接动词原形 swim，人称变化时 can 无需加 -s，也不能跟 to。"
+    },
+    {
+      "id": 2,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "— ___ I borrow your red marker, please?\n— Sure, here you are.",
+      "options": {
+        "A": "Must",
+        "B": "May",
+        "C": "Should",
+        "D": "Would to"
+      },
+      "answer": "B",
+      "explanation": "本题考查表示“请求许可”的表达。May I...? 意为“我可以……吗？”，用于礼貌地征求同意。"
+    },
+    {
+      "id": 3,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "As primary school students, we ___ listen to our teachers carefully in class.",
+      "options": {
+        "A": "can",
+        "B": "might",
+        "C": "must",
+        "D": "could"
+      },
+      "answer": "C",
+      "explanation": "本题考查情态动词 must 表示“必须、应当”的义务责任。课堂上认真听讲是学生必须遵守的规定。"
+    },
+    {
+      "id": 4,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "You ___ run in the slippery hallway. You might fall down!",
+      "options": {
+        "A": "needn't",
+        "B": "can",
+        "C": "may",
+        "D": "mustn't"
+      },
+      "answer": "D",
+      "explanation": "本题考查 mustn't 表示“绝对禁止/不能”。在湿滑的走廊奔跑危险，因此用 mustn't 表达禁止。"
+    },
+    {
+      "id": 5,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "You look very tired today. You ___ go to bed earlier tonight.",
+      "options": {
+        "A": "should",
+        "B": "must to",
+        "C": "couldn't",
+        "D": "may not"
+      },
+      "answer": "A",
+      "explanation": "本题考查 should 表示“应该”，用于提出善意的建议。"
+    },
+    {
+      "id": 6,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Tomorrow is Sunday, so we ___ get up at six o'clock in the morning.",
+      "options": {
+        "A": "mustn't",
+        "B": "don't have to",
+        "C": "can't",
+        "D": "shouldn't"
+      },
+      "answer": "B",
+      "explanation": "本题考查 don't have to 表示“不必/不需要”。周日不需要早起，故选 don't have to。"
+    },
+    {
+      "id": 7,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "When my grandfather was seven years old, he ___ already play the chess very well.",
+      "options": {
+        "A": "can",
+        "B": "must",
+        "C": "could",
+        "D": "may"
+      },
+      "answer": "C",
+      "explanation": "本题考查 could 表示过去具有的能力。句中有时间状语 When my grandfather was seven years old，需用 can 的过去式 could。"
+    },
+    {
+      "id": 8,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "___ you please open the door for me? My hands are full.",
+      "options": {
+        "A": "Must",
+        "B": "Need",
+        "C": "Should",
+        "D": "Could"
+      },
+      "answer": "D",
+      "explanation": "本题考查 Could you please...? 结构，表示极其礼貌地请求他人协助。"
+    },
+    {
+      "id": 9,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Every student must ___ their school uniform on Mondays.",
+      "options": {
+        "A": "wear",
+        "B": "wears",
+        "C": "wearing",
+        "D": "to wear"
+      },
+      "answer": "A",
+      "explanation": "本题考查易错点：情态动词（must）后面必须跟动词原形（wear），不能跟第三人称单数、动名词或不定式。"
+    },
+    {
+      "id": 10,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Take an umbrella with you. It ___ rain later in the afternoon.",
+      "options": {
+        "A": "must",
+        "B": "might",
+        "C": "need",
+        "D": "should to"
+      },
+      "answer": "B",
+      "explanation": "本题考查 might 表示“可能”（可能性较低的推测）。带伞是因为午后“可能会”下雨。"
+    },
+    {
+      "id": 11,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "— Must I hand in my English assignment right now?\n— No, you ___.",
+      "options": {
+        "A": "mustn't",
+        "B": "can't",
+        "C": "needn't",
+        "D": "shouldn't"
+      },
+      "answer": "C",
+      "explanation": "本题考查中考重点句型。Must I...? 的否定回答必须用 No, you needn't. 或 No, you don't have to.，表示“不必”，而不能用 mustn't（绝对禁止）。"
+    },
+    {
+      "id": 12,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "My little sister is only four, but she can ___ a small bicycle.",
+      "options": {
+        "A": "rode",
+        "B": "riding",
+        "C": "rides",
+        "D": "ride"
+      },
+      "answer": "D",
+      "explanation": "本题考查情态动词 can 后面必须接动词原形 ride。"
+    },
+    {
+      "id": 13,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Listen! Someone is playing the piano beautifully upstairs. It ___ be Lily, as she practices every day.",
+      "options": {
+        "A": "must",
+        "B": "can't",
+        "C": "needn't",
+        "D": "shall"
+      },
+      "answer": "A",
+      "explanation": "本题考查 must be 表示对当前情况“极为肯定的推测”（一定是……）。根据后文 she practices every day 可知推测很肯定。"
+    },
+    {
+      "id": 14,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The lights in his house are all off. He ___ be at home right now.",
+      "options": {
+        "A": "mustn't",
+        "B": "can't",
+        "C": "shouldn't",
+        "D": "wouldn't"
+      },
+      "answer": "B",
+      "explanation": "本题考查 can't be 表示对当前情况“否定的推测”（不可能……）。灯都熄灭了，所以他“不可能”在家。"
+    },
+    {
+      "id": 15,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Yesterday I missed the bus, so I ___ walk all the way to school.",
+      "options": {
+        "A": "must",
+        "B": "can",
+        "C": "had to",
+        "D": "may"
+      },
+      "answer": "C",
+      "explanation": "本题考查 have to 的过去时 had to。must 没有过去式，在表达过去“不得不做某事”时必须用 had to。"
+    },
+    {
+      "id": 16,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The streets are completely flooded this morning. It ___ rained heavily during the night.",
+      "options": {
+        "A": "should have",
+        "B": "must have",
+        "C": "can have",
+        "D": "need have"
+      },
+      "answer": "B",
+      "explanation": "本题考查“must + have + past participle”，表示对过去事实的高度肯定推测（过去一定做过/发生过某事）。"
+    },
+    {
+      "id": 17,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "You failed the final exam again. You ___ listened to your teacher's advice.",
+      "options": {
+        "A": "can have",
+        "B": "must have",
+        "C": "should have",
+        "D": "might have"
+      },
+      "answer": "C",
+      "explanation": "本题考查“should + have + past participle”，表示“本应该做某事却未做”，带有责备或后悔语气。"
+    },
+    {
+      "id": 18,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Jack was with me in the library all afternoon yesterday, so he ___ broken the classroom window.",
+      "options": {
+        "A": "mustn't have",
+        "B": "needn't have",
+        "C": "shouldn't have",
+        "D": "couldn't have"
+      },
+      "answer": "D",
+      "explanation": "本题考查“couldn't / can't + have + past participle”，表示对过去发生的动作进行有把握的否定推测（过去不可能做过某事）。"
+    },
+    {
+      "id": 19,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "I ___ bought so much food for the party. Half of it was left untouched.",
+      "options": {
+        "A": "needn't have",
+        "B": "mustn't have",
+        "C": "can't have",
+        "D": "wouldn't have"
+      },
+      "answer": "A",
+      "explanation": "本题考查“needn't + have + past participle”，表示“过去本不需要做某事，但实际已经做了”。"
+    },
+    {
+      "id": 20,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The little girl dare not ___ in front of such a large audience.",
+      "options": {
+        "A": "speaking",
+        "B": "speak",
+        "C": "to speak",
+        "D": "spoke"
+      },
+      "answer": "B",
+      "explanation": "本题考查 dare 作情态动词的用法。dare not 后面直接加动词原形 speak。"
+    },
+    {
+      "id": 21,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Why ___ you always interrupt me when I am speaking? It is very rude!",
+      "options": {
+        "A": "can",
+        "B": "may",
+        "C": "must",
+        "D": "should"
+      },
+      "answer": "C",
+      "explanation": "本题考查 must 表示“偏偏 / 硬要”的高阶特殊用法。表达说话人对对方偏偏在不合适时机做某事的厌烦与不满情绪。"
+    },
+    {
+      "id": 22,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "— Where is my wallet? I can't find it anywhere.\n— You ___ left it in the taxi, but I'm not entirely sure.",
+      "options": {
+        "A": "must have",
+        "B": "should have",
+        "C": "would have",
+        "D": "might have"
+      },
+      "answer": "D",
+      "explanation": "本题考查“might + have + past participle”，表示对过去可能性较低的不确定推测（当时有可能把钱包丢在出租车里了）。"
+    },
+    {
+      "id": 23,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "According to the official schedule, the express train ___ arrive at Platform 3 in five minutes.",
+      "options": {
+        "A": "ought to",
+        "B": "need",
+        "C": "dare to",
+        "D": "had to"
+      },
+      "answer": "A",
+      "explanation": "本题考查 ought to 表示“按计划/理应”。ought 与 to 连用（ought to do），相当于 should，表示按推理或规定应当发生的事。"
+    },
+    {
+      "id": 24,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "You were so careless! You ___ hurt yourself badly when you jumped off the wall.",
+      "options": {
+        "A": "must have",
+        "B": "could have",
+        "C": "should have",
+        "D": "needn't have"
+      },
+      "answer": "B",
+      "explanation": "本题考查“could + have + past participle”，表示过去本有可能发生某危险结果但幸好未发生（你当时差点就受重伤了）。"
+    },
+    {
+      "id": 25,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Since the weather is terrible and the movie tickets are sold out, we ___ as well return home.",
+      "options": {
+        "A": "would",
+        "B": "should",
+        "C": "might",
+        "D": "must"
+      },
+      "answer": "C",
+      "explanation": "本题考查情态动词固定搭配“might as well do / may as well do”，意为“倒不如/不妨做某事”。"
+    },
+    {
+      "id": 26,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "According to the safety regulations, passengers ___ not leave their luggage unattended.",
+      "options": {
+        "A": "can",
+        "B": "might",
+        "C": "would",
+        "D": "shall"
+      },
+      "answer": "D",
+      "explanation": "本题考查 shall 在法律条款、官方规则告示中用于第三人称，表示强制的“规定/必须/命令”。"
+    },
+    {
+      "id": 27,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Although the fire broke out suddenly and spread fast, all the residents ___ escape safely.",
+      "options": {
+        "A": "were able to",
+        "B": "could",
+        "C": "must",
+        "D": "might"
+      },
+      "answer": "A",
+      "explanation": "本题考查 could 与 was/were able to 的高阶辨析：could 表示过去的一般能力，而 was/were able to 强调在特定的过去具体困难情境中成功做成了某事（克服困难逃生）。"
+    },
+    {
+      "id": 28,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "She doesn't dare ___ her real thoughts to her demanding supervisor.",
+      "options": {
+        "A": "express",
+        "B": "to express",
+        "C": "expressing",
+        "D": "expressed"
+      },
+      "answer": "B",
+      "explanation": "本题考查 dare 作实义动词（行为动词）的用法。由于前有助动词 doesn't，此处 dare 为实义动词，后接带 to 的不定式 to express（doesn't dare to do）。"
+    },
+    {
+      "id": 29,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "When we lived in the countryside, my father ___ often sit under the big oak tree and read books.",
+      "options": {
+        "A": "should",
+        "B": "must",
+        "C": "would",
+        "D": "need"
+      },
+      "answer": "C",
+      "explanation": "本题考查 would 表示“过去常常 / 过去的习惯性动作”。"
+    },
+    {
+      "id": 30,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "— Where are my car keys?\n— How ___ I know? You always lose your things!",
+      "options": {
+        "A": "can't",
+        "B": "must",
+        "C": "might",
+        "D": "should"
+      },
+      "answer": "D",
+      "explanation": "本题考查 should 在特殊疑问句中表示惊讶、不解或反感语气。“How should I know?” 是高频考纲修辞表达，意为“我怎么会知道？”"
+    }
+  ]
+}
