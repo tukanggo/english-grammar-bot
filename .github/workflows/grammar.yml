@@ -1,15 +1,14 @@
-name: 每天自动生成小学 4-5 年级英语语法
+name: 每天自动生成英语语法题
 
 on:
   schedule:
-    - cron: '0 20 * * *' # 每天 UTC 22:00 (北京时间早上 6:00 / 适应夏令时或标准时调整)
-  workflow_dispatch: # 允许你随时在网页上点击按钮手动运行
+    - cron: '17 22 * * *'   # UTC 22:17 = 新加坡/北京时间 06:17（避开整点，减少排队）
+  workflow_dispatch:         # 可在网页上手动运行
 
 jobs:
   run-grammar-bot:
     runs-on: ubuntu-latest
-    
-    # 赋予工作流写入并提交代码回仓库的权限
+    timeout-minutes: 15
     permissions:
       contents: write
 
@@ -23,22 +22,25 @@ jobs:
           python-version: '3.11'
 
       - name: 3. 安装依赖库
-        run: |
-          python -m pip install --upgrade pip
-          pip install google-genai
+        run: pip install google-genai pandas openpyxl
 
       - name: 4. 运行语法生成脚本
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python grammar_generator.py
 
-      - name: 5. 自动将最新题目、历史归档及索引推送到仓库
+      - name: 5. 提交并推送（即使生成失败，也会保存运行记录）
+        if: always()
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          
-          # 拉取最新代码，防止因多端改动产生冲突
-          git pull origin main || true
-          
-          git add docs/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "🤖 Auto-update daily grammar quiz JSON and index [skip ci]" && git push)
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for d in docs exports logs; do
+            if [ -e "$d" ]; then git add "$d"; fi
+          done
+          if git diff --staged --quiet; then
+            echo "没有变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "Auto-update daily grammar quiz [skip ci]"
+          git pull --rebase origin main
+          git push
