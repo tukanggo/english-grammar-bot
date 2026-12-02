@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "状语从句全景突破 (Adverbial Clauses: Time, Cause, Condition, Concession & Result)",
-  "teaching_notes": "1. 【核心概念】：状语从句就像是给主句加上的“背景说明书”。如果主句是电影画面（如：小明在跑步），状语从句就是背景信息——说明动作发生的“时间（When）、原因（Why）、条件（If）或让步（Although）”。\n2. 【语法公式与口诀】：\n  - 公式：主句 + 连词 (when/because/if/although/so...) + 状语从句。\n  - 口诀：“主将从现”记心头（条件/时间状语从句中，主句用一般将来时，从句用一般现在时）；“because不与so同框，although绝不和but成双”！\n3. 【中小学生易错点】：\n  - 错误1：混淆 because/so 或 although/but，在同一个句子中同时使用两个连词（如：Because it rained, so I stayed home. ✕）。\n  - 错误2：在 if 或 when 引导的状语从句中误用 will（如：If it will rain tomorrow, I'll stay home. ✕）。\n  - 错误3：混淆 so...that（修饰形容词/副词）与 such...that（修饰名词）。\n4. 【经典例句】：\n  - [小学] If it is sunny tomorrow, we will go to the park. (如果明天天气晴朗，我们将去公园。)\n  - [初中] Although he was very tired, he kept on working hard. (虽然他非常累，但他依然坚持努力工作。)\n  - [高中] Hardly had the concert started when the power went out. (音乐会刚开始，供电就中断了。)",
+  "topic": "形容词与副词的比较级与最高级全景通关 (Comparatives & Superlatives)",
+  "teaching_notes": "1. 【核心概念】：比较级和最高级就像是英语里的“身高测量仪”和“颁奖台”。当两个人或物品PK时，使用“比较级”（更……）；当三个或三个以上一起大比拼选出冠军时，使用“最高级”（最……）。\n2. 【语法公式与口诀】：\n   ① 两者相比用比较级（-er / more），三者以上用最高级（-est / most，且最高级前要加 👑the）！\n   ② 原级同等比较：“as + 原级 + as”（和……一样）；否定句用“not as/so + 原级 + as”。\n   ③ 高阶黄金句型：“the + 比较级..., the + 比较级...” （越……就越……）。\n3. 【中小学生易错点】：\n   ① 滥用“双重比较”：错写 *more taller* 或 *most highest*（记住：加了-er/est就不能再加more/most）。\n   ② 遗漏最高级前的 the：错写 *He is fastest boy.*（在形容词最高级前必须保留 the）。\n   ③ 比较对象不对等：错写 *My hands are bigger than Tom.*（人不能和手比，应为 *than Tom's* 或 *than those of Tom*）。\n4. 【经典例句】：\n   ① Tom is taller than his brother. (汤姆比他的哥哥高。)\n   ② She is as tall as her mother. (她和她妈妈一样高。)\n   ③ The more you read, the smarter you will be. (你读的书越多，你就越聪明。)",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Tom didn't go to school yesterday ______ he had a high fever.",
+      "question": "Sam is _____ than his elder brother.",
       "options": {
-        "A": "because",
-        "B": "so",
-        "C": "but",
-        "D": "although"
+        "A": "taller",
+        "B": "tall",
+        "C": "tallest",
+        "D": "more taller"
       },
       "answer": "A",
-      "explanation": "考查原因状语从句。句意：汤姆昨天没有去上学，因为他发高烧了。because 引导原因状语从句，表达后面是前面的原因。"
+      "explanation": "两者进行比较，且含有标志词 than，形容词 tall 需用比较级 taller。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Please remember to wash your hands ______ you eat your lunch.",
+      "question": "The weather was bad yesterday, but today it is even _____.",
       "options": {
-        "A": "so",
-        "B": "before",
-        "C": "because",
-        "D": "although"
+        "A": "badder",
+        "B": "worst",
+        "C": "worse",
+        "D": "more bad"
       },
-      "answer": "B",
-      "explanation": "考查时间状语从句。句意：吃午饭前请记得洗手。before 表示“在……之前”。"
+      "answer": "C",
+      "explanation": "bad 的比较级是不规则变化 worse；even 用于修饰比较级，表示“甚至更坏”。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "We will have a outdoor party ______ it doesn't rain tomorrow.",
+      "question": "Lily can run as _____ as her classmate Lucy.",
       "options": {
-        "A": "so",
-        "B": "but",
-        "C": "if",
-        "D": "before"
+        "A": "faster",
+        "B": "fast",
+        "C": "fastest",
+        "D": "more fast"
       },
-      "answer": "C",
-      "explanation": "考查条件状语从句。句意：如果明天不下雨，我们将举办户外派对。if 表示“如果”，引导条件状语从句。"
+      "answer": "B",
+      "explanation": "固定句型“as + 原级 + as”，意为“和……一样”，故使用副词原形 fast。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Turn off the water tap ______ you finish washing your face.",
+      "question": "Jupiter is the _____ planet in our solar system.",
       "options": {
-        "A": "so",
-        "B": "because",
-        "C": "although",
-        "D": "after"
+        "A": "large",
+        "B": "larger",
+        "C": "more large",
+        "D": "largest"
       },
       "answer": "D",
-      "explanation": "考查时间状语从句。句意：洗完脸之后，请关掉水龙头。after 表示“在……之后”。"
+      "explanation": "在整个太阳系所有行星中进行比较（三者以上），且前面有冠词 the，需用最高级 largest。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "______ my grandfather is over 70 years old, he still plays basketball every weekend.",
+      "question": "This maths problem is _____ than the one we did yesterday.",
       "options": {
-        "A": "Although",
-        "B": "Because",
-        "C": "So",
-        "D": "When"
+        "A": "more difficult",
+        "B": "difficult",
+        "C": "most difficult",
+        "D": "difficulter"
       },
       "answer": "A",
-      "explanation": "考查让步状语从句。句意：虽然我爷爷70多岁了，但他每个周末依然打篮球。Although 表示“虽然，尽管”，注意不能与 but 连用。"
+      "explanation": "difficult 是多音节形容词，比较级在词前加 more，即 more difficult。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Please stay in the classroom ______ the rain stops.",
+      "question": "An elephant is much _____ than a rabbit.",
       "options": {
-        "A": "because",
-        "B": "until",
-        "C": "so",
-        "D": "but"
+        "A": "heavy",
+        "B": "heavier",
+        "C": "heaviest",
+        "D": "more heavy"
       },
       "answer": "B",
-      "explanation": "考查时间状语从句。句意：请呆在教室里直到雨停。until 表示“直到……为止”。"
+      "explanation": "heavy 的比较级变 y 为 i 再加 -er，即 heavier。much 可修饰比较级表示“重得多”。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The road was very slippery, ______ the driver slowed down the car.",
+      "question": "Who is the _____ famous singer in your school?",
       "options": {
-        "A": "because",
-        "B": "if",
-        "C": "so",
-        "D": "although"
+        "A": "more",
+        "B": "much",
+        "C": "most",
+        "D": "many"
       },
       "answer": "C",
-      "explanation": "考查结果连词/状语从句。句意：路面非常湿滑，所以司机放慢了车速。so 表示“所以”，引导结果。"
+      "explanation": "“the + most + 形容词原级”构成多音节形容词最高级，意为“最著名的”。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "If it ______ fine tomorrow, our family will go hiking in the mountains.",
+      "question": "This apple pie tastes _____ than the one I bought last week.",
       "options": {
-        "A": "is going to be",
-        "B": "will be",
-        "C": "was",
-        "D": "is"
+        "A": "good",
+        "B": "best",
+        "C": "well",
+        "D": "better"
       },
       "answer": "D",
-      "explanation": "考查条件状语从句的“主将从现”原则。主句 will go 表示将来，if 引导的从句要用一般现在时 is。"
+      "explanation": "good 的比较级是不规则变化 better。句意为：这个苹果派比我上周买的味道更好。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Please send me a message as soon as you ______ at the train station.",
+      "question": "Shanghai is one of the _____ cities in China.",
       "options": {
-        "A": "arrive",
-        "B": "arrived",
-        "C": "will arrive",
-        "D": "arriving"
+        "A": "biggest",
+        "B": "bigger",
+        "C": "big",
+        "D": "more big"
       },
       "answer": "A",
-      "explanation": "考查时间状语从句。as soon as 引导的时间状语从句遵循“主将从现”（祈使句视为将来语气），从句用一般现在时 arrive。"
+      "explanation": "考查固定句型“one of the + 最高级 + 复数名词”，表示“最……的……之一”。big 的最高级双写 g 加 -est。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Lucy was late for school this morning ______ her alarm clock didn't go off.",
+      "question": "This plastic toy car is less _____ than that electronic train.",
       "options": {
-        "A": "so",
-        "B": "because",
-        "C": "if",
-        "D": "before"
+        "A": "expensively",
+        "B": "expensive",
+        "C": "more expensive",
+        "D": "most expensive"
       },
       "answer": "B",
-      "explanation": "考查原因状语从句。句意：露西今天早晨迟到了，因为她的闹钟没有响。because 引导原因状语从句。"
+      "explanation": "“less + 形容词原级 + than”表示“不如……，不及……”，less 后面直接接形容词原形 expensive。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "You shouldn't cross the street ______ the traffic light turns green.",
+      "question": "Which river is _____, the Amazon or the Nile?",
       "options": {
-        "A": "if",
-        "B": "because",
-        "C": "until",
-        "D": "so"
+        "A": "long",
+        "B": "longest",
+        "C": "longer",
+        "D": "the longest"
       },
       "answer": "C",
-      "explanation": "考查时间状语从句。not... until... 意为“直到……才……”。句意：直到交通灯变绿，你才应该过马路。"
+      "explanation": "题目在亚马逊河与尼罗河两者之间选择比较，故用比较级 longer。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "What were you doing ______ the teacher came into the classroom?",
+      "question": "Tom is not as _____ at playing basketball as Peter.",
       "options": {
-        "A": "so",
-        "B": "because",
-        "C": "although",
-        "D": "when"
+        "A": "good",
+        "B": "better",
+        "C": "best",
+        "D": "well"
       },
-      "answer": "D",
-      "explanation": "考查时间状语从句。句意：老师进教室的时候你在做什么？when 引导短暂动作的时间状语从句。"
+      "answer": "A",
+      "explanation": "否定同级比较“not as/so + 形容词原级 + as”，空格处需填原级形容词 good。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "My teacher speaks very clearly ______ all of us can understand the lesson.",
+      "question": "Of all the students in our class, Sarah reads the _____.",
       "options": {
-        "A": "so that",
-        "B": "because",
-        "C": "although",
-        "D": "until"
+        "A": "fast",
+        "B": "faster",
+        "C": "more fast",
+        "D": "fastest"
       },
-      "answer": "A",
-      "explanation": "考查目的状语从句。so that 意为“以便；为了”，引导目的状语从句。"
+      "answer": "D",
+      "explanation": "介词短语 Of all the students... 提示在全班所有学生（三者以上）范围中比较，需用最高级 fastest。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "You will fail the exam ______ you study harder from now on.",
+      "question": "I feel a little _____ today than I did yesterday.",
       "options": {
-        "A": "if",
-        "B": "unless",
-        "C": "because",
-        "D": "so"
+        "A": "well",
+        "B": "good",
+        "C": "better",
+        "D": "best"
       },
-      "answer": "B",
-      "explanation": "考查条件状语从句。unless 意为“除非，如果不”，相当于 if... not。句意：除非你从现在开始更努力学习，否则你考试会不及格。"
+      "answer": "C",
+      "explanation": "a little 用于修饰比较级，表示“……一点点”。指身体感觉“好一些”用比较级 better。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "We stayed inside the tent ______ it was raining heavily outside.",
+      "question": "As spring approaches, the days are getting _____.",
       "options": {
-        "A": "so",
-        "B": "before",
-        "C": "while",
-        "D": "until"
+        "A": "long and long",
+        "B": "longer and longer",
+        "C": "more long and long",
+        "D": "the longest and longest"
       },
-      "answer": "C",
-      "explanation": "考查时间状语从句。while 引导从句时，从句谓语动词多为延续性动作（如过去进行时was raining），表示“在……期间/当……的时候”。"
+      "answer": "B",
+      "explanation": "“比较级 + and + 比较级”表示“越来越……”，long 的比较级连用为 longer and longer。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The documentary about space exploration was ______ inspiring ______ all the students watched it attentively.",
+      "question": "The _____ you practice speaking English, the _____ fluent you will become.",
       "options": {
-        "A": "such; that",
-        "B": "too; to",
-        "C": "so; as",
-        "D": "so; that"
+        "A": "many; more",
+        "B": "much; most",
+        "C": "more; more",
+        "D": "most; more"
       },
-      "answer": "D",
-      "explanation": "考查结果状语从句。so + 形容词 (inspiring) + that 引导结果状语从句，意为“如此……以至于……”。such 后面需跟名词。"
+      "answer": "C",
+      "explanation": "考查高级句型“The + 比较级..., the + 比较级...”（越……就越……）。故前后均使用 more。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "You won't be able to achieve your goals ______ you make a practical plan and stick to it.",
+      "question": "The climate of Kunming is much milder than _____ of Beijing.",
       "options": {
-        "A": "unless",
-        "B": "as long as",
-        "C": "so that",
-        "D": "even if"
+        "A": "that",
+        "B": "those",
+        "C": "it",
+        "D": "one"
       },
       "answer": "A",
-      "explanation": "考查否定条件状语从句。unless 意为“除非；如果不”（= if you do not）。句意：除非你制定切实可行的计划并坚持下去，否则你无法实现目标。"
+      "explanation": "比较对象必须对等。为避免重复不可数名词 climate，须用代词 that 替代。“the climate of Beijing”用“that of Beijing”。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "______ the severe weather conditions and flight delays, the rescue team reached the disaster zone in time.",
+      "question": "The movie was _____ entertaining than I had expected; in fact, it was totally boring.",
       "options": {
-        "A": "Although",
-        "B": "Despite",
-        "C": "Though",
-        "D": "Even though"
+        "A": "no less",
+        "B": "not less",
+        "C": "much more",
+        "D": "no more"
       },
-      "answer": "B",
-      "explanation": "考查让步状语与介词区分。although / though / even though 后接完整句子（从句）；despite 是介词，后接名词短语 (the severe weather conditions...)。"
+      "answer": "D",
+      "explanation": "“no more ... than ...”意为“和……一样不/仅仅”，带有否定贬义意味，符合后半句“完全很无聊”的情境。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "You can borrow my laptop for your presentation ______ you handle it with great care.",
+      "question": "This new electronic gadget is superior _____ the older model in processing speed.",
       "options": {
-        "A": "even if",
-        "B": "in case",
-        "C": "as long as",
-        "D": "so that"
+        "A": "than",
+        "B": "to",
+        "C": "from",
+        "D": "against"
       },
-      "answer": "C",
-      "explanation": "考查条件状语从句。as long as 意为“只要”，引导条件状语从句。句意：只要你非常小心使用，你可以借我的电脑做演讲。"
+      "answer": "B",
+      "explanation": "含有比较意义的形容词 superior（优于）、inferior（劣于）、senior（年长于）等与介词 to 搭配，不能用 than。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The stranger talked about the ancient city ______ he had lived there all his life, but actually he had never visited it.",
+      "question": "The newly built suspension bridge is three times _____ than the old one.",
       "options": {
-        "A": "is",
-        "B": "has been",
-        "C": "will be",
-        "D": "as if"
+        "A": "longer",
+        "B": "as long",
+        "C": "longest",
+        "D": "the length"
       },
-      "answer": "D",
-      "explanation": "考查方式状语从句。as if / as though 意为“仿佛，好像”，引导方式状语从句（此处后接虚拟语气或与事实相反的描述）。句中填 as if 引导从句。"
+      "answer": "A",
+      "explanation": "倍数表达法公式之一：“倍数 + 比较级 + than”。故选择 longer。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "______ hard the problem seems to be, we must try our best to work it out before the deadline.",
+      "question": "He is not so much lazy _____ lacking in self-confidence.",
       "options": {
-        "A": "However",
-        "B": "Whatever",
-        "C": "Whenever",
-        "D": "Wherever"
+        "A": "than",
+        "B": "than he is",
+        "C": "as",
+        "D": "like"
       },
-      "answer": "A",
-      "explanation": "考查让步状语从句。However + 形容词/副词 + 主语 + 谓语，相当于 no matter how。句意：无论这个问题看起来多么困难，我们都必须在截止日期前尽力解决。"
+      "answer": "C",
+      "explanation": "固定句型“not so much A as B”，意为“与其说是A，不如说是B”。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Hardly ______ at the bus stop when the school bus arrived.",
+      "question": "Mount Everest is higher than _____ mountain in Asia.",
       "options": {
-        "A": "he had arrived",
-        "B": "had he arrived",
-        "C": "he arrived",
-        "D": "did he arrive"
+        "A": "any",
+        "B": "any other",
+        "C": "all the",
+        "D": "other"
       },
       "answer": "B",
-      "explanation": "考查时间状语从句中的倒装句型。Hardly had + 主语 + done ... when + 主语 + did（一……就……）。否定副词 hardly 置于句首，主句须用部分倒装。"
+      "explanation": "珠穆朗玛峰属于亚洲内的山峰，同一范围内比较须排除自身，使用“比较级 + than any other + 单数名词”。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "______ you get used to speaking English in public, ______ confident you will become.",
+      "question": "Of the two candidates interviewed this morning, Mr. Harrison is _____ suitable one.",
       "options": {
-        "A": "More; more",
-        "B": "The most; the most",
-        "C": "The more; the more",
-        "D": "Much; much"
+        "A": "more",
+        "B": "the most",
+        "C": "most",
+        "D": "the more"
       },
-      "answer": "C",
-      "explanation": "考查比较状语从句固定句型。“The + 比较级..., the + 比较级...”表示“越……，就越……”。句意：你越习惯在公众场合说英语，你就越会变得自信。"
+      "answer": "D",
+      "explanation": "特指两者中“较……的那一个”，结构为“the + 比较级 + of the two”，故选 the more。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Please leave your key with the receptionist ______ you return to the hotel late tonight.",
+      "question": "She prefers working in a peaceful library to _____ video games in the noisy dorm.",
       "options": {
-        "A": "so that",
-        "B": "as long as",
-        "C": "even though",
-        "D": "in case"
+        "A": "playing",
+        "B": "play",
+        "C": "played",
+        "D": "be playing"
       },
-      "answer": "D",
-      "explanation": "考查目的/预防状语从句。in case 意为“以防；万一”，引导表示预防的状语从句。句意：请把钥匙留给前台，以防你今晚很晚才回酒店。"
+      "answer": "A",
+      "explanation": "考查结构“prefer doing A to doing B”（相比做B更喜欢做A）。其中 to 是介词，后接动名词 playing。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "______ by the heartwarming speech delivered by the principal, the students clapped their hands enthusiastically.",
+      "question": "Jack is three years _____ than his youngest sister.",
       "options": {
-        "A": "Moved",
-        "B": "Moving",
-        "C": "To move",
-        "D": "Move"
+        "A": "elder",
+        "B": "old",
+        "C": "older",
+        "D": "eldest"
       },
-      "answer": "A",
-      "explanation": "考查状语从句的简化（分词作状语）。原句为：Because they were moved...，主语 the students 与 move 构成被动关系，因此省略主语和连词，用过去分词 Moved 开头。"
+      "answer": "C",
+      "explanation": "表示具体年龄相差数额时，差额数量放在比较级之前；且与 than 搭配表示年龄大用 older 而不用 elder。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "______ everyone is here and fully prepared, let's begin our discussion right now.",
+      "question": "When driving on foggy mountain roads, you can never be _____ careful.",
       "options": {
-        "A": "Although",
-        "B": "Since",
-        "C": "Unless",
-        "D": "So that"
+        "A": "so",
+        "B": "very",
+        "C": "enough",
+        "D": "too"
       },
-      "answer": "B",
-      "explanation": "考查原因状语从句。Since 表示“既然，鉴于”，引导大家都知道的既成事实作为原因。"
+      "answer": "D",
+      "explanation": "考查高级表达“cannot / can never ... too ...”，意为“再……也不过分 / 越……越好”。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "It was ______ a difficult task ______ none of us could finish it within two hours.",
+      "question": "The service at the resort was exceptional; it couldn't have been _____.",
       "options": {
-        "A": "so; that",
-        "B": "very; that",
-        "C": "such; that",
-        "D": "too; to"
+        "A": "good",
+        "B": "better",
+        "C": "best",
+        "D": "well"
       },
-      "answer": "C",
-      "explanation": "考查结果状语从句。such + a/an + 形容词 + 可数名词单数 + that 表示“如此……以至于……”。此处修饰 a difficult task，须用 such...that。"
+      "answer": "B",
+      "explanation": "否定词（couldn't）与比较级（better）连用表达最高级含义，意为“不可能更好了 / 已经达到了最好”。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "While ______ down the street, Sarah ran into her middle school teacher whom she hadn't seen for years.",
+      "question": "He doesn't earn _____ money as his brother, but he enjoys his work far more.",
       "options": {
-        "A": "walked",
-        "B": "walks",
-        "C": "is walking",
-        "D": "walking"
+        "A": "as much",
+        "B": "as many",
+        "C": "so many",
+        "D": "more"
       },
-      "answer": "D",
-      "explanation": "考查状语从句的省略。当时间状语从句主语与主句主语一致（Sarah），且包含 be 动词时，可省略“主语 + be 动词”。原句为 While she was walking... 省略后为 While walking..."
+      "answer": "A",
+      "explanation": "money 为不可数名词，同级比较修饰不可数名词数量用“as much + 不可数名词 + as”。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Some people prefer to spend their holidays traveling abroad, ______ others choose to stay at home and relax.",
+      "question": "Although he has shortcomings, I respect him all the _____ for his absolute honesty.",
       "options": {
-        "A": "while",
-        "B": "because",
-        "C": "unless",
-        "D": "as long as"
+        "A": "good",
+        "B": "best",
+        "C": "better",
+        "D": "well"
       },
-      "answer": "A",
-      "explanation": "考查对比状语从句。while 可作并列连词/对比状语连词，表示前后两者的对比，意为“而，然而”。"
+      "answer": "C",
+      "explanation": "考查固搭配“all the + 比较级 + for / because of...”，意为“正因为……而更加……”。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "No sooner ______ home than it began to rain heavily.",
+      "question": "No sooner had the team solved the technical problem _____ a new issue arose.",
       "options": {
-        "A": "he sat",
-        "B": "had he arrived",
-        "C": "he had arrived",
-        "D": "did he arrive"
+        "A": "when",
+        "B": "before",
+        "C": "that",
+        "D": "than"
       },
-      "answer": "B",
-      "explanation": "考查时间状语从句倒装句型。No sooner had + 主语 + done ... than + 主语 + did（一……就……）。否定词组 No sooner 位于句首，主句需要采用过去完成时的部分倒装形式 had he arrived。"
+      "answer": "D",
+      "explanation": "考查倒装固定句型“No sooner had ... than ...”（一……就……）。no sooner 对应比较级形式，后半句须接连词 than。"
     }
   ]
 }
