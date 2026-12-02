@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-02",
+  "target_audience": "Primary & Secondary School (Ages 9-17)",
+  "topic": "状语从句全景突破 (Adverbial Clauses: Time, Cause, Condition, Concession & Result)",
+  "teaching_notes": "1. 【核心概念】：状语从句就像是给主句加上的“背景说明书”。如果主句是电影画面（如：小明在跑步），状语从句就是背景信息——说明动作发生的“时间（When）、原因（Why）、条件（If）或让步（Although）”。\n2. 【语法公式与口诀】：\n  - 公式：主句 + 连词 (when/because/if/although/so...) + 状语从句。\n  - 口诀：“主将从现”记心头（条件/时间状语从句中，主句用一般将来时，从句用一般现在时）；“because不与so同框，although绝不和but成双”！\n3. 【中小学生易错点】：\n  - 错误1：混淆 because/so 或 although/but，在同一个句子中同时使用两个连词（如：Because it rained, so I stayed home. ✕）。\n  - 错误2：在 if 或 when 引导的状语从句中误用 will（如：If it will rain tomorrow, I'll stay home. ✕）。\n  - 错误3：混淆 so...that（修饰形容词/副词）与 such...that（修饰名词）。\n4. 【经典例句】：\n  - [小学] If it is sunny tomorrow, we will go to the park. (如果明天天气晴朗，我们将去公园。)\n  - [初中] Although he was very tired, he kept on working hard. (虽然他非常累，但他依然坚持努力工作。)\n  - [高中] Hardly had the concert started when the power went out. (音乐会刚开始，供电就中断了。)",
+  "questions": [
+    {
+      "id": 1,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Tom didn't go to school yesterday ______ he had a high fever.",
+      "options": {
+        "A": "because",
+        "B": "so",
+        "C": "but",
+        "D": "although"
+      },
+      "answer": "A",
+      "explanation": "考查原因状语从句。句意：汤姆昨天没有去上学，因为他发高烧了。because 引导原因状语从句，表达后面是前面的原因。"
+    },
+    {
+      "id": 2,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Please remember to wash your hands ______ you eat your lunch.",
+      "options": {
+        "A": "so",
+        "B": "before",
+        "C": "because",
+        "D": "although"
+      },
+      "answer": "B",
+      "explanation": "考查时间状语从句。句意：吃午饭前请记得洗手。before 表示“在……之前”。"
+    },
+    {
+      "id": 3,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "We will have a outdoor party ______ it doesn't rain tomorrow.",
+      "options": {
+        "A": "so",
+        "B": "but",
+        "C": "if",
+        "D": "before"
+      },
+      "answer": "C",
+      "explanation": "考查条件状语从句。句意：如果明天不下雨，我们将举办户外派对。if 表示“如果”，引导条件状语从句。"
+    },
+    {
+      "id": 4,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Turn off the water tap ______ you finish washing your face.",
+      "options": {
+        "A": "so",
+        "B": "because",
+        "C": "although",
+        "D": "after"
+      },
+      "answer": "D",
+      "explanation": "考查时间状语从句。句意：洗完脸之后，请关掉水龙头。after 表示“在……之后”。"
+    },
+    {
+      "id": 5,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "______ my grandfather is over 70 years old, he still plays basketball every weekend.",
+      "options": {
+        "A": "Although",
+        "B": "Because",
+        "C": "So",
+        "D": "When"
+      },
+      "answer": "A",
+      "explanation": "考查让步状语从句。句意：虽然我爷爷70多岁了，但他每个周末依然打篮球。Although 表示“虽然，尽管”，注意不能与 but 连用。"
+    },
+    {
+      "id": 6,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Please stay in the classroom ______ the rain stops.",
+      "options": {
+        "A": "because",
+        "B": "until",
+        "C": "so",
+        "D": "but"
+      },
+      "answer": "B",
+      "explanation": "考查时间状语从句。句意：请呆在教室里直到雨停。until 表示“直到……为止”。"
+    },
+    {
+      "id": 7,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The road was very slippery, ______ the driver slowed down the car.",
+      "options": {
+        "A": "because",
+        "B": "if",
+        "C": "so",
+        "D": "although"
+      },
+      "answer": "C",
+      "explanation": "考查结果连词/状语从句。句意：路面非常湿滑，所以司机放慢了车速。so 表示“所以”，引导结果。"
+    },
+    {
+      "id": 8,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "If it ______ fine tomorrow, our family will go hiking in the mountains.",
+      "options": {
+        "A": "is going to be",
+        "B": "will be",
+        "C": "was",
+        "D": "is"
+      },
+      "answer": "D",
+      "explanation": "考查条件状语从句的“主将从现”原则。主句 will go 表示将来，if 引导的从句要用一般现在时 is。"
+    },
+    {
+      "id": 9,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Please send me a message as soon as you ______ at the train station.",
+      "options": {
+        "A": "arrive",
+        "B": "arrived",
+        "C": "will arrive",
+        "D": "arriving"
+      },
+      "answer": "A",
+      "explanation": "考查时间状语从句。as soon as 引导的时间状语从句遵循“主将从现”（祈使句视为将来语气），从句用一般现在时 arrive。"
+    },
+    {
+      "id": 10,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Lucy was late for school this morning ______ her alarm clock didn't go off.",
+      "options": {
+        "A": "so",
+        "B": "because",
+        "C": "if",
+        "D": "before"
+      },
+      "answer": "B",
+      "explanation": "考查原因状语从句。句意：露西今天早晨迟到了，因为她的闹钟没有响。because 引导原因状语从句。"
+    },
+    {
+      "id": 11,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "You shouldn't cross the street ______ the traffic light turns green.",
+      "options": {
+        "A": "if",
+        "B": "because",
+        "C": "until",
+        "D": "so"
+      },
+      "answer": "C",
+      "explanation": "考查时间状语从句。not... until... 意为“直到……才……”。句意：直到交通灯变绿，你才应该过马路。"
+    },
+    {
+      "id": 12,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "What were you doing ______ the teacher came into the classroom?",
+      "options": {
+        "A": "so",
+        "B": "because",
+        "C": "although",
+        "D": "when"
+      },
+      "answer": "D",
+      "explanation": "考查时间状语从句。句意：老师进教室的时候你在做什么？when 引导短暂动作的时间状语从句。"
+    },
+    {
+      "id": 13,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "My teacher speaks very clearly ______ all of us can understand the lesson.",
+      "options": {
+        "A": "so that",
+        "B": "because",
+        "C": "although",
+        "D": "until"
+      },
+      "answer": "A",
+      "explanation": "考查目的状语从句。so that 意为“以便；为了”，引导目的状语从句。"
+    },
+    {
+      "id": 14,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "You will fail the exam ______ you study harder from now on.",
+      "options": {
+        "A": "if",
+        "B": "unless",
+        "C": "because",
+        "D": "so"
+      },
+      "answer": "B",
+      "explanation": "考查条件状语从句。unless 意为“除非，如果不”，相当于 if... not。句意：除非你从现在开始更努力学习，否则你考试会不及格。"
+    },
+    {
+      "id": 15,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "We stayed inside the tent ______ it was raining heavily outside.",
+      "options": {
+        "A": "so",
+        "B": "before",
+        "C": "while",
+        "D": "until"
+      },
+      "answer": "C",
+      "explanation": "考查时间状语从句。while 引导从句时，从句谓语动词多为延续性动作（如过去进行时was raining），表示“在……期间/当……的时候”。"
+    },
+    {
+      "id": 16,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The documentary about space exploration was ______ inspiring ______ all the students watched it attentively.",
+      "options": {
+        "A": "such; that",
+        "B": "too; to",
+        "C": "so; as",
+        "D": "so; that"
+      },
+      "answer": "D",
+      "explanation": "考查结果状语从句。so + 形容词 (inspiring) + that 引导结果状语从句，意为“如此……以至于……”。such 后面需跟名词。"
+    },
+    {
+      "id": 17,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "You won't be able to achieve your goals ______ you make a practical plan and stick to it.",
+      "options": {
+        "A": "unless",
+        "B": "as long as",
+        "C": "so that",
+        "D": "even if"
+      },
+      "answer": "A",
+      "explanation": "考查否定条件状语从句。unless 意为“除非；如果不”（= if you do not）。句意：除非你制定切实可行的计划并坚持下去，否则你无法实现目标。"
+    },
+    {
+      "id": 18,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "______ the severe weather conditions and flight delays, the rescue team reached the disaster zone in time.",
+      "options": {
+        "A": "Although",
+        "B": "Despite",
+        "C": "Though",
+        "D": "Even though"
+      },
+      "answer": "B",
+      "explanation": "考查让步状语与介词区分。although / though / even though 后接完整句子（从句）；despite 是介词，后接名词短语 (the severe weather conditions...)。"
+    },
+    {
+      "id": 19,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "You can borrow my laptop for your presentation ______ you handle it with great care.",
+      "options": {
+        "A": "even if",
+        "B": "in case",
+        "C": "as long as",
+        "D": "so that"
+      },
+      "answer": "C",
+      "explanation": "考查条件状语从句。as long as 意为“只要”，引导条件状语从句。句意：只要你非常小心使用，你可以借我的电脑做演讲。"
+    },
+    {
+      "id": 20,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The stranger talked about the ancient city ______ he had lived there all his life, but actually he had never visited it.",
+      "options": {
+        "A": "is",
+        "B": "has been",
+        "C": "will be",
+        "D": "as if"
+      },
+      "answer": "D",
+      "explanation": "考查方式状语从句。as if / as though 意为“仿佛，好像”，引导方式状语从句（此处后接虚拟语气或与事实相反的描述）。句中填 as if 引导从句。"
+    },
+    {
+      "id": 21,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "______ hard the problem seems to be, we must try our best to work it out before the deadline.",
+      "options": {
+        "A": "However",
+        "B": "Whatever",
+        "C": "Whenever",
+        "D": "Wherever"
+      },
+      "answer": "A",
+      "explanation": "考查让步状语从句。However + 形容词/副词 + 主语 + 谓语，相当于 no matter how。句意：无论这个问题看起来多么困难，我们都必须在截止日期前尽力解决。"
+    },
+    {
+      "id": 22,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Hardly ______ at the bus stop when the school bus arrived.",
+      "options": {
+        "A": "he had arrived",
+        "B": "had he arrived",
+        "C": "he arrived",
+        "D": "did he arrive"
+      },
+      "answer": "B",
+      "explanation": "考查时间状语从句中的倒装句型。Hardly had + 主语 + done ... when + 主语 + did（一……就……）。否定副词 hardly 置于句首，主句须用部分倒装。"
+    },
+    {
+      "id": 23,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "______ you get used to speaking English in public, ______ confident you will become.",
+      "options": {
+        "A": "More; more",
+        "B": "The most; the most",
+        "C": "The more; the more",
+        "D": "Much; much"
+      },
+      "answer": "C",
+      "explanation": "考查比较状语从句固定句型。“The + 比较级..., the + 比较级...”表示“越……，就越……”。句意：你越习惯在公众场合说英语，你就越会变得自信。"
+    },
+    {
+      "id": 24,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Please leave your key with the receptionist ______ you return to the hotel late tonight.",
+      "options": {
+        "A": "so that",
+        "B": "as long as",
+        "C": "even though",
+        "D": "in case"
+      },
+      "answer": "D",
+      "explanation": "考查目的/预防状语从句。in case 意为“以防；万一”，引导表示预防的状语从句。句意：请把钥匙留给前台，以防你今晚很晚才回酒店。"
+    },
+    {
+      "id": 25,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "______ by the heartwarming speech delivered by the principal, the students clapped their hands enthusiastically.",
+      "options": {
+        "A": "Moved",
+        "B": "Moving",
+        "C": "To move",
+        "D": "Move"
+      },
+      "answer": "A",
+      "explanation": "考查状语从句的简化（分词作状语）。原句为：Because they were moved...，主语 the students 与 move 构成被动关系，因此省略主语和连词，用过去分词 Moved 开头。"
+    },
+    {
+      "id": 26,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "______ everyone is here and fully prepared, let's begin our discussion right now.",
+      "options": {
+        "A": "Although",
+        "B": "Since",
+        "C": "Unless",
+        "D": "So that"
+      },
+      "answer": "B",
+      "explanation": "考查原因状语从句。Since 表示“既然，鉴于”，引导大家都知道的既成事实作为原因。"
+    },
+    {
+      "id": 27,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "It was ______ a difficult task ______ none of us could finish it within two hours.",
+      "options": {
+        "A": "so; that",
+        "B": "very; that",
+        "C": "such; that",
+        "D": "too; to"
+      },
+      "answer": "C",
+      "explanation": "考查结果状语从句。such + a/an + 形容词 + 可数名词单数 + that 表示“如此……以至于……”。此处修饰 a difficult task，须用 such...that。"
+    },
+    {
+      "id": 28,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "While ______ down the street, Sarah ran into her middle school teacher whom she hadn't seen for years.",
+      "options": {
+        "A": "walked",
+        "B": "walks",
+        "C": "is walking",
+        "D": "walking"
+      },
+      "answer": "D",
+      "explanation": "考查状语从句的省略。当时间状语从句主语与主句主语一致（Sarah），且包含 be 动词时，可省略“主语 + be 动词”。原句为 While she was walking... 省略后为 While walking..."
+    },
+    {
+      "id": 29,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Some people prefer to spend their holidays traveling abroad, ______ others choose to stay at home and relax.",
+      "options": {
+        "A": "while",
+        "B": "because",
+        "C": "unless",
+        "D": "as long as"
+      },
+      "answer": "A",
+      "explanation": "考查对比状语从句。while 可作并列连词/对比状语连词，表示前后两者的对比，意为“而，然而”。"
+    },
+    {
+      "id": 30,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "No sooner ______ home than it began to rain heavily.",
+      "options": {
+        "A": "he sat",
+        "B": "had he arrived",
+        "C": "he had arrived",
+        "D": "did he arrive"
+      },
+      "answer": "B",
+      "explanation": "考查时间状语从句倒装句型。No sooner had + 主语 + done ... than + 主语 + did（一……就……）。否定词组 No sooner 位于句首，主句需要采用过去完成时的部分倒装形式 had he arrived。"
+    }
+  ]
+}
