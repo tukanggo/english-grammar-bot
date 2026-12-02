@@ -36,22 +36,24 @@
             <p class="text-center text-slate-400">正在从云端加载题目...</p>
         </div>
 
-        <!-- 提交按钮区 -->
+        <!-- 底部汇总按钮区 -->
         <div id="submit-section" class="mt-8 text-center hidden">
-            <button onclick="submitQuiz()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-xl shadow-lg transition duration-200">
-                提交答案并查看解析
+            <button onclick="showSummary()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-xl shadow-lg transition duration-200">
+                查看当前得分汇总
             </button>
         </div>
 
         <!-- 结果展示区 -->
         <div id="result-section" class="mt-8 hidden p-6 bg-indigo-50 rounded-xl text-center">
-            <h2 class="text-xl font-bold text-indigo-900">测验结果</h2>
+            <h2 class="text-xl font-bold text-indigo-900">当前测验统计</h2>
             <p id="score-text" class="text-3xl font-extrabold text-indigo-600 mt-2"></p>
+            <p id="progress-text" class="text-sm text-indigo-700 mt-1"></p>
         </div>
     </div>
 
 <script>
         let quizData = null;
+        let answeredResults = {}; // 记录每道题是否答对 { [index]: boolean }
 
         // 1. 页面加载时：直接读取 days_index.json 索引，默认加载最新的一天
         async function initQuizApp() {
@@ -59,7 +61,7 @@
                 const response = await fetch('days_index.json');
                 if (!response.ok) throw new Error("无法加载索引文件");
                 
-                const dates = await response.json(); // 例如 ["2026-10-28", "2026-10-27"]
+                const dates = await response.json();
                 const selectElement = document.getElementById('date-select');
                 selectElement.innerHTML = '';
 
@@ -67,12 +69,10 @@
                     dates.forEach((dateStr, index) => {
                         const option = document.createElement('option');
                         option.value = `grammar_${dateStr}.json`;
-                        // 给最新的一天加上醒目标签
                         option.text = dateStr + (index === 0 ? " 🌟 (最新今日)" : " 📅 (历史归档)");
                         selectElement.appendChild(option);
                     });
 
-                    // 默认加载列表中的第一天（即最新的一天对应的 grammar_YYYY-MM-DD.json）
                     loadQuizData(`grammar_${dates[0]}.json`);
                 } else {
                     throw new Error("索引文件内容为空");
@@ -92,6 +92,7 @@
             const resultSec = document.getElementById('result-section');
             const teachingSec = document.getElementById('teaching-section');
 
+            answeredResults = {}; // 切换日期时清空作答记录
             container.innerHTML = '<p class="text-center text-slate-400">正在从云端加载题目...</p>';
             submitSec.classList.add('hidden');
             resultSec.classList.add('hidden');
@@ -103,17 +104,14 @@
                 
                 quizData = await response.json();
 
-                // 更新标题与日期
                 document.getElementById('quiz-title').innerText = quizData.topic || "Primary 4-5 English Grammar";
                 document.getElementById('quiz-date').innerText = "练习日期: " + (quizData.date || "Today");
 
-                // 渲染语法小课堂
                 if (quizData.teaching_notes) {
                     document.getElementById('teaching-notes-text').innerText = quizData.teaching_notes;
                     teachingSec.classList.remove('hidden');
                 }
 
-                // 渲染题目
                 renderQuiz(quizData.questions || []);
             } catch (error) {
                 console.error(error);
@@ -128,7 +126,7 @@
             }
         }
 
-        // 4. 渲染题目列表
+        // 4. 渲染题目列表（选项变化时立即触发单题判分与解析）
         function renderQuiz(questions) {
             const container = document.getElementById('quiz-container');
             container.innerHTML = '';
@@ -143,7 +141,7 @@
                 for (let key in q.options) {
                     optionsHtml += `
                         <label class="flex items-center space-x-3 p-3 rounded-lg border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
-                            <input type="radio" name="question_${index}" value="${key}" class="w-4 h-4 text-indigo-600 focus:ring-indigo-500">
+                            <input type="radio" name="question_${index}" value="${key}" onchange="checkSingleAnswer(${index}, '${key}')" class="w-4 h-4 text-indigo-600 focus:ring-indigo-500">
                             <span class="font-medium text-slate-700">${key}. ${q.options[key]}</span>
                         </label>
                     `;
@@ -153,39 +151,58 @@
                     <div class="bg-white border border-slate-100 rounded-xl p-5 shadow-sm space-y-3" id="q-block-${index}">
                         <p class="font-semibold text-slate-800">${index + 1}. ${q.question}</p>
                         <div class="space-y-2">${optionsHtml}</div>
-                        <div id="explanation-${index}" class="hidden mt-3 p-3 bg-amber-50 border-l-4 border-amber-400 text-sm text-amber-900 rounded"></div>
+                        <div id="explanation-${index}" class="hidden mt-3 p-3 text-sm rounded"></div>
                     </div>
                 `;
             });
 
             document.getElementById('submit-section').classList.remove('hidden');
+            document.getElementById('result-section').classList.remove('hidden');
+            updateScoreDisplay(false);
         }
 
-        // 5. 提交并计分
-        function submitQuiz() {
-            let score = 0;
+        // 5. 单题作答后立即显示答案与解析
+        function checkSingleAnswer(index, selectedValue) {
             const questions = quizData.questions || [];
+            const q = questions[index];
+            if (!q) return;
 
-            questions.forEach((q, index) => {
-                const selected = document.querySelector(`input[name="question_${index}"]:checked`);
-                const expDiv = document.getElementById(`explanation-${index}`);
-                expDiv.classList.remove('hidden');
+            const expDiv = document.getElementById(`explanation-${index}`);
+            expDiv.classList.remove('hidden');
 
-                if (selected && selected.value === q.answer) {
-                    score++;
-                    expDiv.innerHTML = `<span class="font-bold text-green-700">回答正确！</span> 正确答案: ${q.answer}。<br><strong>解析:</strong> ${q.explanation}`;
-                    expDiv.className = "mt-3 p-3 bg-green-50 border-l-4 border-green-500 text-sm text-green-900 rounded";
-                } else {
-                    const userAns = selected ? selected.value : '未作答';
-                    expDiv.innerHTML = `<span class="font-bold text-red-700">回答错误。</span> 你的选择: ${userAns}，正确答案: ${q.answer}。<br><strong>解析:</strong> ${q.explanation}`;
-                    expDiv.className = "mt-3 p-3 bg-red-50 border-l-4 border-red-500 text-sm text-red-900 rounded";
-                }
-            });
+            const isCorrect = selectedValue === q.answer;
+            answeredResults[index] = isCorrect;
+
+            if (isCorrect) {
+                expDiv.innerHTML = `<span class="font-bold text-green-700">回答正确！</span> 正确答案: ${q.answer}。<br><strong>解析:</strong> ${q.explanation}`;
+                expDiv.className = "mt-3 p-3 bg-green-50 border-l-4 border-green-500 text-sm text-green-900 rounded";
+            } else {
+                expDiv.innerHTML = `<span class="font-bold text-red-700">回答错误。</span> 你的选择: ${selectedValue}，正确答案: ${q.answer}。<br><strong>解析:</strong> ${q.explanation}`;
+                expDiv.className = "mt-3 p-3 bg-red-50 border-l-4 border-red-500 text-sm text-red-900 rounded";
+            }
+
+            updateScoreDisplay(false);
+        }
+
+        // 6. 更新顶部/底部得分统计
+        function updateScoreDisplay(scrollTop = false) {
+            const total = (quizData && quizData.questions) ? quizData.questions.length : 0;
+            const answeredCount = Object.keys(answeredResults).length;
+            const correctCount = Object.values(answeredResults).filter(Boolean).length;
 
             const resultSection = document.getElementById('result-section');
             resultSection.classList.remove('hidden');
-            document.getElementById('score-text').innerText = `${score} / ${questions.length} 分`;
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            document.getElementById('score-text').innerText = `${correctCount} / ${total} 分`;
+            document.getElementById('progress-text').innerText = `已作答 ${answeredCount} / ${total} 题`;
+
+            if (scrollTop) {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        // 7. 点击按钮查看汇总并回到顶部
+        function showSummary() {
+            updateScoreDisplay(true);
         }
 
         // 启动应用
