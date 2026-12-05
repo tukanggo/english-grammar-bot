@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-05",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "形容词与副词的比较级与最高级全景通关 (Comparatives & Superlatives)",
-  "teaching_notes": "1. 【核心概念】：比较级和最高级就像是英语里的“身高测量仪”和“颁奖台”。当两个人或物品PK时，使用“比较级”（更……）；当三个或三个以上一起大比拼选出冠军时，使用“最高级”（最……）。\n2. 【语法公式与口诀】：\n   ① 两者相比用比较级（-er / more），三者以上用最高级（-est / most，且最高级前要加 👑the）！\n   ② 原级同等比较：“as + 原级 + as”（和……一样）；否定句用“not as/so + 原级 + as”。\n   ③ 高阶黄金句型：“the + 比较级..., the + 比较级...” （越……就越……）。\n3. 【中小学生易错点】：\n   ① 滥用“双重比较”：错写 *more taller* 或 *most highest*（记住：加了-er/est就不能再加more/most）。\n   ② 遗漏最高级前的 the：错写 *He is fastest boy.*（在形容词最高级前必须保留 the）。\n   ③ 比较对象不对等：错写 *My hands are bigger than Tom.*（人不能和手比，应为 *than Tom's* 或 *than those of Tom*）。\n4. 【经典例句】：\n   ① Tom is taller than his brother. (汤姆比他的哥哥高。)\n   ② She is as tall as her mother. (她和她妈妈一样高。)\n   ③ The more you read, the smarter you will be. (你读的书越多，你就越聪明。)",
+  "topic": "主谓一致全景突破 (Subject-Verb Agreement: Rules, Exceptions & Exam Points)",
+  "teaching_notes": "1. 【核心概念】：主谓一致就像是句子的“天平”，主语是单数，谓语动词就要用单数；主语是复数，谓语动词也要变复数，两者必须在“人称”和“数”上保持和谐平衡！\n2. 【语法公式与口诀】：\n- 语法一致：单主单动，复主复动。\n- 就近原则：Either...or..., Neither...nor..., Not only...but also... 以及 There be 句型，动词看离它最近的主语！\n- 就远原则：with / together with / as well as / except / along with 连接主语时，动词只看前面最远的主语。\n- 口诀：就近看邻居，就远看远亲；不定代词看单数，不可数名词视作一。\n3. 【中小学生易错点】：\n- 混淆 a number of（许多，接复数动词）与 the number of（……的数量，接单数动词）。\n- 看到 together with 或 as well as 就误以为是 both...and... 而用复数动词。\n- 忽略不定代词（everyone, nobody, each, every）作主语时谓语动词一律用单数。\n4. 【经典例句】：\n- Neither the teacher nor the students were in the classroom. (既不是老师，也不是学生们在教室里。——就近原则)\n- The teacher, together with his students, is planting trees in the park. (老师和他的学生们正在公园种树。——就远原则)\n- A number of students are playing soccer, but the number of students in our class is only 40. (许多学生在踢足球，但我们班学生的数量只有40人。)",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Sam is _____ than his elder brother.",
+      "question": "Tom and Jerry ____ good friends who always play soccer together after school.",
       "options": {
-        "A": "taller",
-        "B": "tall",
-        "C": "tallest",
-        "D": "more taller"
+        "A": "are",
+        "B": "is",
+        "C": "am",
+        "D": "be"
       },
       "answer": "A",
-      "explanation": "两者进行比较，且含有标志词 than，形容词 tall 需用比较级 taller。"
+      "explanation": "Tom and Jerry 是由 and 连接的两个单数名词，表示复数概念“两个人”，谓语动词应用复数形式 are。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The weather was bad yesterday, but today it is even _____.",
+      "question": "The black shoes under the bed ____ to my older brother.",
       "options": {
-        "A": "badder",
-        "B": "worst",
-        "C": "worse",
-        "D": "more bad"
+        "A": "belongs",
+        "B": "belong",
+        "C": "is belonging",
+        "D": "has belonged"
       },
-      "answer": "C",
-      "explanation": "bad 的比较级是不规则变化 worse；even 用于修饰比较级，表示“甚至更坏”。"
+      "answer": "B",
+      "explanation": "句子的主语是复数名词 shoes（鞋子），描述客观事实用一般现在时，谓语动词用原形 belong。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Lily can run as _____ as her classmate Lucy.",
+      "question": "There ____ a pencil and three notebooks on the desk.",
       "options": {
-        "A": "faster",
-        "B": "fast",
-        "C": "fastest",
-        "D": "more fast"
+        "A": "are",
+        "B": "be",
+        "C": "is",
+        "D": "were"
       },
-      "answer": "B",
-      "explanation": "固定句型“as + 原级 + as”，意为“和……一样”，故使用副词原形 fast。"
+      "answer": "C",
+      "explanation": "There be 句型遵循“就近原则”，距离谓语动词最近的主语是单数名词 a pencil，因此动词用 is。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Jupiter is the _____ planet in our solar system.",
+      "question": "Look! Everyone in our class ____ wearing the new school uniform today.",
       "options": {
-        "A": "large",
-        "B": "larger",
-        "C": "more large",
-        "D": "largest"
+        "A": "are",
+        "B": "be",
+        "C": "am",
+        "D": "is"
       },
       "answer": "D",
-      "explanation": "在整个太阳系所有行星中进行比较（三者以上），且前面有冠词 the，需用最高级 largest。"
+      "explanation": "不定代词 everyone（所有人）作主语时，谓语动词一律用单数形式，结合 Look! 可知用现在进行时 is wearing。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "This maths problem is _____ than the one we did yesterday.",
+      "question": "Both my mother and my father ____ cooking dinner in the kitchen right now.",
       "options": {
-        "A": "more difficult",
-        "B": "difficult",
-        "C": "most difficult",
-        "D": "difficulter"
+        "A": "are",
+        "B": "is",
+        "C": "was",
+        "D": "be"
       },
       "answer": "A",
-      "explanation": "difficult 是多音节形容词，比较级在词前加 more，即 more difficult。"
+      "explanation": "both...and... 连接两个并列主语时，表达复数概念（两者都），谓语动词必须用复数形式 are。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "An elephant is much _____ than a rabbit.",
+      "question": "Drinking enough water every day ____ very important for our health.",
       "options": {
-        "A": "heavy",
-        "B": "heavier",
-        "C": "heaviest",
-        "D": "more heavy"
+        "A": "are",
+        "B": "is",
+        "C": "be",
+        "D": "were"
       },
       "answer": "B",
-      "explanation": "heavy 的比较级变 y 为 i 再加 -er，即 heavier。much 可修饰比较级表示“重得多”。"
+      "explanation": "动名词短语 Drinking enough water... 作主语时，谓语动词视作单数，故选 is。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Who is the _____ famous singer in your school?",
+      "question": "Ten miles ____ a long distance for a young child to walk in one day.",
       "options": {
-        "A": "more",
-        "B": "much",
-        "C": "most",
-        "D": "many"
+        "A": "are",
+        "B": "were",
+        "C": "is",
+        "D": "be"
       },
       "answer": "C",
-      "explanation": "“the + most + 形容词原级”构成多音节形容词最高级，意为“最著名的”。"
+      "explanation": "表示时间、距离、金钱、重量等名词作为整体概念作主语时，谓语动词用单数形式 is。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "This apple pie tastes _____ than the one I bought last week.",
+      "question": "____ number of students in our school is increasing year by year.",
       "options": {
-        "A": "good",
-        "B": "best",
-        "C": "well",
-        "D": "better"
+        "A": "A",
+        "B": "Any",
+        "C": "Many",
+        "D": "The"
       },
       "answer": "D",
-      "explanation": "good 的比较级是不规则变化 better。句意为：这个苹果派比我上周买的味道更好。"
+      "explanation": "句中的谓语动词是单数 is increasing，说明主语表示“……的数量”，应选用固定搭配 the number of。“a number of”意为“许多”，后接复数动词。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Shanghai is one of the _____ cities in China.",
+      "question": "Either you or your brother ____ going to clean the bedroom this afternoon.",
       "options": {
-        "A": "biggest",
-        "B": "bigger",
-        "C": "big",
-        "D": "more big"
+        "A": "is",
+        "B": "are",
+        "C": "am",
+        "D": "be"
       },
       "answer": "A",
-      "explanation": "考查固定句型“one of the + 最高级 + 复数名词”，表示“最……的……之一”。big 的最高级双写 g 加 -est。"
+      "explanation": "either...or... 遵循“就近原则”，离动词最近的主语是单数第三人称 your brother，因此谓语动词用 is。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "This plastic toy car is less _____ than that electronic train.",
+      "question": "My family ____ all watching a funny cartoon in the living room now.",
       "options": {
-        "A": "expensively",
-        "B": "expensive",
-        "C": "more expensive",
-        "D": "most expensive"
+        "A": "is",
+        "B": "are",
+        "C": "be",
+        "D": "was"
       },
       "answer": "B",
-      "explanation": "“less + 形容词原级 + than”表示“不如……，不及……”，less 后面直接接形容词原形 expensive。"
+      "explanation": "集合名词 family 强调“每一个家庭成员”都在做具体动作时，谓语动词用复数 are。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Which river is _____, the Amazon or the Nile?",
+      "question": "Playing computer games for too long ____ bad for your eyes.",
       "options": {
-        "A": "long",
-        "B": "longest",
-        "C": "longer",
-        "D": "the longest"
+        "A": "are",
+        "B": "keep",
+        "C": "is",
+        "D": "sound"
       },
       "answer": "C",
-      "explanation": "题目在亚马逊河与尼罗河两者之间选择比较，故用比较级 longer。"
+      "explanation": "动名词短语 Playing... 作主语表示一件具体的事，谓语动词用单数 is。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Tom is not as _____ at playing basketball as Peter.",
+      "question": "Each of the students in our class ____ got a new English textbook.",
       "options": {
-        "A": "good",
-        "B": "better",
-        "C": "best",
-        "D": "well"
+        "A": "have",
+        "B": "having",
+        "C": "are",
+        "D": "has"
       },
-      "answer": "A",
-      "explanation": "否定同级比较“not as/so + 形容词原级 + as”，空格处需填原级形容词 good。"
+      "answer": "D",
+      "explanation": "Each of...（每一个……）作主语时，核心主语是 Each（单数），谓语动词用单数 has。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Of all the students in our class, Sarah reads the _____.",
+      "question": "Bread and butter ____ a traditional western breakfast dish.",
       "options": {
-        "A": "fast",
-        "B": "faster",
-        "C": "more fast",
-        "D": "fastest"
+        "A": "is",
+        "B": "are",
+        "C": "were",
+        "D": "stay"
       },
-      "answer": "D",
-      "explanation": "介词短语 Of all the students... 提示在全班所有学生（三者以上）范围中比较，需用最高级 fastest。"
+      "answer": "A",
+      "explanation": "Bread and butter（黄油抹面包）指一种食品整体，作主语时视作单数，谓语动词用 is。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I feel a little _____ today than I did yesterday.",
+      "question": "Look! The police ____ searching the park for the missing puppy.",
       "options": {
-        "A": "well",
-        "B": "good",
-        "C": "better",
-        "D": "best"
+        "A": "is",
+        "B": "are",
+        "C": "has",
+        "D": "was"
       },
-      "answer": "C",
-      "explanation": "a little 用于修饰比较级，表示“……一点点”。指身体感觉“好一些”用比较级 better。"
+      "answer": "B",
+      "explanation": "the police（警察）属于集合名词，形式上是单数，但意义上总是表示复数（警察们），谓语动词用复数 are。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "As spring approaches, the days are getting _____.",
+      "question": "One of the boys in my class ____ from Canada.",
       "options": {
-        "A": "long and long",
-        "B": "longer and longer",
-        "C": "more long and long",
-        "D": "the longest and longest"
+        "A": "come",
+        "B": "coming",
+        "C": "comes",
+        "D": "are"
       },
-      "answer": "B",
-      "explanation": "“比较级 + and + 比较级”表示“越来越……”，long 的比较级连用为 longer and longer。"
+      "answer": "C",
+      "explanation": "主语的核心词是 One（其中一个），表示单数概念，主谓一致应用单数第三人称形式 comes。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The _____ you practice speaking English, the _____ fluent you will become.",
+      "question": "The English teacher, along with all her students, ____ visiting the national museum this Friday.",
       "options": {
-        "A": "many; more",
-        "B": "much; most",
-        "C": "more; more",
-        "D": "most; more"
+        "A": "are",
+        "B": "were",
+        "C": "have",
+        "D": "is"
       },
-      "answer": "C",
-      "explanation": "考查高级句型“The + 比较级..., the + 比较级...”（越……就越……）。故前后均使用 more。"
+      "answer": "D",
+      "explanation": "当主语后带有 along with, together with, as well as 等介词短语时，遵循“就远原则”，谓语动词只与真正的单数主语 The English teacher 保持一致，故用 is。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The climate of Kunming is much milder than _____ of Beijing.",
+      "question": "Not only the doctor but also the nurses ____ working late in the hospital tonight.",
       "options": {
-        "A": "that",
-        "B": "those",
-        "C": "it",
-        "D": "one"
+        "A": "are",
+        "B": "is",
+        "C": "was",
+        "D": "has been"
       },
       "answer": "A",
-      "explanation": "比较对象必须对等。为避免重复不可数名词 climate，须用代词 that 替代。“the climate of Beijing”用“that of Beijing”。"
+      "explanation": "Not only...but also... 连接两个主语时遵循“就近原则”，距离谓语最近的主语是复数名词 the nurses，因此用复数 are。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The movie was _____ entertaining than I had expected; in fact, it was totally boring.",
+      "question": "About sixty percent of the work ____ already been completed by the project team.",
       "options": {
-        "A": "no less",
-        "B": "not less",
-        "C": "much more",
-        "D": "no more"
+        "A": "have",
+        "B": "has",
+        "C": "are",
+        "D": "were"
       },
-      "answer": "D",
-      "explanation": "“no more ... than ...”意为“和……一样不/仅仅”，带有否定贬义意味，符合后半句“完全很无聊”的情境。"
+      "answer": "B",
+      "explanation": "百分数/分数 + of + 名词 作主语时，谓语动词的单复数取决于 of 后面的名词。work 是不可数名词，谓语用单数 has。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "This new electronic gadget is superior _____ the older model in processing speed.",
+      "question": "More than one student ____ made the same mistake in the term exam.",
       "options": {
-        "A": "than",
-        "B": "to",
-        "C": "from",
-        "D": "against"
+        "A": "have",
+        "B": "are",
+        "C": "has",
+        "D": "were"
       },
-      "answer": "B",
-      "explanation": "含有比较意义的形容词 superior（优于）、inferior（劣于）、senior（年长于）等与介词 to 搭配，不能用 than。"
+      "answer": "C",
+      "explanation": "More than one + 可数名词单数 作主语时，语法上视作单数（虽然意义上表示多个），谓语动词必须用单数 has。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The newly built suspension bridge is three times _____ than the old one.",
+      "question": "Jerry is one of the students who ____ fluent English in our debate club.",
       "options": {
-        "A": "longer",
-        "B": "as long",
-        "C": "longest",
-        "D": "the length"
+        "A": "speaks",
+        "B": "speaking",
+        "C": "is speaking",
+        "D": "speak"
       },
-      "answer": "A",
-      "explanation": "倍数表达法公式之一：“倍数 + 比较级 + than”。故选择 longer。"
+      "answer": "D",
+      "explanation": "在 'one of + 复数名词 + 定语从句' 结构中，关系代词 who 代替前面的复数名词 students，从句谓语动词用复数 speak。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "He is not so much lazy _____ lacking in self-confidence.",
+      "question": "Jerry is the only one of the students who ____ won the first prize in the debate.",
       "options": {
-        "A": "than",
-        "B": "than he is",
-        "C": "as",
-        "D": "like"
+        "A": "has",
+        "B": "have",
+        "C": "are",
+        "D": "were"
       },
-      "answer": "C",
-      "explanation": "固定句型“not so much A as B”，意为“与其说是A，不如说是B”。"
+      "answer": "A",
+      "explanation": "在 'the only one of + 复数名词 + 定语从句' 结构中，核心修饰词是 the only one（唯一的那一个人），因此定语从句谓语动词必须用单数 has。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Mount Everest is higher than _____ mountain in Asia.",
+      "question": "This pair of leather boots ____ comfortable to wear in winter.",
       "options": {
-        "A": "any",
-        "B": "any other",
-        "C": "all the",
-        "D": "other"
+        "A": "feel",
+        "B": "feels",
+        "C": "feeling",
+        "D": "are felt"
       },
       "answer": "B",
-      "explanation": "珠穆朗玛峰属于亚洲内的山峰，同一范围内比较须排除自身，使用“比较级 + than any other + 单数名词”。"
+      "explanation": "当复数名词前有 a pair of / this pair of 量词修饰时，主语的核心词是 pair（单数），谓语动词用单数第三人称形式 feels。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Of the two candidates interviewed this morning, Mr. Harrison is _____ suitable one.",
+      "question": "What the local community urgently needs ____ more volunteers to help clean the park.",
       "options": {
-        "A": "more",
-        "B": "the most",
-        "C": "most",
-        "D": "the more"
+        "A": "are",
+        "B": "were",
+        "C": "is",
+        "D": "being"
       },
-      "answer": "D",
-      "explanation": "特指两者中“较……的那一个”，结构为“the + 比较级 + of the two”，故选 the more。"
+      "answer": "C",
+      "explanation": "What 引导的抽象主语从句表示一件事情或概念时，谓语动词通常用单数形式 is。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "She prefers working in a peaceful library to _____ video games in the noisy dorm.",
+      "question": "Neither of the proposed plans ____ suitable for our current situation.",
       "options": {
-        "A": "playing",
-        "B": "play",
-        "C": "played",
-        "D": "be playing"
+        "A": "were",
+        "B": "are",
+        "C": "sound",
+        "D": "was"
       },
-      "answer": "A",
-      "explanation": "考查结构“prefer doing A to doing B”（相比做B更喜欢做A）。其中 to 是介词，后接动名词 playing。"
+      "answer": "D",
+      "explanation": "Neither of + 复数名词/代词 作主语，在正式或书面语考纲中，谓语动词优先看作单数（was）。结合客观描述，选用过去时单数形式 was。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Jack is three years _____ than his youngest sister.",
+      "question": "The school committee ____ divided in their opinions regarding the new cell phone policy.",
       "options": {
-        "A": "elder",
-        "B": "old",
-        "C": "older",
-        "D": "eldest"
+        "A": "are",
+        "B": "is",
+        "C": "has",
+        "D": "was"
       },
-      "answer": "C",
-      "explanation": "表示具体年龄相差数额时，差额数量放在比较级之前；且与 than 搭配表示年龄大用 older 而不用 elder。"
+      "answer": "A",
+      "explanation": "集合名词 committee 在这里强调委员会内部成员持“不同意见（divided in their opinions）”，表示个体成员的动作，谓语动词用复数 are。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "When driving on foggy mountain roads, you can never be _____ careful.",
+      "question": "Many a student ____ spent countless hours preparing for the upcoming university entrance exam.",
       "options": {
-        "A": "so",
-        "B": "very",
-        "C": "enough",
-        "D": "too"
+        "A": "have",
+        "B": "has",
+        "C": "are",
+        "D": "were"
       },
-      "answer": "D",
-      "explanation": "考查高级表达“cannot / can never ... too ...”，意为“再……也不过分 / 越……越好”。"
+      "answer": "B",
+      "explanation": "'Many a + 单数名词' 意为“许多”，但在语法上视作单数，谓语动词必须用单数形式 has。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The service at the resort was exceptional; it couldn't have been _____.",
+      "question": "Not only ____ the difficult mission on time, but they also saved three trapped animals.",
       "options": {
-        "A": "good",
-        "B": "better",
-        "C": "best",
-        "D": "well"
+        "A": "they finished",
+        "B": "have they finished",
+        "C": "did they finish",
+        "D": "finished they"
       },
-      "answer": "B",
-      "explanation": "否定词（couldn't）与比较级（better）连用表达最高级含义，意为“不可能更好了 / 已经达到了最好”。"
+      "answer": "C",
+      "explanation": "Not only 位于句首时，所在分句需要部分倒装。后半句为 saved（一般过去时），前半句助动词用 did，即 did + 主语 + 动词原形（did they finish）。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "He doesn't earn _____ money as his brother, but he enjoys his work far more.",
+      "question": "Nobody except two security guards ____ allowed to enter the laboratory after 8 p.m.",
       "options": {
-        "A": "as much",
-        "B": "as many",
-        "C": "so many",
-        "D": "more"
+        "A": "are",
+        "B": "were",
+        "C": "be",
+        "D": "is"
       },
-      "answer": "A",
-      "explanation": "money 为不可数名词，同级比较修饰不可数名词数量用“as much + 不可数名词 + as”。"
+      "answer": "D",
+      "explanation": "含有 except 的介词短语不影响真正的句子的主语。真正的主语是不定代词 Nobody（单数），故谓语用单数 is。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Although he has shortcomings, I respect him all the _____ for his absolute honesty.",
+      "question": "The injured in the severe highway traffic accident ____ sent to the emergency room immediately.",
       "options": {
-        "A": "good",
-        "B": "best",
-        "C": "better",
-        "D": "well"
+        "A": "were",
+        "B": "was",
+        "C": "has been",
+        "D": "is"
       },
-      "answer": "C",
-      "explanation": "考查固搭配“all the + 比较级 + for / because of...”，意为“正因为……而更加……”。"
+      "answer": "A",
+      "explanation": "'the + 形容词'（如 the injured 伤者们, the rich 富人们）表示一类人时，谓语动词用复数形式 were。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "No sooner had the team solved the technical problem _____ a new issue arose.",
+      "question": "Look! Down the hill ____ the school bus that we have been waiting for.",
       "options": {
-        "A": "when",
-        "B": "before",
-        "C": "that",
-        "D": "than"
+        "A": "come",
+        "B": "comes",
+        "C": "coming",
+        "D": "are coming"
       },
-      "answer": "D",
-      "explanation": "考查倒装固定句型“No sooner had ... than ...”（一……就……）。no sooner 对应比较级形式，后半句须接连词 than。"
+      "answer": "B",
+      "explanation": "完全倒装句型：介词短语 Down the hill 置于句首，主语是后面的单数名词 the school bus，谓语动词为单数第三人称 comes。"
     }
   ]
 }

@@ -33,5 +33,12 @@
     "status": "failed",
     "topic": null,
     "message": "调用 Gemini 失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  {
+    "date": "2026-12-05",
+    "time": "11:39:38",
+    "status": "success",
+    "topic": "主谓一致全景突破 (Subject-Verb Agreement: Rules, Exceptions & Exam Points)",
+    "message": "30 题"
   }
 ]
