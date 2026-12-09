@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-09",
+  "target_audience": "Primary & Secondary School (Ages 9-17)",
+  "topic": "条件句与虚拟语气全景突破 (Conditionals & Subjunctive Mood: From Real Conditionals to Unreal Wishes)",
+  "teaching_notes": "1. 【核心概念】：条件句就像“魔法机关”——满足前提就会触发结果！真实条件句表示“只要……就……”（完全可能发生）；虚拟语气则是“要是……就好了”（与事实相反的白日梦或遗憾）。\n2. 【语法公式与口诀】：\n   - 零级/一级条件句（真实条件）：主将从现（If + 一般现在时，主句 + will / can / 祈使句）。\n   - 二级条件句（与现在相反）：If + 过去式 (be动词用were)，主句 + would/could + 动词原形。\n   - 三级条件句（与过去相反）：If + had done，主句 + would/could + have done。\n   - 口诀：“真实条件看将来，主将从现不能改；虚拟语气退一步，时态往后倒一格！”\n3. 【中小学生易错点】：\n   - 易错1：If从句混用will（错：If it will rain tomorrow... ❌ 正确：If it rains tomorrow... ✔️）。\n   - 易错2：虚拟语气be动词忘变were（错：If I was a bird... ❌ 正确：If I were a bird... ✔️）。\n   - 易错3：错综时间/倒装忽略助动词（如省略if时忘记将Had/Were/Should提到句首）。\n4. 【经典例句】：\n   - If it is sunny tomorrow, we will go to the park. (如果明天晴朗，我们将去公园。) - 真实条件句\n   - If I were you, I would take a rest right now. (如果我是你，我现在就会休息一下。) - 与现在事实相反\n   - If you had studied harder, you would have passed the exam last week. (如果你当时更努力，你上周就能通过考试了。) - 与过去事实相反",
+  "questions": [
+    {
+      "id": 1,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "If it _____ sunny tomorrow, we will go on a picnic.",
+      "options": {
+        "A": "will be",
+        "B": "is",
+        "C": "was",
+        "D": "be"
+      },
+      "answer": "B",
+      "explanation": "考查真实条件句的“主将从现”原则。If引导的条件状语从句用一般现在时（is）表示将来发生的情况。"
+    },
+    {
+      "id": 2,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "You will miss the school bus if you _____ hurry up.",
+      "options": {
+        "A": "don't",
+        "B": "won't",
+        "C": "didn't",
+        "D": "aren't"
+      },
+      "answer": "A",
+      "explanation": "考查条件句主将从现的否定形式。If从句用一般现在时否定句，主语是you，助动词用don't。"
+    },
+    {
+      "id": 3,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "What will you do if you _____ a lost wallet in the playground?",
+      "options": {
+        "A": "found",
+        "B": "will find",
+        "C": "find",
+        "D": "are finding"
+      },
+      "answer": "C",
+      "explanation": "主句是一般将来时特殊疑问句（What will you do），if从句需用一般现在时find。"
+    },
+    {
+      "id": 4,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "If Tom _____ his homework early, his mother will let him watch TV.",
+      "options": {
+        "A": "finish",
+        "B": "will finish",
+        "C": "finished",
+        "D": "finishes"
+      },
+      "answer": "D",
+      "explanation": "If从句主语Tom是第三人称单数，在主将从现原则下，动词用单三形式finishes。"
+    },
+    {
+      "id": 5,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "If you touch the hot water, you _____ yourself.",
+      "options": {
+        "A": "will hurt",
+        "B": "hurt",
+        "C": "hurts",
+        "D": "would hurt"
+      },
+      "answer": "A",
+      "explanation": "考查真实条件句的主句形式。If从句是一般现在时（touch），主句用一般将来时will hurt。"
+    },
+    {
+      "id": 6,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "_____ it rains tomorrow, we will stay at home and read books.",
+      "options": {
+        "A": "Unless",
+        "B": "If",
+        "C": "Because",
+        "D": "So"
+      },
+      "answer": "B",
+      "explanation": "句意：如果明天下雨，我们将留在家看书。If表示“如果”，符合逻辑与句意。"
+    },
+    {
+      "id": 7,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "You won't get good marks in English _____ you practice speaking every day.",
+      "options": {
+        "A": "if",
+        "B": "because",
+        "C": "unless",
+        "D": "so"
+      },
+      "answer": "C",
+      "explanation": "unless相当于if...not（除非……否则）。句意：“除非你每天练习口语，否则你英语拿不到高分。”"
+    },
+    {
+      "id": 8,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "If I _____ free this Saturday, I will go swimming with my brother.",
+      "options": {
+        "A": "am",
+        "B": "will be",
+        "C": "was",
+        "D": "were"
+      },
+      "answer": "A",
+      "explanation": "主句是will go，从句表达可能的真实假设，用一般现在时I am free。"
+    },
+    {
+      "id": 9,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Put on your heavy coat, or you _____ catch a cold in such cold weather.",
+      "options": {
+        "A": "can",
+        "B": "did",
+        "C": "would",
+        "D": "will"
+      },
+      "answer": "D",
+      "explanation": "“祈使句 + or + 主句（will + 动词原形）”是条件句变体，表示“穿上外套，否则你会感冒”。"
+    },
+    {
+      "id": 10,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "If water reaches 100°C, it _____ into steam.",
+      "options": {
+        "A": "turns",
+        "B": "turns",
+        "C": "will turn",
+        "D": "turned"
+      },
+      "answer": "B",
+      "explanation": "表达客观真理与科学事实时使用零级条件句（Zero Conditional），主句和从句都用一般现在时（it turns）。"
+    },
+    {
+      "id": 11,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Please call me immediately if Peter _____ back from school.",
+      "options": {
+        "A": "come",
+        "B": "will come",
+        "C": "comes",
+        "D": "came"
+      },
+      "answer": "C",
+      "explanation": "主句是祈使句（Please call me），if从句遵循主将从现原则，主语Peter用comes。"
+    },
+    {
+      "id": 12,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "If you eat too many candies, your teeth _____.",
+      "options": {
+        "A": "will ache",
+        "B": "ached",
+        "C": "aches",
+        "D": "have ached"
+      },
+      "answer": "A",
+      "explanation": "If从句是一般现在时（eat），主句表示将要产生的结果，用will ache。"
+    },
+    {
+      "id": 13,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "We will have outdoor activities tomorrow if it _____.",
+      "options": {
+        "A": "isn't snowing",
+        "B": "won't snow",
+        "C": "didn't snow",
+        "D": "doesn't snow"
+      },
+      "answer": "D",
+      "explanation": "If从句的主语是单数第三人称it，一般现在时的否定形式为doesn't snow。"
+    },
+    {
+      "id": 14,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "As long as you _____ your best, your teacher will be proud of you.",
+      "options": {
+        "A": "tried",
+        "B": "try",
+        "C": "will try",
+        "D": "are trying"
+      },
+      "answer": "B",
+      "explanation": "as long as（只要）引导条件状语从句，同样遵循主将从现原则，主语为you，填try。"
+    },
+    {
+      "id": 15,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "If Lily _____ any questions, she always raises her hand in class.",
+      "options": {
+        "A": "had",
+        "B": "will have",
+        "C": "has",
+        "D": "have"
+      },
+      "answer": "C",
+      "explanation": "主句描述经常性习惯（she always raises），因此If从句也用一般现在时（Lily has）。"
+    },
+    {
+      "id": 16,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "If I _____ you, I would take the doctor's advice and get rest immediately.",
+      "options": {
+        "A": "were",
+        "B": "was",
+        "C": "am",
+        "D": "had been"
+      },
+      "answer": "A",
+      "explanation": "考查对现在情况的虚拟语气：If从句谓语动词用过去式，be动词无论主语单复数一律用were。"
+    },
+    {
+      "id": 17,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "If he had woken up ten minutes earlier this morning, he _____ the school bus.",
+      "options": {
+        "A": "didn't miss",
+        "B": "wouldn't miss",
+        "C": "won't have missed",
+        "D": "wouldn't have missed"
+      },
+      "answer": "D",
+      "explanation": "考查对过去情况的虚拟语气：If从句用had + p.p.，主句用would/could/should + have + p.p.。"
+    },
+    {
+      "id": 18,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "I wish I _____ the answer to this difficult math problem right now.",
+      "options": {
+        "A": "know",
+        "B": "knew",
+        "C": "had known",
+        "D": "would know"
+      },
+      "answer": "B",
+      "explanation": "wish后接宾语从句表示与现在事实相反的愿望，从句动词需用过去式（knew）。"
+    },
+    {
+      "id": 19,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "_____ I known that you were coming to Paris, I would have met you at the airport.",
+      "options": {
+        "A": "If",
+        "B": "Were",
+        "C": "Had",
+        "D": "Should"
+      },
+      "answer": "C",
+      "explanation": "考查虚拟条件句的倒装：省略If后，需把had提到主语之前，完整句为'If I had known...'。"
+    },
+    {
+      "id": 20,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "If you had taken the medicine yesterday, you _____ much better now.",
+      "options": {
+        "A": "would feel",
+        "B": "would have felt",
+        "C": "felt",
+        "D": "will feel"
+      },
+      "answer": "A",
+      "explanation": "考查错综时间虚拟语气：从句与过去事实相反（had taken），主句有now表示与现在事实相反（would feel）。"
+    },
+    {
+      "id": 21,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "It is high time that we _____ concrete measures to combat global warming.",
+      "options": {
+        "A": "take",
+        "B": "will take",
+        "C": "have taken",
+        "D": "took"
+      },
+      "answer": "D",
+      "explanation": "It is (high) time that... 句型中从句使用虚拟语气，谓语动词常用过去式（took）或 should + 动词原形。"
+    },
+    {
+      "id": 22,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Without your timely encouragement, I _____ the project last term.",
+      "options": {
+        "A": "would give up",
+        "B": "would have given up",
+        "C": "gave up",
+        "D": "had given up"
+      },
+      "answer": "B",
+      "explanation": "考查含蓄虚拟语气：介词without引导表示对过去情况的假设，主句用would have done。"
+    },
+    {
+      "id": 23,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Jack talks about London as if he _____ there many times before.",
+      "options": {
+        "A": "was",
+        "B": "has been",
+        "C": "had been",
+        "D": "would be"
+      },
+      "answer": "C",
+      "explanation": "as if引导的从句表示与过去事实相反的虚拟时，从句使用过去完成时（had been）。"
+    },
+    {
+      "id": 24,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "_____ it rain tomorrow, the sports meeting would be postponed to next week.",
+      "options": {
+        "A": "Should",
+        "B": "Were",
+        "C": "Had",
+        "D": "If"
+      },
+      "answer": "A",
+      "explanation": "考查对将来情况假设的条件句倒装：原句为If it should rain... 省略if后，Should置于句首。"
+    },
+    {
+      "id": 25,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "I would rather you _____ him the truth yesterday; he was deeply hurt.",
+      "options": {
+        "A": "didn't tell",
+        "B": "haven't told",
+        "C": "wouldn't tell",
+        "D": "hadn't told"
+      },
+      "answer": "D",
+      "explanation": "would rather后接从句，表示与过去事实相反的愿望时，从句谓语动词用过去完成时（hadn't told）。"
+    },
+    {
+      "id": 26,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "But for the heavy traffic, we _____ at the theatre on time yesterday evening.",
+      "options": {
+        "A": "arrived",
+        "B": "would have arrived",
+        "C": "would arrive",
+        "D": "had arrived"
+      },
+      "answer": "B",
+      "explanation": "but for（要不是）表示含蓄虚拟，结合yesterday evening可知是对过去事实的假设，主句用would have arrived。"
+    },
+    {
+      "id": 27,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "If the sun _____ to stop shining, all living creatures on Earth would die.",
+      "options": {
+        "A": "is",
+        "B": "was",
+        "C": "were to",
+        "D": "had been"
+      },
+      "answer": "C",
+      "explanation": "考查对将来极大可能不发生的事实（或假设）的虚拟语气：If + 主语 + were to do / should do。"
+    },
+    {
+      "id": 28,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "If you _____ my advice when choosing your major, you wouldn't be regretful now.",
+      "options": {
+        "A": "had followed",
+        "B": "followed",
+        "C": "follow",
+        "D": "would follow"
+      },
+      "answer": "A",
+      "explanation": "错综时间虚拟语气：从句涉及过去报专业时（If you had followed），主句涉及现在（wouldn't be regretful now）。"
+    },
+    {
+      "id": 29,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The principal suggested that the student council _____ a meeting right away.",
+      "options": {
+        "A": "holds",
+        "B": "held",
+        "C": "will hold",
+        "D": "hold"
+      },
+      "answer": "D",
+      "explanation": "suggest（建议）后接宾语从句时需用虚拟语气，结构为(should) + 动词原形，故用hold。"
+    },
+    {
+      "id": 30,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "_____ you require further assistance regarding your application, please do not hesitate to contact us.",
+      "options": {
+        "A": "Were",
+        "B": "Should",
+        "C": "Had",
+        "D": "If"
+      },
+      "answer": "B",
+      "explanation": "考查商务信函与压轴题常考的倒装句：Should you require = If you should require，表示“如果您需要进一步帮助”。"
+    }
+  ]
+}

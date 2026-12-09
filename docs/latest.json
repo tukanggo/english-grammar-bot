@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "中小学核心语法：名词性从句全景突破 (Noun Clauses: Object, Subject, Predicative & Appositive Clauses)",
-  "teaching_notes": "1. 【核心概念】：名词性从句就像是给句子里的“名词”打了个“替身”。当你想用一整句话来充当主语、宾语、表语或同位语时，这个句子就叫做名词性从句（分别称为主语从句、宾语从句、表语从句和同位语从句）。\n2. 【语法公式与口诀】：\n- 公式：连接词 (that / whether / if / what / where / how / why 等) + 陈述句语序 (主语 + 谓语)。\n- 口诀：名从最爱陈述序，疑问语序切莫用；that无义只连接，what既连又作分（作主/宾/表）；介后表后用whether，if只留宾从里！\n3. 【中小学生易错点】：\n- 语序陷阱：错把疑问句语序带入从句（如错写 *Do you know where is he?*，正确应为 *where he is*）。\n- 引导词混淆：that 在从句中无词义、不作成分；而 what 必须在从句中充当主语、宾语或表语（意为“……的事物”）。\n- if 与 whether 混用：在介词后、句首主语从句、表语从句或与 or not 连用时，只能用 whether，不能用 if。\n4. 【经典例句】：\n- I believe that honesty is the best policy.（宾语从句：我相信诚信是最好的策略。）\n- What makes him happy is playing basketball.（主语从句：让他感到开心的是打篮球。）\n- The main question is whether we can finish the work on time.（表语从句：主要的问题是我们能否按时完成工作。）",
+  "topic": "条件句与虚拟语气全景突破 (Conditionals & Subjunctive Mood: From Real Conditionals to Unreal Wishes)",
+  "teaching_notes": "1. 【核心概念】：条件句就像“魔法机关”——满足前提就会触发结果！真实条件句表示“只要……就……”（完全可能发生）；虚拟语气则是“要是……就好了”（与事实相反的白日梦或遗憾）。\n2. 【语法公式与口诀】：\n   - 零级/一级条件句（真实条件）：主将从现（If + 一般现在时，主句 + will / can / 祈使句）。\n   - 二级条件句（与现在相反）：If + 过去式 (be动词用were)，主句 + would/could + 动词原形。\n   - 三级条件句（与过去相反）：If + had done，主句 + would/could + have done。\n   - 口诀：“真实条件看将来，主将从现不能改；虚拟语气退一步，时态往后倒一格！”\n3. 【中小学生易错点】：\n   - 易错1：If从句混用will（错：If it will rain tomorrow... ❌ 正确：If it rains tomorrow... ✔️）。\n   - 易错2：虚拟语气be动词忘变were（错：If I was a bird... ❌ 正确：If I were a bird... ✔️）。\n   - 易错3：错综时间/倒装忽略助动词（如省略if时忘记将Had/Were/Should提到句首）。\n4. 【经典例句】：\n   - If it is sunny tomorrow, we will go to the park. (如果明天晴朗，我们将去公园。) - 真实条件句\n   - If I were you, I would take a rest right now. (如果我是你，我现在就会休息一下。) - 与现在事实相反\n   - If you had studied harder, you would have passed the exam last week. (如果你当时更努力，你上周就能通过考试了。) - 与过去事实相反",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I think _____ you are right about the answer.",
+      "question": "If it _____ sunny tomorrow, we will go on a picnic.",
       "options": {
-        "A": "that",
-        "B": "what",
-        "C": "where",
-        "D": "which"
+        "A": "will be",
+        "B": "is",
+        "C": "was",
+        "D": "be"
       },
-      "answer": "A",
-      "explanation": "think 后面接陈述句充当宾语从句，用连接词 that，that 仅起连接作用，无实际含义且在口语中常可省略。"
+      "answer": "B",
+      "explanation": "考查真实条件句的“主将从现”原则。If引导的条件状语从句用一般现在时（is）表示将来发生的情况。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Do you know _____ he lives?",
+      "question": "You will miss the school bus if you _____ hurry up.",
       "options": {
-        "A": "who",
-        "B": "where",
-        "C": "what",
-        "D": "which"
+        "A": "don't",
+        "B": "won't",
+        "C": "didn't",
+        "D": "aren't"
       },
-      "answer": "B",
-      "explanation": "询问“住在哪里”，应用表示地点的连接副词 where 引导宾语从句。"
+      "answer": "A",
+      "explanation": "考查条件句主将从现的否定形式。If从句用一般现在时否定句，主语是you，助动词用don't。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Miss Li asked me _____ I had finished my English homework.",
+      "question": "What will you do if you _____ a lost wallet in the playground?",
       "options": {
-        "A": "that",
-        "B": "what",
-        "C": "if",
-        "D": "where"
+        "A": "found",
+        "B": "will find",
+        "C": "find",
+        "D": "are finding"
       },
       "answer": "C",
-      "explanation": "老师问我“是否”完成了作业，用 if 引导宾语从句，意为“是否”。"
+      "explanation": "主句是一般将来时特殊疑问句（What will you do），if从句需用一般现在时find。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I don't remember _____ I put my pencil box yesterday.",
+      "question": "If Tom _____ his homework early, his mother will let him watch TV.",
       "options": {
-        "A": "when",
-        "B": "why",
-        "C": "how",
-        "D": "where"
+        "A": "finish",
+        "B": "will finish",
+        "C": "finished",
+        "D": "finishes"
       },
       "answer": "D",
-      "explanation": "句意为“我不记得昨天把铅笔盒放在哪里了”，应用连接副词 where 引导地点宾语从句。"
+      "explanation": "If从句主语Tom是第三人称单数，在主将从现原则下，动词用单三形式finishes。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Can you tell me _____ the next train leaves?",
+      "question": "If you touch the hot water, you _____ yourself.",
       "options": {
-        "A": "when",
-        "B": "what",
-        "C": "who",
-        "D": "which"
+        "A": "will hurt",
+        "B": "hurt",
+        "C": "hurts",
+        "D": "would hurt"
       },
       "answer": "A",
-      "explanation": "询问“下一班火车什么时候开”，用时间连接副词 when 引导宾语从句。"
+      "explanation": "考查真实条件句的主句形式。If从句是一般现在时（touch），主句用一般将来时will hurt。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Tom wants to know _____ is inside the mystery box.",
+      "question": "_____ it rains tomorrow, we will stay at home and read books.",
       "options": {
-        "A": "how",
-        "B": "what",
-        "C": "why",
-        "D": "that"
+        "A": "Unless",
+        "B": "If",
+        "C": "Because",
+        "D": "So"
       },
       "answer": "B",
-      "explanation": "询问“神秘盒子里面有什么”，what 既引导宾语从句，又在从句中充当主语。"
+      "explanation": "句意：如果明天下雨，我们将留在家看书。If表示“如果”，符合逻辑与句意。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The science teacher told us _____ the earth goes around the sun.",
+      "question": "You won't get good marks in English _____ you practice speaking every day.",
       "options": {
         "A": "if",
-        "B": "where",
-        "C": "that",
-        "D": "whether"
+        "B": "because",
+        "C": "unless",
+        "D": "so"
       },
       "answer": "C",
-      "explanation": "表达客观真理用陈述句充当宾语从句，连接词用 that。"
+      "explanation": "unless相当于if...not（除非……否则）。句意：“除非你每天练习口语，否则你英语拿不到高分。”"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Do you know _____ bike this is? It looks brand new.",
+      "question": "If I _____ free this Saturday, I will go swimming with my brother.",
       "options": {
-        "A": "whose",
-        "B": "who",
-        "C": "where",
-        "D": "why"
+        "A": "am",
+        "B": "will be",
+        "C": "was",
+        "D": "were"
       },
       "answer": "A",
-      "explanation": "询问“这是谁的自行车”，修饰名词 bike 用连接代词 whose（谁的）。"
+      "explanation": "主句是will go，从句表达可能的真实假设，用一般现在时I am free。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Excuse me, could you tell me where _____?",
+      "question": "Put on your heavy coat, or you _____ catch a cold in such cold weather.",
       "options": {
-        "A": "is the city library",
-        "B": "the city library is",
-        "C": "does the city library stay",
-        "D": "the city library does stay"
+        "A": "can",
+        "B": "did",
+        "C": "would",
+        "D": "will"
       },
-      "answer": "B",
-      "explanation": "宾语从句必须使用陈述句语序（主语 + 谓语），即 the city library is，不能用疑问句倒装语序。"
+      "answer": "D",
+      "explanation": "“祈使句 + or + 主句（will + 动词原形）”是条件句变体，表示“穿上外套，否则你会感冒”。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Please tell me _____ you are crying so sadly. What happened?",
+      "question": "If water reaches 100°C, it _____ into steam.",
       "options": {
-        "A": "how",
-        "B": "where",
-        "C": "why",
-        "D": "who"
+        "A": "turns",
+        "B": "turns",
+        "C": "will turn",
+        "D": "turned"
       },
-      "answer": "C",
-      "explanation": "根据后文“发生了什么？”，可知前句是在询问哭泣的原因“为什么”，应用连接副词 why。"
+      "answer": "B",
+      "explanation": "表达客观真理与科学事实时使用零级条件句（Zero Conditional），主句和从句都用一般现在时（it turns）。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I am not sure _____ it will rain tomorrow or not.",
+      "question": "Please call me immediately if Peter _____ back from school.",
       "options": {
-        "A": "that",
-        "B": "whether",
-        "C": "what",
-        "D": "where"
+        "A": "come",
+        "B": "will come",
+        "C": "comes",
+        "D": "came"
       },
-      "answer": "B",
-      "explanation": "句末有 or not 时，通常只能用 whether 与其搭配表示“是否”，不能用 if。"
+      "answer": "C",
+      "explanation": "主句是祈使句（Please call me），if从句遵循主将从现原则，主语Peter用comes。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "She asked me _____ color I preferred, blue or green.",
+      "question": "If you eat too many candies, your teeth _____.",
       "options": {
-        "A": "how",
-        "B": "where",
-        "C": "which",
-        "D": "that"
+        "A": "will ache",
+        "B": "ached",
+        "C": "aches",
+        "D": "have ached"
       },
-      "answer": "C",
-      "explanation": "在给定的范围（蓝色还是绿色）中做出选择，表示“哪一个/哪种”，用连接代词 which 修饰 color。"
+      "answer": "A",
+      "explanation": "If从句是一般现在时（eat），主句表示将要产生的结果，用will ache。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Nobody knows _____ he was absent from school yesterday.",
+      "question": "We will have outdoor activities tomorrow if it _____.",
       "options": {
-        "A": "what",
-        "B": "where",
-        "C": "who",
-        "D": "why"
+        "A": "isn't snowing",
+        "B": "won't snow",
+        "C": "didn't snow",
+        "D": "doesn't snow"
       },
       "answer": "D",
-      "explanation": "句意为“没人知道他昨天为什么缺席”，用连接副词 why 引导原因宾语从句。"
+      "explanation": "If从句的主语是单数第三人称it，一般现在时的否定形式为doesn't snow。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Do you know _____ our headmaster will arrive at the hall?",
+      "question": "As long as you _____ your best, your teacher will be proud of you.",
       "options": {
-        "A": "what",
-        "B": "who",
-        "C": "which",
-        "D": "when"
+        "A": "tried",
+        "B": "try",
+        "C": "will try",
+        "D": "are trying"
       },
-      "answer": "D",
-      "explanation": "询问校长“什么时候”到达礼堂，用连接副词 when 引导时间宾语从句。"
+      "answer": "B",
+      "explanation": "as long as（只要）引导条件状语从句，同样遵循主将从现原则，主语为you，填try。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "My grandmother asked me _____ I was doing in the garden.",
+      "question": "If Lily _____ any questions, she always raises her hand in class.",
       "options": {
-        "A": "where",
-        "B": "why",
-        "C": "how",
-        "D": "what"
+        "A": "had",
+        "B": "will have",
+        "C": "has",
+        "D": "have"
       },
-      "answer": "D",
-      "explanation": "询问“正在做什么”，what 在从句中作动作 doing 的宾语。"
+      "answer": "C",
+      "explanation": "主句描述经常性习惯（she always raises），因此If从句也用一般现在时（Lily has）。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ surprised us most was that the young boy won the national chess championship.",
+      "question": "If I _____ you, I would take the doctor's advice and get rest immediately.",
       "options": {
-        "A": "That",
-        "B": "What",
-        "C": "Which",
-        "D": "It"
+        "A": "were",
+        "B": "was",
+        "C": "am",
+        "D": "had been"
       },
-      "answer": "B",
-      "explanation": "此处为主语从句。what 引导主语从句并在从句中担当主语，相当于 The thing that...（最让我们吃惊的事是……）。"
+      "answer": "A",
+      "explanation": "考查对现在情况的虚拟语气：If从句谓语动词用过去式，be动词无论主语单复数一律用were。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Word came _____ our school basketball team had won the regional championship.",
+      "question": "If he had woken up ten minutes earlier this morning, he _____ the school bus.",
       "options": {
-        "A": "that",
-        "B": "which",
-        "C": "where",
-        "D": "when"
+        "A": "didn't miss",
+        "B": "wouldn't miss",
+        "C": "won't have missed",
+        "D": "wouldn't have missed"
       },
-      "answer": "A",
-      "explanation": "that 引导同位语从句，补充说明抽象名词 word（消息）的具体内容；从句句子结构完整，that 无实义不作成分。"
+      "answer": "D",
+      "explanation": "考查对过去情况的虚拟语气：If从句用had + p.p.，主句用would/could/should + have + p.p.。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The main issue we face now is _____ we can raise enough funds for the project.",
+      "question": "I wish I _____ the answer to this difficult math problem right now.",
       "options": {
-        "A": "if",
-        "B": "what",
-        "C": "whether",
-        "D": "how"
+        "A": "know",
+        "B": "knew",
+        "C": "had known",
+        "D": "would know"
       },
-      "answer": "C",
-      "explanation": "在系动词 is 后面引导表语从句表示“是否”时，只能用 whether，不能用 if。"
+      "answer": "B",
+      "explanation": "wish后接宾语从句表示与现在事实相反的愿望，从句动词需用过去式（knew）。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The manager expressed deep concern about _____ the project could be completed on deadline.",
+      "question": "_____ I known that you were coming to Paris, I would have met you at the airport.",
       "options": {
-        "A": "if",
-        "B": "that",
-        "C": "which",
-        "D": "whether"
+        "A": "If",
+        "B": "Were",
+        "C": "Had",
+        "D": "Should"
       },
-      "answer": "D",
-      "explanation": "在介词（about）后面引导宾语从句表示“是否”时，必须使用 whether，不能使用 if 或 that。"
+      "answer": "C",
+      "explanation": "考查虚拟条件句的倒装：省略If后，需把had提到主语之前，完整句为'If I had known...'。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "We all consider _____ our obligation to protect the environment for future generations.",
+      "question": "If you had taken the medicine yesterday, you _____ much better now.",
       "options": {
-        "A": "it",
-        "B": "this",
-        "C": "that",
-        "D": "what"
+        "A": "would feel",
+        "B": "would have felt",
+        "C": "felt",
+        "D": "will feel"
       },
       "answer": "A",
-      "explanation": "考查形式宾语：it 作形式宾语，真正的宾语是后置的不定式或从句，此处结构为 consider it + 名词/形容词 + to do / that从句。"
+      "explanation": "考查错综时间虚拟语气：从句与过去事实相反（had taken），主句有now表示与现在事实相反（would feel）。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ global warming is worsening year by year is an indisputable truth.",
+      "question": "It is high time that we _____ concrete measures to combat global warming.",
       "options": {
-        "A": "What",
-        "B": "Which",
-        "C": "That",
-        "D": "Whether"
+        "A": "take",
+        "B": "will take",
+        "C": "have taken",
+        "D": "took"
       },
-      "answer": "C",
-      "explanation": "That 引导主语从句，仅起连接作用且陈述客观事实，置于句首时 that 绝不能省略。"
+      "answer": "D",
+      "explanation": "It is (high) time that... 句型中从句使用虚拟语气，谓语动词常用过去式（took）或 should + 动词原形。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "There is no doubt _____ she will pass the Cambridge English exam with distinction.",
+      "question": "Without your timely encouragement, I _____ the project last term.",
       "options": {
-        "A": "whether",
-        "B": "that",
-        "C": "which",
-        "D": "what"
+        "A": "would give up",
+        "B": "would have given up",
+        "C": "gave up",
+        "D": "had given up"
       },
       "answer": "B",
-      "explanation": "固定考纲结构：There is no doubt that...（毫无疑问……），that 引导同位语从句。若为 doubt 否定句则用 that；若是肯定句 (There is some doubt...) 则用 whether。"
+      "explanation": "考查含蓄虚拟语气：介词without引导表示对过去情况的假设，主句用would have done。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ is widely reported that renewable energy will replace fossil fuels in the near future.",
+      "question": "Jack talks about London as if he _____ there many times before.",
       "options": {
-        "A": "It",
-        "B": "That",
-        "C": "What",
-        "D": "As"
+        "A": "was",
+        "B": "has been",
+        "C": "had been",
+        "D": "would be"
       },
-      "answer": "A",
-      "explanation": "固定句式 It is reported that...（据报道……），It 作形式主语，真正的主语是后面 that 引导的从句。"
+      "answer": "C",
+      "explanation": "as if引导的从句表示与过去事实相反的虚拟时，从句使用过去完成时（had been）。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ he stressed in his speech was completely different from _____ he actually did.",
+      "question": "_____ it rain tomorrow, the sports meeting would be postponed to next week.",
       "options": {
-        "A": "That; what",
-        "B": "What; what",
-        "C": "What; that",
-        "D": "That; that"
+        "A": "Should",
+        "B": "Were",
+        "C": "Had",
+        "D": "If"
       },
-      "answer": "B",
-      "explanation": "第一空 what 引导主语从句并在从句中作 stressed 的宾语；第二空 what 引导介词 from 的宾语从句并在从句中作 did 的宾语。"
+      "answer": "A",
+      "explanation": "考查对将来情况假设的条件句倒装：原句为If it should rain... 省略if后，Should置于句首。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "This is _____ he failed to pass the driving test—he was overly nervous during the exam.",
+      "question": "I would rather you _____ him the truth yesterday; he was deeply hurt.",
       "options": {
-        "A": "how",
-        "B": "what",
-        "C": "why",
-        "D": "because"
+        "A": "didn't tell",
+        "B": "haven't told",
+        "C": "wouldn't tell",
+        "D": "hadn't told"
       },
-      "answer": "C",
-      "explanation": "This is why...（这就是为什么……/这就是……的原因）引导表语从句，why 后面接结果；而 This is because... 后面接原因。"
+      "answer": "D",
+      "explanation": "would rather后接从句，表示与过去事实相反的愿望时，从句谓语动词用过去完成时（hadn't told）。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "I have no idea _____ he resigned from his high-paying job so abruptly.",
+      "question": "But for the heavy traffic, we _____ at the theatre on time yesterday evening.",
       "options": {
-        "A": "which",
-        "B": "what",
-        "C": "that",
-        "D": "why"
+        "A": "arrived",
+        "B": "would have arrived",
+        "C": "would arrive",
+        "D": "had arrived"
       },
-      "answer": "D",
-      "explanation": "why 引导同位语从句，修饰抽象名词 idea，解释说明 idea 的具体疑问/原因内容。"
+      "answer": "B",
+      "explanation": "but for（要不是）表示含蓄虚拟，结合yesterday evening可知是对过去事实的假设，主句用would have arrived。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "You can borrow _____ book you are interested in from the reference library.",
+      "question": "If the sun _____ to stop shining, all living creatures on Earth would die.",
       "options": {
-        "A": "whichever",
-        "B": "whatever",
-        "C": "however",
-        "D": "whenever"
+        "A": "is",
+        "B": "was",
+        "C": "were to",
+        "D": "had been"
       },
-      "answer": "A",
-      "explanation": "whichever 修饰名词 book，表示在图书馆有限的书籍范围中“无论哪一本”，引导宾语从句。"
+      "answer": "C",
+      "explanation": "考查对将来极大可能不发生的事实（或假设）的虚拟语气：If + 主语 + were to do / should do。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The principal suggested that the annual sports day _____ until next Friday due to rain.",
+      "question": "If you _____ my advice when choosing your major, you wouldn't be regretful now.",
       "options": {
-        "A": "is postponed",
-        "B": "be postponed",
-        "C": "was postponed",
-        "D": "will be postponed"
+        "A": "had followed",
+        "B": "followed",
+        "C": "follow",
+        "D": "would follow"
       },
-      "answer": "B",
-      "explanation": "suggest（建议）后接宾语从句时，从句动词需用虚拟语气 \"(should) + 动词原形\"，其被动形式为 (should) be postponed，should 省略。"
+      "answer": "A",
+      "explanation": "错综时间虚拟语气：从句涉及过去报专业时（If you had followed），主句涉及现在（wouldn't be regretful now）。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The reason why he was late for the conference was _____ his car broke down on the highway.",
+      "question": "The principal suggested that the student council _____ a meeting right away.",
       "options": {
-        "A": "because",
-        "B": "why",
-        "C": "what",
-        "D": "that"
+        "A": "holds",
+        "B": "held",
+        "C": "will hold",
+        "D": "hold"
       },
       "answer": "D",
-      "explanation": "高考压轴经典考点：The reason why... was that...（……的原因是……），表语从句必须用 that 引导，不能用 because。"
+      "explanation": "suggest（建议）后接宾语从句时需用虚拟语气，结构为(should) + 动词原形，故用hold。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ violates the safety regulations will be suspended from operating the machinery.",
+      "question": "_____ you require further assistance regarding your application, please do not hesitate to contact us.",
       "options": {
-        "A": "Who",
-        "B": "No matter who",
-        "C": "Whoever",
-        "D": "Whom"
+        "A": "Were",
+        "B": "Should",
+        "C": "Had",
+        "D": "If"
       },
-      "answer": "C",
-      "explanation": "Whoever 引导主语从句并在从句中充当主语，相当于 Anyone who...（任何违反……的人）；no matter who 只能引导让步状语从句，不能引导主语从句。"
+      "answer": "B",
+      "explanation": "考查商务信函与压轴题常考的倒装句：Should you require = If you should require，表示“如果您需要进一步帮助”。"
     }
   ]
 }
