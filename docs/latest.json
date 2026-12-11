@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "直接引语与间接引语全景突破 (Reported Speech: Direct & Indirect Speech)",
-  "teaching_notes": "1. 【核心概念】：直接引语是原封不动引用说话人的原话（带有引号）；间接引语是用自己的话转述别人的话（去掉引号）。转述就像玩“传话筒”游戏，需要根据上下文相应调整人称、时态、指示代词和时地状语。\n2. 【语法公式与口诀】：人称变变变：“一随主，二随宾，三不动”（第一人称随主句主语变，第二人称随主句宾语变，第三人称保持不变）。时态降一级：主句动词为过去时（如said/asked），从句时态通常向过去推一步（一般现在变一般过去，现在完成变过去完成）。指示/时地变变变：this→that, now→then, today→that day, tomorrow→the next day。\n3. 【中小学易错点】：① 疑问句变间接引语误用疑问语序（必须用“陈述语序”，即主语在谓语前）；② 祈使句变转述句忘记否定词位置（应为 tell/ask sb NOT to do）；③ 忽视客观真理（即使主句是过去时，表示客观事实或科学真理时从句仍用一般现在时）。\n4. 【经典例句】：\n- Tom said, \"I like milk.\" -> Tom said that he liked milk. (汤姆说他喜欢牛奶。)\n- \"Where are you going?\" Lucy asked me. -> Lucy asked me where I was going. (露西问我要去哪里。)\n- \"Don't talk in class,\" the teacher said. -> The teacher told us not to talk in class. (老师叫我们不要在课堂上说话。)",
+  "topic": "特殊句型与倒装句全景突破 (Special Sentence Structures & Inversion)",
+  "teaching_notes": "1. 【核心概念】：特殊句型就像英语表达里的“聚光灯”与“调味剂”。当我们想表达强烈情感（感叹句）、与对方确认信息（反意疑问句）、聚光强调特定信息（强调句），或者调整正常语序来增强节奏感和表达感染力（倒装句）时，就会使用这些独特结构！\n2. 【语法公式与口诀】：\n   - 感叹句口诀：What 找名词（What + a/an + 形 + 单数名词 / What + 形 + 复数/不可数名词）；How 找形副（How + 形/副 + 主语 + 谓语）。\n   - 反意疑问句口诀：前肯后否，前否后肯；时态人称，前后一致。\n   - 部分倒装公式：否定/半否定词置句首 ➔ 助动词/情态动词/be动词 + 主语 + 实义动词。\n   - 强调句公式：It is/was + 被强调部分 + that/who + 句子其余部分。\n3. 【中小学生易错点】：\n   - 易错点1：感叹句混淆 What 与 How，忽略名词的可数/不可数与单复数。\n   - 易错点2：反意疑问句中忽略含有否定含义的词（如 hardly, seldom, nobody），误以为前句是肯定句。\n   - 易错点3：倒装句中直接将主语和动词颠倒，忘记提取助动词（如误写为 Hardly I had...）。\n4. 【经典例句】：\n   - What a beautiful song she sang!（她唱的歌曲多美妙啊！）\n   - You haven't finished your project, have you?（你还没完成项目，对吧？）\n   - Seldom does he come late for school.（他极少上学迟到。）",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"I am happy today,\" Tom said. -> Tom said that ______ was happy that day.",
+      "question": "______ lovely dog it is! Everyone in the neighborhood likes playing with it.",
       "options": {
-        "A": "he",
-        "B": "I",
-        "C": "you",
-        "D": "she"
+        "A": "What a",
+        "B": "What",
+        "C": "How",
+        "D": "How a"
       },
       "answer": "A",
-      "explanation": "考查人称代词转换。原句主语是第一人称“I”（Tom），转述给别人听时，根据“一随主”口诀，应转换为第三人称单数“he”。"
+      "explanation": "考查感叹句。句中中心词 dog 是可数名词单数，前面有形容词 lovely 修饰，符合结构 'What + a/an + 形容词 + 单数名词 (+ 主谓)!'。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"We play football every Sunday,\" the boys said. -> The boys said that they ______ football every Sunday.",
+      "question": "Look at the high tower! ______ fast the elevator goes!",
       "options": {
-        "A": "play",
-        "B": "are playing",
-        "C": "played",
-        "D": "have played"
+        "A": "What",
+        "B": "What a",
+        "C": "How",
+        "D": "How a"
       },
       "answer": "C",
-      "explanation": "考查基本时态推移。主句动词是过去时“said”，直接引语的一般现在时“play”在间接引语中应降一级变为一般过去时“played”。"
+      "explanation": "考查感叹句。修饰副词 fast，符合结构 'How + 副词 + 主语 + 谓语!'。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"Do you like apples?\" Lily asked me. -> Lily asked me ______ I liked apples.",
+      "question": "Your sister is a doctor at the city hospital, ______?",
       "options": {
-        "A": "that",
-        "B": "if",
-        "C": "what",
-        "D": "where"
+        "A": "is she",
+        "B": "isn't she",
+        "C": "does she",
+        "D": "doesn't she"
       },
       "answer": "B",
-      "explanation": "考查一般疑问句转间接引语。一般疑问句变转述句时，需要用 if 或 whether（意为“是否”）来引导从句。"
+      "explanation": "考查反意疑问句。陈述部分为肯定句（is），疑问尾句遵循“前肯后否”，故用 isn't she。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"Please close the window,\" the teacher said to us. -> The teacher asked us ______ the window.",
+      "question": "Tom can't ride a bicycle without his father's help, ______?",
       "options": {
-        "A": "close",
-        "B": "closing",
-        "C": "closed",
-        "D": "to close"
+        "A": "can't Tom",
+        "B": "can Tom",
+        "C": "can't he",
+        "D": "can he"
       },
       "answer": "D",
-      "explanation": "考查祈使句转间接引语。肯定祈使句转化为间接引语的结构为：ask / tell / order sb to do sth。"
+      "explanation": "考查反意疑问句。前半句含否定词 can't，尾句遵循“前否后肯”，且主语需用代词 he 代替 Tom。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"Don't run in the hallway!\" Mr. Green said to the students. -> Mr. Green told the students ______ in the hallway.",
+      "question": "______ cold weather we are having this winter!",
       "options": {
-        "A": "not to run",
-        "B": "don't run",
-        "C": "to not run",
-        "D": "not running"
+        "A": "What",
+        "B": "What a",
+        "C": "How",
+        "D": "How a"
       },
       "answer": "A",
-      "explanation": "考查否定祈使句转间接引语。否定祈使句转述时公式为 tell / ask sb NOT to do sth，否定词 not 必须放在不定式符号 to 的前面。"
+      "explanation": "考查感叹句。weather 是不可数名词，结构为 'What + 形容词 + 不可数名词 (+ 主谓)!'，不能使用冠词 a/an。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"I can swim fast,\" Jack said. -> Jack said that he ______ swim fast.",
+      "question": "— I really like reading English storybooks after school.\n— ______.",
       "options": {
-        "A": "can",
-        "B": "could",
-        "C": "will",
-        "D": "is able to"
+        "A": "So I do",
+        "B": "So do I",
+        "C": "Neither do I",
+        "D": "Nor I do"
       },
       "answer": "B",
-      "explanation": "考查情态动词的时态推移。主句动词为过去时 said，直接引语中的情态动词 can 应相应变为过去式 could。"
+      "explanation": "考查肯定倒装句“So + 助动词/be/情态动词 + 主语”，表示“我也一样”。陈述句是一般现在时，对应助动词 do。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"This book is interesting,\" Lucy said. -> Lucy said that ______ book was interesting.",
+      "question": "— Ben didn't go to the zoo last Sunday.\n— ______.",
       "options": {
-        "A": "this",
-        "B": "these",
-        "C": "that",
-        "D": "those"
+        "A": "So did I",
+        "B": "So I did",
+        "C": "Neither did I",
+        "D": "Neither I did"
       },
       "answer": "C",
-      "explanation": "考查指示代词的变化。在间接引语中，近指指示代词“this”通常需要转换为远指指示代词“that”。"
+      "explanation": "考查否定倒装句“Neither/Nor + 助动词 + 主语”，表示“我也不……”。上句是一般过去时否定句，故用 Neither did I。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"What is your name?\" the police officer asked the boy. -> The police officer asked the boy what his name ______.",
+      "question": "Listen! Here ______! Get ready to get on.",
       "options": {
-        "A": "is",
-        "B": "are",
-        "C": "has been",
-        "D": "was"
+        "A": "the school bus comes",
+        "B": "is coming the school bus",
+        "C": "come the school bus",
+        "D": "comes the school bus"
       },
       "answer": "D",
-      "explanation": "考查特殊疑问句转换与时态。特殊疑问句变间接引语时保留疑问词，从句用陈述语序（主语在前），动词 is 随主句过去时降级为 was。"
+      "explanation": "考查 Here 开头的完全倒装句。当主语是普通名词（the school bus）时，句子需完全倒装，即 'Here + 谓语动词 + 名词主语'。单数名词对应 comes。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"I will visit my grandmother tomorrow,\" May said. -> May said that she would visit her grandmother ______.",
+      "question": "— Where is our English teacher, Mr. Green?\n— Look! Here ______!",
       "options": {
-        "A": "the next day",
-        "B": "tomorrow",
-        "C": "yesterday",
-        "D": "the day before"
+        "A": "he comes",
+        "B": "comes he",
+        "C": "is he coming",
+        "D": "does he come"
       },
       "answer": "A",
-      "explanation": "考查时间状语转换。直接引语中的“tomorrow”（明天）转换为间接引语时应写作“the next day”或“the following day”。"
+      "explanation": "考查 Here/There 开头的倒装避坑点。如果主语是人称代词（he, she, it等），句子不倒装，结构为 'Here + 代词主语 + 动词'。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"Where do you live?\" Tim asked Ben. -> Tim asked Ben where he ______.",
+      "question": "They enjoyed themselves at the birthday party yesterday, ______?",
       "options": {
-        "A": "lives",
-        "B": "lived",
-        "C": "did live",
-        "D": "is living"
+        "A": "did they",
+        "B": "didn't they",
+        "C": "don't they",
+        "D": "weren't they"
       },
       "answer": "B",
-      "explanation": "考查特殊疑问句的语序与时态。间接引语须用陈述语序“where + 主语(he) + 谓语(lived)”，助动词 do 被省去，live 变为过去式 lived。"
+      "explanation": "考查反意疑问句。前半句是一般过去时肯定句（enjoyed），疑问尾句用否定助动词 didn't they。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"I have finished my homework,\" Amy said. -> Amy said that she ______ her homework.",
+      "question": "I ______ want to visit London one day, even though it is far away.",
       "options": {
-        "A": "has finished",
-        "B": "finishes",
-        "C": "had finished",
-        "D": "was finishing"
+        "A": "am",
+        "B": "doing",
+        "C": "do",
+        "D": "did"
       },
       "answer": "C",
-      "explanation": "考查现在完成时的推移。主句为过去时，直接引语中的现在完成时“have finished”转述时需推移为过去完成时“had finished”。"
+      "explanation": "考查助动词 do 表示强调。在肯定句中，主语后接 do/does/did + 动词原形，用来加强谓语动词语气，意为“确实，真的”。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"Stop talking immediately!\" the librarian said to the children. -> The librarian ordered the children ______ talking immediately.",
+      "question": "______ beautiful kites they are flying in the park!",
       "options": {
-        "A": "stop",
-        "B": "stopping",
-        "C": "stopped",
-        "D": "to stop"
+        "A": "How",
+        "B": "How a",
+        "C": "What a",
+        "D": "What"
       },
       "answer": "D",
-      "explanation": "考查命令祈使句转换。order sb to do sth 表示“命令某人做某事”，后接动词不定式作宾语补足语。"
+      "explanation": "考查感叹句。中心词 kites 为复数名词，结构为 'What + 形容词 + 复数名词 (+ 主谓)!'。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"Is it raining outside?\" Dad asked. -> Dad asked ______ it was raining outside.",
+      "question": "Lily has got a new computer for her online classes, ______?",
       "options": {
-        "A": "if",
-        "B": "that",
-        "C": "what",
-        "D": "which"
+        "A": "hasn't she",
+        "B": "has she",
+        "C": "doesn't she",
+        "D": "isn't she"
       },
       "answer": "A",
-      "explanation": "考查一般疑问句引导词。直接引语为一般疑问句“Is it raining...?”，转述时需要填入引导词 if（或 whether）。"
+      "explanation": "考查含有 has got 结构的反意疑问句。疑问尾句直接用 hasn't she。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"I bought a new bicycle yesterday,\" Peter said. -> Peter said that he had bought a new bicycle ______.",
+      "question": "______ exciting the football match between the two schools was!",
       "options": {
-        "A": "yesterday",
-        "B": "the next day",
-        "C": "the day before",
-        "D": "today"
+        "A": "What",
+        "B": "How",
+        "C": "What an",
+        "D": "How an"
       },
-      "answer": "C",
-      "explanation": "考查时间状语“yesterday”的转换。在间接引语中，yesterday（昨天）需转换为 the day before（前一天）或 the previous day。"
+      "answer": "B",
+      "explanation": "考查感叹句。修饰形容词 exciting，结构为 'How + 形容词 + 主语 + 谓语!'。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "\"Are you coming to my birthday party?\" Sarah asked Mike. -> Sarah asked Mike if ______ was coming to her birthday party.",
+      "question": "Let's work together to clean up the classroom after school, ______?",
       "options": {
-        "A": "you",
-        "B": "he",
-        "C": "I",
-        "D": "she"
+        "A": "will you",
+        "B": "don't we",
+        "C": "shall we",
+        "D": "do we"
       },
-      "answer": "B",
-      "explanation": "考查第二人称的转述转换。口诀“二随宾”——直接引语中的第二人称 you 指的是听者 Mike，因此在间接引语中应调整为第三人称单数 he。"
+      "answer": "C",
+      "explanation": "考查 Let's 祈使句的反意疑问句。以 Let's（包含听者）开头的祈使句，附加疑问部分固定使用 shall we?。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"The Earth revolves around the Sun,\" the physics teacher explained. -> The physics teacher explained that the Earth ______ around the Sun.",
+      "question": "Never ______ such a brilliant fireworks display in my life before coming to Shanghai.",
       "options": {
-        "A": "revolved",
-        "B": "revolves",
-        "C": "had revolved",
-        "D": "would revolve"
+        "A": "I have seen",
+        "B": "I saw",
+        "C": "did I see",
+        "D": "have I seen"
       },
-      "answer": "B",
-      "explanation": "考查间接引语的时态特例（客观真理）。虽然主句动词为过去时 explained，但从句表达的是自然规律与客观真理，时态保持一般现在时 revolves 不变。"
+      "answer": "D",
+      "explanation": "考查否定副词置于句首的部分倒装。否定词 Never 位于句首时，句子需部分倒装，且结合经验用现在完成时 have I seen。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"Why did you leave the meeting so early?\" Susan asked Henry. -> Susan asked Henry why ______ the meeting so early.",
+      "question": "Hardly ______ the stage when the whole audience burst into cheers.",
       "options": {
-        "A": "did he leave",
-        "B": "he leaves",
-        "C": "had he left",
-        "D": "he had left"
+        "A": "had the singer stepped onto",
+        "B": "the singer had stepped onto",
+        "C": "did the singer step onto",
+        "D": "the singer stepped onto"
       },
-      "answer": "D",
-      "explanation": "考查中学考纲常考陷阱：陈述语序与过去完成时。原句是一般过去时的特殊疑问句，转述时必须采用“疑问词(why) + 主语(he) + 谓语(had left)”的陈述语序，且一般过去时需降级为过去完成时。"
+      "answer": "A",
+      "explanation": "考查 'Hardly... when...' 句型。Hardly 置于句首时主句需部分倒装，且主句应用过去完成时 had + 主语 + p.p.。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"Let's go for a picnic this weekend,\" David suggested. -> David suggested ______ for a picnic that weekend.",
+      "question": "Not only ______ fluent French, but he is also capable of speaking German.",
       "options": {
-        "A": "going",
-        "B": "to go",
-        "C": "them to go",
-        "D": "go"
+        "A": "he speaks",
+        "B": "does he speak",
+        "C": "he does speak",
+        "D": "is he speaking"
       },
-      "answer": "A",
-      "explanation": "考查高阶转述动词 suggest 的句型。suggest 的用法为 suggest doing sth 或 suggest that sb (should) do sth，不可使用 suggest sb to do sth。"
+      "answer": "B",
+      "explanation": "考查 'Not only... but also...' 置于句首时的部分倒装。Not only 引导前一个分句时需部分倒装，一般现在时借助助动词 does。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"I didn't break the glass vase!\" Mark insisted. -> Mark denied ______ the glass vase.",
+      "question": "It was in the old library ______ Peter found the valuable ancient manuscript.",
       "options": {
-        "A": "to break",
-        "B": "break",
-        "C": "breaking",
-        "D": "to having broken"
+        "A": "where",
+        "B": "which",
+        "C": "that",
+        "D": "when"
       },
       "answer": "C",
-      "explanation": "考查转述动词 deny 的用法。表达“否认做过某事”用 deny doing sth 或 deny having done sth，因此选择 breaking。"
+      "explanation": "考查强调句型。强调句结构为 'It is/was + 被强调部分 + that/who...'。本句强调地点状语 in the old library，还原后为完整句，故填 that。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"You must submit your projects by Friday,\" the professor instructed. -> The professor insisted that we ______ our projects by Friday.",
+      "question": "It was Professor Davis ______ delivered the keynote speech at the conference yesterday.",
       "options": {
-        "A": "submitted",
-        "B": "submit",
-        "C": "will submit",
-        "D": "have submitted"
+        "A": "which",
+        "B": "whom",
+        "C": "whose",
+        "D": "who"
       },
-      "answer": "B",
-      "explanation": "考查转述句中的虚拟语气。insist 表示“坚持要求/主张”时，其宾语从句谓语必须用虚拟语气 (should) + 动词原形 submit。"
+      "answer": "D",
+      "explanation": "考查强调句型强调人。被强调部分是主语 Professor Davis（指人），此处可用 who 或 that。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"If I were you, I would accept the job offer,\" Alice told me. -> Alice advised me ______ the job offer.",
+      "question": "She seldom complains about her heavy workload, ______?",
       "options": {
-        "A": "accepting",
-        "B": "that I accept",
-        "C": "accepted",
-        "D": "to accept"
+        "A": "does she",
+        "B": "doesn't she",
+        "C": "is she",
+        "D": "isn't she"
       },
-      "answer": "D",
-      "explanation": "考查提建议类句型（If I were you...）的语义归纳转换。直接引语是在给建议，用转述动词 advise 时应搭配 advise sb to do sth。"
+      "answer": "A",
+      "explanation": "考查半否定词在反意疑问句中的考点。seldom 意为“很少”，表示否定含义，根据“前否后肯”，疑问尾句用肯定形式 does she?"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"Where have you hidden the stolen money?\" the detective asked the suspect. -> The detective asked the suspect where he ______ the stolen money.",
+      "question": "Nobody came to assist him with the project when he was in trouble, ______?",
       "options": {
-        "A": "had hidden",
-        "B": "has hidden",
-        "C": "did hide",
-        "D": "was hiding"
+        "A": "didn't they",
+        "B": "did they",
+        "C": "didn't he",
+        "D": "did he"
       },
-      "answer": "A",
-      "explanation": "考查完成时态推移与陈述语序。直接引语为现在完成时（have hidden），主句为过去时 asked，从句应推移为过去完成时 had hidden，且保持主语（he）在前、谓语在后的陈述语序。"
+      "answer": "B",
+      "explanation": "考查否定不定代词做主语的反意疑问句。主语为 Nobody（表否定概念并指代人），尾句用肯定，且指人的代词用 they，故为 did they?"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"I had already left when the alarm sounded,\" Paul said. -> Paul said that he ______ already left when the alarm sounded.",
+      "question": "Only by working together as a team ______ these challenging tasks efficiently.",
       "options": {
-        "A": "has",
-        "B": "was",
-        "C": "had",
-        "D": "would have"
+        "A": "we can complete",
+        "B": "can we complete",
+        "C": "we completed",
+        "D": "did complete we"
       },
-      "answer": "C",
-      "explanation": "考查过去完成时的时态不变原则。直接引语中本身已经是过去完成时（had left），在间接引语中时态无法再往过去推移，因此保持过去完成时 had不变。"
+      "answer": "B",
+      "explanation": "考查 'Only + 介词短语' 置于句首时的部分倒装。情态动词 can 需提到主语 we 之前。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"Shall I carry those heavy bags for you?\" Liam asked the old lady. -> Liam offered ______ the heavy bags for the old lady.",
+      "question": "At the top of the steep hill ______ that was built in the 18th century.",
       "options": {
-        "A": "carrying",
-        "B": "to carry",
-        "C": "that he carries",
-        "D": "carried"
+        "A": "an old tower stands",
+        "B": "does an old tower stand",
+        "C": "is standing an old tower",
+        "D": "stands an old tower"
       },
-      "answer": "B",
-      "explanation": "考查转述动词 offer 的表意转换。直接引语“Shall I do sth?”属于主动提供帮助，转述时改写为 offer to do sth。"
+      "answer": "D",
+      "explanation": "考查地点状语置于句首的完全倒装。当表示地点的介词短语在句首，且主语为普通名词（an old tower）时，谓语动词（stands）直接提到主语之前。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"How often do you work out at the gym?\" the personal trainer asked him. -> The personal trainer asked him how often ______ at the gym.",
+      "question": "______ that all the students were deeply moved by her speech.",
       "options": {
-        "A": "did he work out",
-        "B": "does he work out",
-        "C": "he works out",
-        "D": "he worked out"
+        "A": "So sweet was her voice",
+        "B": "So sweet her voice was",
+        "C": "Such sweet was her voice",
+        "D": "Such her voice was sweet"
       },
-      "answer": "D",
-      "explanation": "考查疑问句转陈述语序陷阱。间接引语中绝对不可包含助动词 did/does 构成的疑问语序（排除 A、B）。结合主句过去时，应该用陈述语序 + 一般过去时 he worked out。"
+      "answer": "A",
+      "explanation": "考查 'So + 形容词' 位于句首引导的部分倒装。原句为 'Her voice was so sweet that...'，倒装后为 'So sweet was her voice that...'。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"Don't forget to lock the door before leaving!\" Mum said to me. -> Mum reminded me ______ the door before leaving.",
+      "question": "Don't touch any of the delicate exhibits in the museum, ______?",
       "options": {
-        "A": "to lock",
-        "B": "not to lock",
-        "C": "locking",
-        "D": "that I don't lock"
+        "A": "shall we",
+        "B": "will you",
+        "C": "don't you",
+        "D": "do you"
       },
-      "answer": "A",
-      "explanation": "考查意图类转述动词 remind。“Don't forget to do sth”（不要忘记做某事）等同于“提醒某人去做某事”，因此转换为 remind sb to do sth。"
+      "answer": "B",
+      "explanation": "考查否定祈使句的反意疑问句。否定祈使句（Don't do...）后加疑问尾句，固定使用 will you?"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"I will call you as soon as I arrive in London,\" Sam promised. -> Sam promised that he ______ me as soon as he arrived in London.",
+      "question": "Was it because of his illness ______ he was absent from the important meeting?",
       "options": {
-        "A": "will call",
-        "B": "calls",
-        "C": "would call",
-        "D": "had called"
+        "A": "why",
+        "B": "reason",
+        "C": "that",
+        "D": "which"
       },
       "answer": "C",
-      "explanation": "考查过去将来时转换。主句谓语动词为过去时 promised，直接引语中的一般将来时 will call 必须转换为过去将来时 would call。"
+      "explanation": "考查强调句型的一般疑问句形式：'Is/Was it + 被强调部分 + that...?'。本句强调原因状语 because of his illness，连接词须用 that。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"Why don't we try the new Italian restaurant tonight?\" Chloe suggested. -> Chloe suggested that they ______ the new Italian restaurant that night.",
+      "question": "Little ______ that their plan had already been discovered by the enemy.",
       "options": {
-        "A": "try",
-        "B": "tried",
-        "C": "will try",
-        "D": "trying"
+        "A": "they realized",
+        "B": "had they realized",
+        "C": "they did realize",
+        "D": "did they realize"
       },
-      "answer": "A",
-      "explanation": "考查 suggest that从句中的虚拟语气。suggest 引导的宾语从句须用 (should) + 动词原形，此处省略了 should，直接用原形 try。"
+      "answer": "D",
+      "explanation": "考查否定副词 Little 置于句首的部分倒装。Little 表否定，修饰谓语动词，句子用部分倒装，过去时借助助动词 did 倒装为 did they realize。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"Can you tell me where the nearest post office is?\" the tourist asked. -> The tourist asked me if I could tell him where the nearest post office ______.",
+      "question": "David hasn't finished his homework yet, ______ any intention of starting it tonight.",
       "options": {
-        "A": "is",
-        "B": "was",
-        "C": "had been",
-        "D": "has been"
+        "A": "nor has he",
+        "B": "nor he has",
+        "C": "neither he does have",
+        "D": "so he hasn't"
       },
-      "answer": "B",
-      "explanation": "考查双重从句中的时态与语序。间接引语嵌套的 where 从句需要用陈述语序（the nearest post office在系动词前），且系动词 is 随主句过去时降级为 was。"
+      "answer": "A",
+      "explanation": "考查 Nor 引导的否定倒装句。Nor 引导分句补充否定事实时，分句需部分倒装，前半句为现在完成时，后半句倒装为 nor has he。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"I must study hard for the upcoming public exam,\" Leo said. -> Leo said that he ______ study hard for the upcoming public exam.",
+      "question": "It was not until midnight ______ the firefighters finally put out the giant forest fire.",
       "options": {
-        "A": "must to",
-        "B": "has to",
-        "C": "should have to",
-        "D": "had to"
+        "A": "when",
+        "B": "that",
+        "C": "which",
+        "D": "before"
       },
-      "answer": "D",
-      "explanation": "考查情态动词 must 的过去时转述。表示义务、客观必要的 must 在主句为过去时的间接引语中，通常转述为 had to。"
+      "answer": "B",
+      "explanation": "考查 'It is/was not until... that...' 强调句型。该句型被强调部分为 'not until midnight'，从句连接词固定为 that。"
     }
   ]
 }
