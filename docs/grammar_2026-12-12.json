@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-12",
+  "target_audience": "Primary & Secondary School (Ages 9-17)",
+  "topic": "介词与介词短语全景突破 (Prepositions & Prepositional Phrases)",
+  "teaching_notes": "1. 【核心概念】：介词（Preposition）是英语中的“定位导航仪”与“粘合剂”。它不能单独充当句子成分，必须放在名词、代词或动名词前面（pre-position = 前置），用来精准表达时间、地点、方向、工具或逻辑关系。\n2. 【口诀/公式】：\n  • 时间介词口诀：“点用 at，天用 on，年月季节 in 来罩；具体某一天的早中晚，on 字千万不能少！”\n  • 方位介词口诀：“in 在里面 on 在上，under 在下别弄错；at 站在具体点，between 两者中间坐。”\n  • 高阶短语结构：介词 + 名词/动名词（如 in spite of doing, prevent...from doing）。\n3. 【避坑指南】：\n  • 混淆 besides (除…之外还有) 与 except (除…之外扣除)。\n  • 混淆 on time (按时、准时) 与 in time (及时)。\n  • 忽视固定搭配：如 arrive at (小地点) / arrive in (大地点)、be good at、congratulate...on。\n4. 【经典例句】：\n  • We will have an important English exam on Monday morning.（我们将在周一上午举行一场重要的英语考试。）\n  • The cat is lying comfortably under the table.（小猫正舒适地躺在桌子下面。）\n  • In spite of the heavy rain, they finished the football match.（尽管下着大雨，他们还是完成了足球比赛。）",
+  "questions": [
+    {
+      "id": 1,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "My little brother usually gets up ______ 6:30 every morning.",
+      "options": {
+        "A": "on",
+        "B": "at",
+        "C": "in",
+        "D": "for"
+      },
+      "answer": "B",
+      "explanation": "考查时间介词的用法。表示具体的时刻（如 6:30）前用介词 at。"
+    },
+    {
+      "id": 2,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "We don't need to go to school ______ Saturday and Sunday.",
+      "options": {
+        "A": "on",
+        "B": "at",
+        "C": "in",
+        "D": "to"
+      },
+      "answer": "A",
+      "explanation": "考查时间介词的用法。在具体的星期几（Saturday, Sunday）前应用介词 on。"
+    },
+    {
+      "id": 3,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "It is often very hot in southern China ______ summer.",
+      "options": {
+        "A": "at",
+        "B": "on",
+        "C": "in",
+        "D": "under"
+      },
+      "answer": "C",
+      "explanation": "考查时间介词的用法。在季节（summer）、月份、年份前用介词 in。"
+    },
+    {
+      "id": 4,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The newly built library is located ______ the bank and the park.",
+      "options": {
+        "A": "among",
+        "B": "beside",
+        "C": "inside",
+        "D": "between"
+      },
+      "answer": "D",
+      "explanation": "考查方位介词。between...and... 意为“在……和……之间”，用于两者之间。"
+    },
+    {
+      "id": 5,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Look! The lazy puppy is sleeping ______ the dining table.",
+      "options": {
+        "A": "under",
+        "B": "on",
+        "C": "at",
+        "D": "into"
+      },
+      "answer": "A",
+      "explanation": "考查方位介词。根据语境“在餐桌下方”，用介词 under 表示在……正下方。"
+    },
+    {
+      "id": 6,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The English teacher stood ______ the classroom and began to deliver the lesson.",
+      "options": {
+        "A": "next to",
+        "B": "under",
+        "C": "in front of",
+        "D": "behind"
+      },
+      "answer": "C",
+      "explanation": "考查方位介词短语。in front of 意为“在……的前面（外部）”，老师站在教室前方授课。"
+    },
+    {
+      "id": 7,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "My father goes to his office ______ subway every workday.",
+      "options": {
+        "A": "in",
+        "B": "by",
+        "C": "with",
+        "D": "on"
+      },
+      "answer": "B",
+      "explanation": "考查交通方式介词。“by + 交通工具单数（无冠词）”表示乘坐某种交通工具，如 by subway。"
+    },
+    {
+      "id": 8,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Please fill out this application form ______ a black pen.",
+      "options": {
+        "A": "by",
+        "B": "on",
+        "C": "for",
+        "D": "with"
+      },
+      "answer": "D",
+      "explanation": "考查工具介词。表示“使用某种具体工具（如笔、刀）”用介词 with。"
+    },
+    {
+      "id": 9,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The primary students are carefully listening ______ the teacher's instructions.",
+      "options": {
+        "A": "to",
+        "B": "at",
+        "C": "for",
+        "D": "in"
+      },
+      "answer": "A",
+      "explanation": "考查动词与介词的固定搭配。listen 为不及物动词，后接听的对象时需跟介词 to。"
+    },
+    {
+      "id": 10,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Lily is very talented. She is exceptionally good ______ playing the violin.",
+      "options": {
+        "A": "in",
+        "B": "for",
+        "C": "at",
+        "D": "on"
+      },
+      "answer": "C",
+      "explanation": "考查形容词短语搭配。be good at 意为“擅长于……”，at 后接动名词 playing。"
+    },
+    {
+      "id": 11,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "I agreed to meet my best friend ______ the main entrance of the shopping mall.",
+      "options": {
+        "A": "in",
+        "B": "at",
+        "C": "on",
+        "D": "over"
+      },
+      "answer": "B",
+      "explanation": "考查地点介词。表示在具体的某一点或小地点（如大门口、车站）前用介词 at。"
+    },
+    {
+      "id": 12,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The famous university was established ______ 1988.",
+      "options": {
+        "A": "at",
+        "B": "on",
+        "C": "by",
+        "D": "in"
+      },
+      "answer": "D",
+      "explanation": "考查时间介词。表示在某一年份前必须使用介词 in。"
+    },
+    {
+      "id": 13,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "During the winter holiday, our family is going to fly ______ London.",
+      "options": {
+        "A": "to",
+        "B": "at",
+        "C": "in",
+        "D": "for"
+      },
+      "answer": "A",
+      "explanation": "考查方向介词。fly to / go to 表示“飞往/去往某地”，介词 to 表目的地。"
+    },
+    {
+      "id": 14,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The exciting school sports day will take place ______ the morning of October 12th.",
+      "options": {
+        "A": "in",
+        "B": "on",
+        "C": "at",
+        "D": "with"
+      },
+      "answer": "B",
+      "explanation": "考查时间介词易错点。当 morning 有具体日期（October 12th）修饰限定时，前用介词 on 而不用 in。"
+    },
+    {
+      "id": 15,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "There is a small garden ______ the main school building.",
+      "options": {
+        "A": "on",
+        "B": "at",
+        "C": "behind",
+        "D": "into"
+      },
+      "answer": "C",
+      "explanation": "考查方位介词。behind 意为“在……后面”，符合“教学主楼后面有一个小花园”的语义。"
+    },
+    {
+      "id": 16,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "______ English and French, the new exchange student can also speak fluent Spanish.",
+      "options": {
+        "A": "Except",
+        "B": "Except for",
+        "C": "Beside",
+        "D": "Besides"
+      },
+      "answer": "D",
+      "explanation": "考查介词辨析。besides 意为“除……之外（还有）”，表递进包含；except 意为“除……之外（排除）”。"
+    },
+    {
+      "id": 17,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The open-air concert was unfortunately canceled ______ the sudden violent storm.",
+      "options": {
+        "A": "due to",
+        "B": "because",
+        "C": "as a result",
+        "D": "lead to"
+      },
+      "answer": "A",
+      "explanation": "考查原因介词短语。due to 意为“由于”，后接名词短语；because 是连词，后接句子。"
+    },
+    {
+      "id": 18,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "______ the severe weather conditions, the rescue team successfully reached the trapped hikers.",
+      "options": {
+        "A": "Although",
+        "B": "In spite of",
+        "C": "Despite of",
+        "D": "Even though"
+      },
+      "answer": "B",
+      "explanation": "考查让步介词短语。in spite of 等同于 despite（意为“尽管”），后接名词短语；despite 不能加 of；although/even though 为连词。"
+    },
+    {
+      "id": 19,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "This innovative software is highly competitive ______ both user experience and security.",
+      "options": {
+        "A": "in spite of",
+        "B": "in front of",
+        "C": "in terms of",
+        "D": "in order to"
+      },
+      "answer": "C",
+      "explanation": "考查复合介词短语。in terms of 意为“就……而言；在……方面”，在句中作状语表达对比维度。"
+    },
+    {
+      "id": 20,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The principal warmly congratulated the team members ______ winning the national championship.",
+      "options": {
+        "A": "on",
+        "B": "for",
+        "C": "at",
+        "D": "with"
+      },
+      "answer": "A",
+      "explanation": "考查动词固定搭配。congratulate somebody on (doing) something 意为“就某事向某人祝贺”。"
+    },
+    {
+      "id": 21,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Strict environmental regulations were introduced to prevent companies ______ polluting the river.",
+      "options": {
+        "A": "to",
+        "B": "with",
+        "C": "by",
+        "D": "from"
+      },
+      "answer": "D",
+      "explanation": "考查动词固定搭配。prevent/stop/keep somebody/something from doing something 意为“阻止某人/某物做某事”。"
+    },
+    {
+      "id": 22,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "As a senior network administrator, Mr. Davis is thoroughly familiar ______ the system's security protocol.",
+      "options": {
+        "A": "to",
+        "B": "with",
+        "C": "at",
+        "D": "in"
+      },
+      "answer": "B",
+      "explanation": "考查形容词介词搭配。be familiar with 意为“人熟悉某事/某物”；be familiar to 则表示“某事/某物为某人所熟悉”。主语是人 Mr. Davis，故用 with。"
+    },
+    {
+      "id": 23,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "If we hurry up and catch the next train, we will arrive at the hall just ______ time for the ceremony.",
+      "options": {
+        "A": "on",
+        "B": "at",
+        "C": "in",
+        "D": "for"
+      },
+      "answer": "C",
+      "explanation": "考查时间介词短语辨析。in time 意为“及时（赶上）”；on time 意为“准时，按时”。根据句意“赶上典礼”应选用 in time。"
+    },
+    {
+      "id": 24,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The historic cottage is peacefully hidden ______ the thick pine trees in the valley.",
+      "options": {
+        "A": "among",
+        "B": "between",
+        "C": "across",
+        "D": "along"
+      },
+      "answer": "A",
+      "explanation": "考查方位介词辨析。among 表示在三者或三者以上的群体之中（trees 为复数群体）；between 通常指在两者之间。"
+    },
+    {
+      "id": 25,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Students are strongly encouraged to solve conflicts through calm dialogue ______ resorting to violence.",
+      "options": {
+        "A": "in order to",
+        "B": "because of",
+        "C": "according to",
+        "D": "instead of"
+      },
+      "answer": "D",
+      "explanation": "考查介词短语辨析。instead of 意为“代替，而不是”，后接动名词 resorting。"
+    },
+    {
+      "id": 26,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Continuous effort and self-discipline are widely regarded as the key ______ mastering a foreign language.",
+      "options": {
+        "A": "for",
+        "B": "to",
+        "C": "of",
+        "D": "in"
+      },
+      "answer": "B",
+      "explanation": "考查名词固定搭配。the key to (doing) something 意为“做某事的关键”，这里的 to 是介词，后接动名词 mastering。"
+    },
+    {
+      "id": 27,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The defense lawyer argued that the police had no clear evidence to accuse his client ______ the crime.",
+      "options": {
+        "A": "with",
+        "B": "for",
+        "C": "of",
+        "D": "about"
+      },
+      "answer": "C",
+      "explanation": "考查动词固定搭配。accuse somebody of something 意为“指控/控告某人犯有某种罪行或过错”。"
+    },
+    {
+      "id": 28,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The scientific expedition crossed the vast desert ______ modern satellite navigation equipment.",
+      "options": {
+        "A": "by means of",
+        "B": "in spite of",
+        "C": "in front of",
+        "D": "for the purpose of"
+      },
+      "answer": "A",
+      "explanation": "考查复合介词短语。by means of 意为“借助……手段；通过……方式”，符合句意“借助现代卫星导航设备”。"
+    },
+    {
+      "id": 29,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The student council president delivered an inspiring speech ______ all the graduating students.",
+      "options": {
+        "A": "in charge of",
+        "B": "in search of",
+        "C": "in memory of",
+        "D": "on behalf of"
+      },
+      "answer": "D",
+      "explanation": "考查介词短语辨析。on behalf of 意为“代表……（利益/立场）”；in charge of 负责；in search of 寻找；in memory of 纪念。"
+    },
+    {
+      "id": 30,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "In contrast ______ his brother who prefers quiet indoor activities, Mark enjoys outdoor adventures.",
+      "options": {
+        "A": "for",
+        "B": "to",
+        "C": "about",
+        "D": "inside"
+      },
+      "answer": "B",
+      "explanation": "考查固定短语。in contrast to/with 意为“与……形成对比；与……截然不同”。选项中用 to。"
+    }
+  ]
+}

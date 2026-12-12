@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "特殊句型与倒装句全景突破 (Special Sentence Structures & Inversion)",
-  "teaching_notes": "1. 【核心概念】：特殊句型就像英语表达里的“聚光灯”与“调味剂”。当我们想表达强烈情感（感叹句）、与对方确认信息（反意疑问句）、聚光强调特定信息（强调句），或者调整正常语序来增强节奏感和表达感染力（倒装句）时，就会使用这些独特结构！\n2. 【语法公式与口诀】：\n   - 感叹句口诀：What 找名词（What + a/an + 形 + 单数名词 / What + 形 + 复数/不可数名词）；How 找形副（How + 形/副 + 主语 + 谓语）。\n   - 反意疑问句口诀：前肯后否，前否后肯；时态人称，前后一致。\n   - 部分倒装公式：否定/半否定词置句首 ➔ 助动词/情态动词/be动词 + 主语 + 实义动词。\n   - 强调句公式：It is/was + 被强调部分 + that/who + 句子其余部分。\n3. 【中小学生易错点】：\n   - 易错点1：感叹句混淆 What 与 How，忽略名词的可数/不可数与单复数。\n   - 易错点2：反意疑问句中忽略含有否定含义的词（如 hardly, seldom, nobody），误以为前句是肯定句。\n   - 易错点3：倒装句中直接将主语和动词颠倒，忘记提取助动词（如误写为 Hardly I had...）。\n4. 【经典例句】：\n   - What a beautiful song she sang!（她唱的歌曲多美妙啊！）\n   - You haven't finished your project, have you?（你还没完成项目，对吧？）\n   - Seldom does he come late for school.（他极少上学迟到。）",
+  "topic": "介词与介词短语全景突破 (Prepositions & Prepositional Phrases)",
+  "teaching_notes": "1. 【核心概念】：介词（Preposition）是英语中的“定位导航仪”与“粘合剂”。它不能单独充当句子成分，必须放在名词、代词或动名词前面（pre-position = 前置），用来精准表达时间、地点、方向、工具或逻辑关系。\n2. 【口诀/公式】：\n  • 时间介词口诀：“点用 at，天用 on，年月季节 in 来罩；具体某一天的早中晚，on 字千万不能少！”\n  • 方位介词口诀：“in 在里面 on 在上，under 在下别弄错；at 站在具体点，between 两者中间坐。”\n  • 高阶短语结构：介词 + 名词/动名词（如 in spite of doing, prevent...from doing）。\n3. 【避坑指南】：\n  • 混淆 besides (除…之外还有) 与 except (除…之外扣除)。\n  • 混淆 on time (按时、准时) 与 in time (及时)。\n  • 忽视固定搭配：如 arrive at (小地点) / arrive in (大地点)、be good at、congratulate...on。\n4. 【经典例句】：\n  • We will have an important English exam on Monday morning.（我们将在周一上午举行一场重要的英语考试。）\n  • The cat is lying comfortably under the table.（小猫正舒适地躺在桌子下面。）\n  • In spite of the heavy rain, they finished the football match.（尽管下着大雨，他们还是完成了足球比赛。）",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "______ lovely dog it is! Everyone in the neighborhood likes playing with it.",
+      "question": "My little brother usually gets up ______ 6:30 every morning.",
       "options": {
-        "A": "What a",
-        "B": "What",
-        "C": "How",
-        "D": "How a"
+        "A": "on",
+        "B": "at",
+        "C": "in",
+        "D": "for"
       },
-      "answer": "A",
-      "explanation": "考查感叹句。句中中心词 dog 是可数名词单数，前面有形容词 lovely 修饰，符合结构 'What + a/an + 形容词 + 单数名词 (+ 主谓)!'。"
+      "answer": "B",
+      "explanation": "考查时间介词的用法。表示具体的时刻（如 6:30）前用介词 at。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Look at the high tower! ______ fast the elevator goes!",
+      "question": "We don't need to go to school ______ Saturday and Sunday.",
       "options": {
-        "A": "What",
-        "B": "What a",
-        "C": "How",
-        "D": "How a"
+        "A": "on",
+        "B": "at",
+        "C": "in",
+        "D": "to"
       },
-      "answer": "C",
-      "explanation": "考查感叹句。修饰副词 fast，符合结构 'How + 副词 + 主语 + 谓语!'。"
+      "answer": "A",
+      "explanation": "考查时间介词的用法。在具体的星期几（Saturday, Sunday）前应用介词 on。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Your sister is a doctor at the city hospital, ______?",
+      "question": "It is often very hot in southern China ______ summer.",
       "options": {
-        "A": "is she",
-        "B": "isn't she",
-        "C": "does she",
-        "D": "doesn't she"
+        "A": "at",
+        "B": "on",
+        "C": "in",
+        "D": "under"
       },
-      "answer": "B",
-      "explanation": "考查反意疑问句。陈述部分为肯定句（is），疑问尾句遵循“前肯后否”，故用 isn't she。"
+      "answer": "C",
+      "explanation": "考查时间介词的用法。在季节（summer）、月份、年份前用介词 in。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Tom can't ride a bicycle without his father's help, ______?",
+      "question": "The newly built library is located ______ the bank and the park.",
       "options": {
-        "A": "can't Tom",
-        "B": "can Tom",
-        "C": "can't he",
-        "D": "can he"
+        "A": "among",
+        "B": "beside",
+        "C": "inside",
+        "D": "between"
       },
       "answer": "D",
-      "explanation": "考查反意疑问句。前半句含否定词 can't，尾句遵循“前否后肯”，且主语需用代词 he 代替 Tom。"
+      "explanation": "考查方位介词。between...and... 意为“在……和……之间”，用于两者之间。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "______ cold weather we are having this winter!",
+      "question": "Look! The lazy puppy is sleeping ______ the dining table.",
       "options": {
-        "A": "What",
-        "B": "What a",
-        "C": "How",
-        "D": "How a"
+        "A": "under",
+        "B": "on",
+        "C": "at",
+        "D": "into"
       },
       "answer": "A",
-      "explanation": "考查感叹句。weather 是不可数名词，结构为 'What + 形容词 + 不可数名词 (+ 主谓)!'，不能使用冠词 a/an。"
+      "explanation": "考查方位介词。根据语境“在餐桌下方”，用介词 under 表示在……正下方。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "— I really like reading English storybooks after school.\n— ______.",
+      "question": "The English teacher stood ______ the classroom and began to deliver the lesson.",
       "options": {
-        "A": "So I do",
-        "B": "So do I",
-        "C": "Neither do I",
-        "D": "Nor I do"
+        "A": "next to",
+        "B": "under",
+        "C": "in front of",
+        "D": "behind"
       },
-      "answer": "B",
-      "explanation": "考查肯定倒装句“So + 助动词/be/情态动词 + 主语”，表示“我也一样”。陈述句是一般现在时，对应助动词 do。"
+      "answer": "C",
+      "explanation": "考查方位介词短语。in front of 意为“在……的前面（外部）”，老师站在教室前方授课。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "— Ben didn't go to the zoo last Sunday.\n— ______.",
+      "question": "My father goes to his office ______ subway every workday.",
       "options": {
-        "A": "So did I",
-        "B": "So I did",
-        "C": "Neither did I",
-        "D": "Neither I did"
+        "A": "in",
+        "B": "by",
+        "C": "with",
+        "D": "on"
       },
-      "answer": "C",
-      "explanation": "考查否定倒装句“Neither/Nor + 助动词 + 主语”，表示“我也不……”。上句是一般过去时否定句，故用 Neither did I。"
+      "answer": "B",
+      "explanation": "考查交通方式介词。“by + 交通工具单数（无冠词）”表示乘坐某种交通工具，如 by subway。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Listen! Here ______! Get ready to get on.",
+      "question": "Please fill out this application form ______ a black pen.",
       "options": {
-        "A": "the school bus comes",
-        "B": "is coming the school bus",
-        "C": "come the school bus",
-        "D": "comes the school bus"
+        "A": "by",
+        "B": "on",
+        "C": "for",
+        "D": "with"
       },
       "answer": "D",
-      "explanation": "考查 Here 开头的完全倒装句。当主语是普通名词（the school bus）时，句子需完全倒装，即 'Here + 谓语动词 + 名词主语'。单数名词对应 comes。"
+      "explanation": "考查工具介词。表示“使用某种具体工具（如笔、刀）”用介词 with。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "— Where is our English teacher, Mr. Green?\n— Look! Here ______!",
+      "question": "The primary students are carefully listening ______ the teacher's instructions.",
       "options": {
-        "A": "he comes",
-        "B": "comes he",
-        "C": "is he coming",
-        "D": "does he come"
+        "A": "to",
+        "B": "at",
+        "C": "for",
+        "D": "in"
       },
       "answer": "A",
-      "explanation": "考查 Here/There 开头的倒装避坑点。如果主语是人称代词（he, she, it等），句子不倒装，结构为 'Here + 代词主语 + 动词'。"
+      "explanation": "考查动词与介词的固定搭配。listen 为不及物动词，后接听的对象时需跟介词 to。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "They enjoyed themselves at the birthday party yesterday, ______?",
+      "question": "Lily is very talented. She is exceptionally good ______ playing the violin.",
       "options": {
-        "A": "did they",
-        "B": "didn't they",
-        "C": "don't they",
-        "D": "weren't they"
+        "A": "in",
+        "B": "for",
+        "C": "at",
+        "D": "on"
       },
-      "answer": "B",
-      "explanation": "考查反意疑问句。前半句是一般过去时肯定句（enjoyed），疑问尾句用否定助动词 didn't they。"
+      "answer": "C",
+      "explanation": "考查形容词短语搭配。be good at 意为“擅长于……”，at 后接动名词 playing。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I ______ want to visit London one day, even though it is far away.",
+      "question": "I agreed to meet my best friend ______ the main entrance of the shopping mall.",
       "options": {
-        "A": "am",
-        "B": "doing",
-        "C": "do",
-        "D": "did"
+        "A": "in",
+        "B": "at",
+        "C": "on",
+        "D": "over"
       },
-      "answer": "C",
-      "explanation": "考查助动词 do 表示强调。在肯定句中，主语后接 do/does/did + 动词原形，用来加强谓语动词语气，意为“确实，真的”。"
+      "answer": "B",
+      "explanation": "考查地点介词。表示在具体的某一点或小地点（如大门口、车站）前用介词 at。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "______ beautiful kites they are flying in the park!",
+      "question": "The famous university was established ______ 1988.",
       "options": {
-        "A": "How",
-        "B": "How a",
-        "C": "What a",
-        "D": "What"
+        "A": "at",
+        "B": "on",
+        "C": "by",
+        "D": "in"
       },
       "answer": "D",
-      "explanation": "考查感叹句。中心词 kites 为复数名词，结构为 'What + 形容词 + 复数名词 (+ 主谓)!'。"
+      "explanation": "考查时间介词。表示在某一年份前必须使用介词 in。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Lily has got a new computer for her online classes, ______?",
+      "question": "During the winter holiday, our family is going to fly ______ London.",
       "options": {
-        "A": "hasn't she",
-        "B": "has she",
-        "C": "doesn't she",
-        "D": "isn't she"
+        "A": "to",
+        "B": "at",
+        "C": "in",
+        "D": "for"
       },
       "answer": "A",
-      "explanation": "考查含有 has got 结构的反意疑问句。疑问尾句直接用 hasn't she。"
+      "explanation": "考查方向介词。fly to / go to 表示“飞往/去往某地”，介词 to 表目的地。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "______ exciting the football match between the two schools was!",
+      "question": "The exciting school sports day will take place ______ the morning of October 12th.",
       "options": {
-        "A": "What",
-        "B": "How",
-        "C": "What an",
-        "D": "How an"
+        "A": "in",
+        "B": "on",
+        "C": "at",
+        "D": "with"
       },
       "answer": "B",
-      "explanation": "考查感叹句。修饰形容词 exciting，结构为 'How + 形容词 + 主语 + 谓语!'。"
+      "explanation": "考查时间介词易错点。当 morning 有具体日期（October 12th）修饰限定时，前用介词 on 而不用 in。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Let's work together to clean up the classroom after school, ______?",
+      "question": "There is a small garden ______ the main school building.",
       "options": {
-        "A": "will you",
-        "B": "don't we",
-        "C": "shall we",
-        "D": "do we"
+        "A": "on",
+        "B": "at",
+        "C": "behind",
+        "D": "into"
       },
       "answer": "C",
-      "explanation": "考查 Let's 祈使句的反意疑问句。以 Let's（包含听者）开头的祈使句，附加疑问部分固定使用 shall we?。"
+      "explanation": "考查方位介词。behind 意为“在……后面”，符合“教学主楼后面有一个小花园”的语义。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Never ______ such a brilliant fireworks display in my life before coming to Shanghai.",
+      "question": "______ English and French, the new exchange student can also speak fluent Spanish.",
       "options": {
-        "A": "I have seen",
-        "B": "I saw",
-        "C": "did I see",
-        "D": "have I seen"
+        "A": "Except",
+        "B": "Except for",
+        "C": "Beside",
+        "D": "Besides"
       },
       "answer": "D",
-      "explanation": "考查否定副词置于句首的部分倒装。否定词 Never 位于句首时，句子需部分倒装，且结合经验用现在完成时 have I seen。"
+      "explanation": "考查介词辨析。besides 意为“除……之外（还有）”，表递进包含；except 意为“除……之外（排除）”。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Hardly ______ the stage when the whole audience burst into cheers.",
+      "question": "The open-air concert was unfortunately canceled ______ the sudden violent storm.",
       "options": {
-        "A": "had the singer stepped onto",
-        "B": "the singer had stepped onto",
-        "C": "did the singer step onto",
-        "D": "the singer stepped onto"
+        "A": "due to",
+        "B": "because",
+        "C": "as a result",
+        "D": "lead to"
       },
       "answer": "A",
-      "explanation": "考查 'Hardly... when...' 句型。Hardly 置于句首时主句需部分倒装，且主句应用过去完成时 had + 主语 + p.p.。"
+      "explanation": "考查原因介词短语。due to 意为“由于”，后接名词短语；because 是连词，后接句子。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Not only ______ fluent French, but he is also capable of speaking German.",
+      "question": "______ the severe weather conditions, the rescue team successfully reached the trapped hikers.",
       "options": {
-        "A": "he speaks",
-        "B": "does he speak",
-        "C": "he does speak",
-        "D": "is he speaking"
+        "A": "Although",
+        "B": "In spite of",
+        "C": "Despite of",
+        "D": "Even though"
       },
       "answer": "B",
-      "explanation": "考查 'Not only... but also...' 置于句首时的部分倒装。Not only 引导前一个分句时需部分倒装，一般现在时借助助动词 does。"
+      "explanation": "考查让步介词短语。in spite of 等同于 despite（意为“尽管”），后接名词短语；despite 不能加 of；although/even though 为连词。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "It was in the old library ______ Peter found the valuable ancient manuscript.",
+      "question": "This innovative software is highly competitive ______ both user experience and security.",
       "options": {
-        "A": "where",
-        "B": "which",
-        "C": "that",
-        "D": "when"
+        "A": "in spite of",
+        "B": "in front of",
+        "C": "in terms of",
+        "D": "in order to"
       },
       "answer": "C",
-      "explanation": "考查强调句型。强调句结构为 'It is/was + 被强调部分 + that/who...'。本句强调地点状语 in the old library，还原后为完整句，故填 that。"
+      "explanation": "考查复合介词短语。in terms of 意为“就……而言；在……方面”，在句中作状语表达对比维度。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "It was Professor Davis ______ delivered the keynote speech at the conference yesterday.",
+      "question": "The principal warmly congratulated the team members ______ winning the national championship.",
       "options": {
-        "A": "which",
-        "B": "whom",
-        "C": "whose",
-        "D": "who"
+        "A": "on",
+        "B": "for",
+        "C": "at",
+        "D": "with"
       },
-      "answer": "D",
-      "explanation": "考查强调句型强调人。被强调部分是主语 Professor Davis（指人），此处可用 who 或 that。"
+      "answer": "A",
+      "explanation": "考查动词固定搭配。congratulate somebody on (doing) something 意为“就某事向某人祝贺”。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "She seldom complains about her heavy workload, ______?",
+      "question": "Strict environmental regulations were introduced to prevent companies ______ polluting the river.",
       "options": {
-        "A": "does she",
-        "B": "doesn't she",
-        "C": "is she",
-        "D": "isn't she"
+        "A": "to",
+        "B": "with",
+        "C": "by",
+        "D": "from"
       },
-      "answer": "A",
-      "explanation": "考查半否定词在反意疑问句中的考点。seldom 意为“很少”，表示否定含义，根据“前否后肯”，疑问尾句用肯定形式 does she?"
+      "answer": "D",
+      "explanation": "考查动词固定搭配。prevent/stop/keep somebody/something from doing something 意为“阻止某人/某物做某事”。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Nobody came to assist him with the project when he was in trouble, ______?",
+      "question": "As a senior network administrator, Mr. Davis is thoroughly familiar ______ the system's security protocol.",
       "options": {
-        "A": "didn't they",
-        "B": "did they",
-        "C": "didn't he",
-        "D": "did he"
+        "A": "to",
+        "B": "with",
+        "C": "at",
+        "D": "in"
       },
       "answer": "B",
-      "explanation": "考查否定不定代词做主语的反意疑问句。主语为 Nobody（表否定概念并指代人），尾句用肯定，且指人的代词用 they，故为 did they?"
+      "explanation": "考查形容词介词搭配。be familiar with 意为“人熟悉某事/某物”；be familiar to 则表示“某事/某物为某人所熟悉”。主语是人 Mr. Davis，故用 with。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Only by working together as a team ______ these challenging tasks efficiently.",
+      "question": "If we hurry up and catch the next train, we will arrive at the hall just ______ time for the ceremony.",
       "options": {
-        "A": "we can complete",
-        "B": "can we complete",
-        "C": "we completed",
-        "D": "did complete we"
+        "A": "on",
+        "B": "at",
+        "C": "in",
+        "D": "for"
       },
-      "answer": "B",
-      "explanation": "考查 'Only + 介词短语' 置于句首时的部分倒装。情态动词 can 需提到主语 we 之前。"
+      "answer": "C",
+      "explanation": "考查时间介词短语辨析。in time 意为“及时（赶上）”；on time 意为“准时，按时”。根据句意“赶上典礼”应选用 in time。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "At the top of the steep hill ______ that was built in the 18th century.",
+      "question": "The historic cottage is peacefully hidden ______ the thick pine trees in the valley.",
       "options": {
-        "A": "an old tower stands",
-        "B": "does an old tower stand",
-        "C": "is standing an old tower",
-        "D": "stands an old tower"
+        "A": "among",
+        "B": "between",
+        "C": "across",
+        "D": "along"
       },
-      "answer": "D",
-      "explanation": "考查地点状语置于句首的完全倒装。当表示地点的介词短语在句首，且主语为普通名词（an old tower）时，谓语动词（stands）直接提到主语之前。"
+      "answer": "A",
+      "explanation": "考查方位介词辨析。among 表示在三者或三者以上的群体之中（trees 为复数群体）；between 通常指在两者之间。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "______ that all the students were deeply moved by her speech.",
+      "question": "Students are strongly encouraged to solve conflicts through calm dialogue ______ resorting to violence.",
       "options": {
-        "A": "So sweet was her voice",
-        "B": "So sweet her voice was",
-        "C": "Such sweet was her voice",
-        "D": "Such her voice was sweet"
+        "A": "in order to",
+        "B": "because of",
+        "C": "according to",
+        "D": "instead of"
       },
-      "answer": "A",
-      "explanation": "考查 'So + 形容词' 位于句首引导的部分倒装。原句为 'Her voice was so sweet that...'，倒装后为 'So sweet was her voice that...'。"
+      "answer": "D",
+      "explanation": "考查介词短语辨析。instead of 意为“代替，而不是”，后接动名词 resorting。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Don't touch any of the delicate exhibits in the museum, ______?",
+      "question": "Continuous effort and self-discipline are widely regarded as the key ______ mastering a foreign language.",
       "options": {
-        "A": "shall we",
-        "B": "will you",
-        "C": "don't you",
-        "D": "do you"
+        "A": "for",
+        "B": "to",
+        "C": "of",
+        "D": "in"
       },
       "answer": "B",
-      "explanation": "考查否定祈使句的反意疑问句。否定祈使句（Don't do...）后加疑问尾句，固定使用 will you?"
+      "explanation": "考查名词固定搭配。the key to (doing) something 意为“做某事的关键”，这里的 to 是介词，后接动名词 mastering。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Was it because of his illness ______ he was absent from the important meeting?",
+      "question": "The defense lawyer argued that the police had no clear evidence to accuse his client ______ the crime.",
       "options": {
-        "A": "why",
-        "B": "reason",
-        "C": "that",
-        "D": "which"
+        "A": "with",
+        "B": "for",
+        "C": "of",
+        "D": "about"
       },
       "answer": "C",
-      "explanation": "考查强调句型的一般疑问句形式：'Is/Was it + 被强调部分 + that...?'。本句强调原因状语 because of his illness，连接词须用 that。"
+      "explanation": "考查动词固定搭配。accuse somebody of something 意为“指控/控告某人犯有某种罪行或过错”。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Little ______ that their plan had already been discovered by the enemy.",
+      "question": "The scientific expedition crossed the vast desert ______ modern satellite navigation equipment.",
       "options": {
-        "A": "they realized",
-        "B": "had they realized",
-        "C": "they did realize",
-        "D": "did they realize"
+        "A": "by means of",
+        "B": "in spite of",
+        "C": "in front of",
+        "D": "for the purpose of"
       },
-      "answer": "D",
-      "explanation": "考查否定副词 Little 置于句首的部分倒装。Little 表否定，修饰谓语动词，句子用部分倒装，过去时借助助动词 did 倒装为 did they realize。"
+      "answer": "A",
+      "explanation": "考查复合介词短语。by means of 意为“借助……手段；通过……方式”，符合句意“借助现代卫星导航设备”。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "David hasn't finished his homework yet, ______ any intention of starting it tonight.",
+      "question": "The student council president delivered an inspiring speech ______ all the graduating students.",
       "options": {
-        "A": "nor has he",
-        "B": "nor he has",
-        "C": "neither he does have",
-        "D": "so he hasn't"
+        "A": "in charge of",
+        "B": "in search of",
+        "C": "in memory of",
+        "D": "on behalf of"
       },
-      "answer": "A",
-      "explanation": "考查 Nor 引导的否定倒装句。Nor 引导分句补充否定事实时，分句需部分倒装，前半句为现在完成时，后半句倒装为 nor has he。"
+      "answer": "D",
+      "explanation": "考查介词短语辨析。on behalf of 意为“代表……（利益/立场）”；in charge of 负责；in search of 寻找；in memory of 纪念。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "It was not until midnight ______ the firefighters finally put out the giant forest fire.",
+      "question": "In contrast ______ his brother who prefers quiet indoor activities, Mark enjoys outdoor adventures.",
       "options": {
-        "A": "when",
-        "B": "that",
-        "C": "which",
-        "D": "before"
+        "A": "for",
+        "B": "to",
+        "C": "about",
+        "D": "inside"
       },
       "answer": "B",
-      "explanation": "考查 'It is/was not until... that...' 强调句型。该句型被强调部分为 'not until midnight'，从句连接词固定为 that。"
+      "explanation": "考查固定短语。in contrast to/with 意为“与……形成对比；与……截然不同”。选项中用 to。"
     }
   ]
 }
