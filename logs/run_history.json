@@ -82,5 +82,12 @@
     "status": "success",
     "topic": "介词与介词短语全景突破 (Prepositions & Prepositional Phrases)",
     "message": "30 题"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "17:42:24",
+    "status": "failed",
+    "topic": null,
+    "message": "调用 Gemini 失败: peer closed connection without sending complete message body (incomplete chunked read)"
   }
 ]
