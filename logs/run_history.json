@@ -89,5 +89,12 @@
     "status": "failed",
     "topic": null,
     "message": "调用 Gemini 失败: peer closed connection without sending complete message body (incomplete chunked read)"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "18:00:42",
+    "status": "failed",
+    "topic": null,
+    "message": "调用 Gemini 失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
   }
 ]
