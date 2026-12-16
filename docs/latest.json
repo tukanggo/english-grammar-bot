@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-16",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "介词与介词短语全景突破 (Prepositions & Prepositional Phrases)",
-  "teaching_notes": "1. 【核心概念】：介词（Preposition）是英语中的“定位导航仪”与“粘合剂”。它不能单独充当句子成分，必须放在名词、代词或动名词前面（pre-position = 前置），用来精准表达时间、地点、方向、工具或逻辑关系。\n2. 【口诀/公式】：\n  • 时间介词口诀：“点用 at，天用 on，年月季节 in 来罩；具体某一天的早中晚，on 字千万不能少！”\n  • 方位介词口诀：“in 在里面 on 在上，under 在下别弄错；at 站在具体点，between 两者中间坐。”\n  • 高阶短语结构：介词 + 名词/动名词（如 in spite of doing, prevent...from doing）。\n3. 【避坑指南】：\n  • 混淆 besides (除…之外还有) 与 except (除…之外扣除)。\n  • 混淆 on time (按时、准时) 与 in time (及时)。\n  • 忽视固定搭配：如 arrive at (小地点) / arrive in (大地点)、be good at、congratulate...on。\n4. 【经典例句】：\n  • We will have an important English exam on Monday morning.（我们将在周一上午举行一场重要的英语考试。）\n  • The cat is lying comfortably under the table.（小猫正舒适地躺在桌子下面。）\n  • In spite of the heavy rain, they finished the football match.（尽管下着大雨，他们还是完成了足球比赛。）",
+  "topic": "定语从句全景突破 (Attributive Clauses: From Basic Relative Pronouns to Advanced Relative Clauses)",
+  "teaching_notes": "1. 【核心概念】：定语从句就像是给名词穿上一件“魔法修饰外套”。被修饰的名词叫“先行词”，后面跟着的修饰句子叫“定语从句”，连接两者的桥梁叫做“关系词”。\n2. 【语法公式与口诀】：\n   - 先行词人/物分清：指人用 who/whom/that，指物用 which/that，表示“谁的”用 whose！\n   - 地点时间看成分：状语用 where/when/why，主宾只选 which/that！\n   - 介词后面需留神：介词后指人用 whom，指物用 which，that 绝对不跟介词走！\n3. 【中小学生易错点】：\n   - 误区一：混淆 where/when 与 which/that。切记：看从句是否缺主语或宾语，缺主/宾选 which/that，主谓宾完整选 where/when。\n   - 误区二：逗号后面用 that。非限制性定语从句（带逗号）中绝对不能使用 that！\n   - 误区三：whose 后面漏接名词。whose 表示“……的”，后面必须紧跟其修饰的名词。\n4. 【经典例句】：\n   - Primary: The girl who is singing on the stage is my sister. (在舞台上唱歌的那个女孩是我妹妹。)\n   - Junior Secondary: This is the museum which we visited last summer. (这是我们去年夏天参观过的博物馆。)\n   - Senior Secondary: Hangzhou, where the Asian Games were held, is a breathtaking city. (举办过亚运会的杭州是一座令人惊叹的城市。)",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "My little brother usually gets up ______ 6:30 every morning.",
+      "question": "Look at the boy _____ is playing basketball over there. He is my brother.",
       "options": {
-        "A": "on",
-        "B": "at",
-        "C": "in",
-        "D": "for"
+        "A": "who",
+        "B": "which",
+        "C": "where",
+        "D": "when"
       },
-      "answer": "B",
-      "explanation": "考查时间介词的用法。表示具体的时刻（如 6:30）前用介词 at。"
+      "answer": "A",
+      "explanation": "考查关系代词。先行词是 the boy（指人），在从句中担当主语，故用 who。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "We don't need to go to school ______ Saturday and Sunday.",
+      "question": "Do you like the storybook _____ I bought yesterday?",
       "options": {
-        "A": "on",
-        "B": "at",
-        "C": "in",
-        "D": "to"
+        "A": "who",
+        "B": "which",
+        "C": "whose",
+        "D": "where"
       },
-      "answer": "A",
-      "explanation": "考查时间介词的用法。在具体的星期几（Saturday, Sunday）前应用介词 on。"
+      "answer": "B",
+      "explanation": "考查关系代词。先行词是 the storybook（指物），在从句中担当 bought 的宾语，故用 which。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "It is often very hot in southern China ______ summer.",
+      "question": "The house _____ roof is red belongs to my uncle.",
       "options": {
-        "A": "at",
-        "B": "on",
-        "C": "in",
-        "D": "under"
+        "A": "who",
+        "B": "which",
+        "C": "whose",
+        "D": "that"
       },
       "answer": "C",
-      "explanation": "考查时间介词的用法。在季节（summer）、月份、年份前用介词 in。"
+      "explanation": "考查关系代词。先行词是 The house，与 roof 之间存在所有关系（房子的屋顶），故用 whose。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The newly built library is located ______ the bank and the park.",
+      "question": "I still remember the farm _____ we picked strawberries last Sunday.",
       "options": {
-        "A": "among",
-        "B": "beside",
-        "C": "inside",
-        "D": "between"
+        "A": "which",
+        "B": "who",
+        "C": "that",
+        "D": "where"
       },
       "answer": "D",
-      "explanation": "考查方位介词。between...and... 意为“在……和……之间”，用于两者之间。"
+      "explanation": "考查关系副词。先行词是 the farm（地点名词），从句“we picked strawberries”主谓宾完整，缺地点状语，故用 where。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Look! The lazy puppy is sleeping ______ the dining table.",
+      "question": "The man _____ helped us fix the bicycle yesterday is a teacher.",
       "options": {
-        "A": "under",
-        "B": "on",
-        "C": "at",
-        "D": "into"
+        "A": "who",
+        "B": "which",
+        "C": "where",
+        "D": "whose"
       },
       "answer": "A",
-      "explanation": "考查方位介词。根据语境“在餐桌下方”，用介词 under 表示在……正下方。"
+      "explanation": "考查关系代词。先行词是 The man（指人），在从句中作主语，故选 A。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The English teacher stood ______ the classroom and began to deliver the lesson.",
+      "question": "Can you show me the picture _____ you took in Beijing?",
       "options": {
-        "A": "next to",
-        "B": "under",
-        "C": "in front of",
-        "D": "behind"
+        "A": "who",
+        "B": "that",
+        "C": "where",
+        "D": "whose"
       },
-      "answer": "C",
-      "explanation": "考查方位介词短语。in front of 意为“在……的前面（外部）”，老师站在教室前方授课。"
+      "answer": "B",
+      "explanation": "考查关系代词。先行词是 the picture（指物），在从句中作 took 的宾语，这里可以用 that 或 which，选项中只有 that 符合。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "My father goes to his office ______ subway every workday.",
+      "question": "This is the smart dog _____ can open the door by itself.",
       "options": {
-        "A": "in",
-        "B": "by",
-        "C": "with",
-        "D": "on"
+        "A": "who",
+        "B": "where",
+        "C": "whose",
+        "D": "which"
       },
-      "answer": "B",
-      "explanation": "考查交通方式介词。“by + 交通工具单数（无冠词）”表示乘坐某种交通工具，如 by subway。"
+      "answer": "D",
+      "explanation": "考查关系代词。先行词是 the smart dog（指动物/物），在从句中作主语，故选 which。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Please fill out this application form ______ a black pen.",
+      "question": "Mr. Li is the teacher _____ house is next to our school.",
       "options": {
-        "A": "by",
-        "B": "on",
-        "C": "for",
-        "D": "with"
+        "A": "who",
+        "B": "which",
+        "C": "whose",
+        "D": "where"
       },
-      "answer": "D",
-      "explanation": "考查工具介词。表示“使用某种具体工具（如笔、刀）”用介词 with。"
+      "answer": "C",
+      "explanation": "考查关系代词。先行词是 the teacher，与 house 构成所属关系（老师的房子），故用 whose。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The primary students are carefully listening ______ the teacher's instructions.",
+      "question": "The girl _____ is talking to the teacher comes from Canada.",
       "options": {
-        "A": "to",
-        "B": "at",
-        "C": "for",
-        "D": "in"
+        "A": "who",
+        "B": "which",
+        "C": "where",
+        "D": "when"
       },
       "answer": "A",
-      "explanation": "考查动词与介词的固定搭配。listen 为不及物动词，后接听的对象时需跟介词 to。"
+      "explanation": "考查关系代词。先行词是 The girl（指人），从句缺少主语，用 who。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Lily is very talented. She is exceptionally good ______ playing the violin.",
+      "question": "Yesterday I watched a movie _____ was very funny and exciting.",
       "options": {
-        "A": "in",
-        "B": "for",
-        "C": "at",
-        "D": "on"
+        "A": "who",
+        "B": "that",
+        "C": "where",
+        "D": "whose"
       },
-      "answer": "C",
-      "explanation": "考查形容词短语搭配。be good at 意为“擅长于……”，at 后接动名词 playing。"
+      "answer": "B",
+      "explanation": "考查关系代词。先行词是 a movie（指物），在从句中作主语，可选 that 或 which，故答案为 B。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I agreed to meet my best friend ______ the main entrance of the shopping mall.",
+      "question": "The park _____ we had a picnic last week is very beautiful.",
       "options": {
-        "A": "in",
-        "B": "at",
-        "C": "on",
-        "D": "over"
+        "A": "which",
+        "B": "who",
+        "C": "whose",
+        "D": "where"
       },
-      "answer": "B",
-      "explanation": "考查地点介词。表示在具体的某一点或小地点（如大门口、车站）前用介词 at。"
+      "answer": "D",
+      "explanation": "考查关系副词。先行词是 The park（地点），从句“we had a picnic”句子完整，需要地点状语，故用 where。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The famous university was established ______ 1988.",
+      "question": "The doctor _____ saved the old man's life is very famous.",
       "options": {
-        "A": "at",
-        "B": "on",
-        "C": "by",
-        "D": "in"
+        "A": "who",
+        "B": "which",
+        "C": "where",
+        "D": "whose"
       },
-      "answer": "D",
-      "explanation": "考查时间介词。表示在某一年份前必须使用介词 in。"
+      "answer": "A",
+      "explanation": "考查关系代词。先行词是 The doctor（指人），在从句中作主语，故选 who。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "During the winter holiday, our family is going to fly ______ London.",
+      "question": "This is the book _____ my dad gave me for my 10th birthday.",
       "options": {
-        "A": "to",
-        "B": "at",
-        "C": "in",
-        "D": "for"
+        "A": "who",
+        "B": "which",
+        "C": "where",
+        "D": "whose"
       },
-      "answer": "A",
-      "explanation": "考查方向介词。fly to / go to 表示“飞往/去往某地”，介词 to 表目的地。"
+      "answer": "B",
+      "explanation": "考查关系代词。先行词是 the book（指物），在从句中作 gave 的直接宾语，用 which。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The exciting school sports day will take place ______ the morning of October 12th.",
+      "question": "Look at the puppy _____ tail is very short! It looks so cute.",
       "options": {
-        "A": "in",
-        "B": "on",
-        "C": "at",
-        "D": "with"
+        "A": "who",
+        "B": "which",
+        "C": "whose",
+        "D": "where"
       },
-      "answer": "B",
-      "explanation": "考查时间介词易错点。当 morning 有具体日期（October 12th）修饰限定时，前用介词 on 而不用 in。"
+      "answer": "C",
+      "explanation": "考查关系代词。先行词是 the puppy，修饰尾巴（小狗的尾巴），表示所属关系，用 whose。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "There is a small garden ______ the main school building.",
+      "question": "The school _____ I study is near a giant library.",
       "options": {
-        "A": "on",
-        "B": "at",
-        "C": "behind",
-        "D": "into"
+        "A": "which",
+        "B": "who",
+        "C": "whose",
+        "D": "where"
       },
-      "answer": "C",
-      "explanation": "考查方位介词。behind 意为“在……后面”，符合“教学主楼后面有一个小花园”的语义。"
+      "answer": "D",
+      "explanation": "考查关系副词。先行词是 The school，从句表达“在学校学习”，成分完整缺地点状语，故用 where。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "______ English and French, the new exchange student can also speak fluent Spanish.",
+      "question": "Is this the factory _____ your father used to work ten years ago?",
       "options": {
-        "A": "Except",
-        "B": "Except for",
-        "C": "Beside",
-        "D": "Besides"
+        "A": "that",
+        "B": "which",
+        "C": "where",
+        "D": "what"
       },
-      "answer": "D",
-      "explanation": "考查介词辨析。besides 意为“除……之外（还有）”，表递进包含；except 意为“除……之外（排除）”。"
+      "answer": "C",
+      "explanation": "考查高阶地点状语判断。work 为不及物动词，完整表达应为 work in the factory。从句缺少地点状语，因此用关系副词 where。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The open-air concert was unfortunately canceled ______ the sudden violent storm.",
+      "question": "The teacher, with _____ we had a long discussion yesterday, is coming to give us a lecture.",
       "options": {
-        "A": "due to",
-        "B": "because",
-        "C": "as a result",
-        "D": "lead to"
+        "A": "who",
+        "B": "that",
+        "C": "whose",
+        "D": "whom"
       },
-      "answer": "A",
-      "explanation": "考查原因介词短语。due to 意为“由于”，后接名词短语；because 是连词，后接句子。"
+      "answer": "D",
+      "explanation": "考查“介词+关系代词”结构。介词 with 后面指人时，必须使用宾格形式 whom，不能用 who 或 that。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "______ the severe weather conditions, the rescue team successfully reached the trapped hikers.",
+      "question": "This is the most impressive film _____ I have ever seen in the cinema.",
       "options": {
-        "A": "Although",
-        "B": "In spite of",
-        "C": "Despite of",
-        "D": "Even though"
+        "A": "that",
+        "B": "which",
+        "C": "what",
+        "D": "who"
       },
-      "answer": "B",
-      "explanation": "考查让步介词短语。in spite of 等同于 despite（意为“尽管”），后接名词短语；despite 不能加 of；although/even though 为连词。"
+      "answer": "A",
+      "explanation": "考查只用 that 的特殊规则。当先行词被形容词最高级（the most impressive）修饰时，关系代词只能用 that，不用 which。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "This innovative software is highly competitive ______ both user experience and security.",
+      "question": "He failed the final exam again, _____ made his parents very disappointed.",
       "options": {
-        "A": "in spite of",
-        "B": "in front of",
-        "C": "in terms of",
-        "D": "in order to"
+        "A": "that",
+        "B": "which",
+        "C": "it",
+        "D": "what"
       },
-      "answer": "C",
-      "explanation": "考查复合介词短语。in terms of 意为“就……而言；在……方面”，在句中作状语表达对比维度。"
+      "answer": "B",
+      "explanation": "考查非限制性定语从句。which 在此指代前面整句话的内容“他又一次期末考试不及格”。逗号后面不能用 that。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The principal warmly congratulated the team members ______ winning the national championship.",
+      "question": "The house, the windows of _____ face south, gets a lot of sunshine during the day.",
       "options": {
-        "A": "on",
-        "B": "for",
-        "C": "at",
-        "D": "with"
+        "A": "that",
+        "B": "where",
+        "C": "which",
+        "D": "it"
       },
-      "answer": "A",
-      "explanation": "考查动词固定搭配。congratulate somebody on (doing) something 意为“就某事向某人祝贺”。"
+      "answer": "C",
+      "explanation": "考查“the + 名词 + of + 关系代词”结构。先行词是 The house（指物），介词 of 后用 which，相当于 whose windows。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Strict environmental regulations were introduced to prevent companies ______ polluting the river.",
+      "question": "You are the very person _____ I have been looking for all these years.",
       "options": {
-        "A": "to",
-        "B": "with",
-        "C": "by",
-        "D": "from"
+        "A": "who",
+        "B": "which",
+        "C": "whom",
+        "D": "that"
       },
       "answer": "D",
-      "explanation": "考查动词固定搭配。prevent/stop/keep somebody/something from doing something 意为“阻止某人/某物做某事”。"
+      "explanation": "考查只用 that 的特殊规则。当先行词被 the very（正是那个）修饰时，关系代词须用 that。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "As a senior network administrator, Mr. Davis is thoroughly familiar ______ the system's security protocol.",
+      "question": "_____ is reported in the newspaper, China has made great achievements in space exploration.",
       "options": {
-        "A": "to",
-        "B": "with",
-        "C": "at",
-        "D": "in"
+        "A": "Which",
+        "B": "As",
+        "C": "It",
+        "D": "What"
       },
       "answer": "B",
-      "explanation": "考查形容词介词搭配。be familiar with 意为“人熟悉某事/某物”；be familiar to 则表示“某事/某物为某人所熟悉”。主语是人 Mr. Davis，故用 with。"
+      "explanation": "考查 as 引导的非限制性定语从句。as 位于句首，表示“正如……”，指代后面主句的整体内容。which 一般不放在句首。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "If we hurry up and catch the next train, we will arrive at the hall just ______ time for the ceremony.",
+      "question": "I will never forget the days _____ we spent together in the summer camp.",
       "options": {
-        "A": "on",
-        "B": "at",
-        "C": "in",
-        "D": "for"
+        "A": "when",
+        "B": "where",
+        "C": "which",
+        "D": "why"
       },
       "answer": "C",
-      "explanation": "考查时间介词短语辨析。in time 意为“及时（赶上）”；on time 意为“准时，按时”。根据句意“赶上典礼”应选用 in time。"
+      "explanation": "考查易错判定（时间先行词与关系代词）。先行词是 the days，但从句谓语动词 spent 是及物动词，缺宾语（spend days），因此不能选 when，而应选 which 或 that。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The historic cottage is peacefully hidden ______ the thick pine trees in the valley.",
+      "question": "The reason _____ he gave for his absence was not convincing at all.",
       "options": {
-        "A": "among",
-        "B": "between",
-        "C": "across",
-        "D": "along"
+        "A": "why",
+        "B": "because",
+        "C": "where",
+        "D": "which"
       },
-      "answer": "A",
-      "explanation": "考查方位介词辨析。among 表示在三者或三者以上的群体之中（trees 为复数群体）；between 通常指在两者之间。"
+      "answer": "D",
+      "explanation": "考查易错判定（原因先行词与关系代词）。先行词是 The reason，但从句谓语 gave 缺宾语（give a reason），故只能选关系代词 which/that，不能用 why。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Students are strongly encouraged to solve conflicts through calm dialogue ______ resorting to violence.",
+      "question": "They talked about the people and the things _____ they saw during their trip to Yunnan.",
       "options": {
-        "A": "in order to",
-        "B": "because of",
-        "C": "according to",
-        "D": "instead of"
+        "A": "that",
+        "B": "which",
+        "C": "who",
+        "D": "whom"
       },
-      "answer": "D",
-      "explanation": "考查介词短语辨析。instead of 意为“代替，而不是”，后接动名词 resorting。"
+      "answer": "A",
+      "explanation": "考查只用 that 的规则。当先行词既包含人（the people）又包含物（the things）时，关系代词只能用 that。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Continuous effort and self-discipline are widely regarded as the key ______ mastering a foreign language.",
+      "question": "The hotel _____ we stayed during our trip to Hainan was right next to the beach.",
       "options": {
-        "A": "for",
-        "B": "to",
-        "C": "of",
-        "D": "in"
+        "A": "which",
+        "B": "in which",
+        "C": "where in",
+        "D": "what"
       },
       "answer": "B",
-      "explanation": "考查名词固定搭配。the key to (doing) something 意为“做某事的关键”，这里的 to 是介词，后接动名词 mastering。"
+      "explanation": "考查“介词+关系代词”还原法。 stay 属于不及物动词，在酒店入住为 stay in the hotel，相当于 where we stayed，故选用 in which。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The defense lawyer argued that the police had no clear evidence to accuse his client ______ the crime.",
+      "question": "The professor, _____ daughter won the national English speech contest, gave us a speech today.",
       "options": {
-        "A": "with",
-        "B": "for",
-        "C": "of",
-        "D": "about"
+        "A": "whose",
+        "B": "who",
+        "C": "of whom",
+        "D": "her"
       },
-      "answer": "C",
-      "explanation": "考查动词固定搭配。accuse somebody of something 意为“指控/控告某人犯有某种罪行或过错”。"
+      "answer": "A",
+      "explanation": "考查非限制性定语从句中的所属关系。The professor 与 daughter 为父女/母女所属关系，用 whose 引导。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The scientific expedition crossed the vast desert ______ modern satellite navigation equipment.",
+      "question": "There are 40 students in our class, most of _____ are fond of outdoor sports.",
       "options": {
-        "A": "by means of",
-        "B": "in spite of",
-        "C": "in front of",
-        "D": "for the purpose of"
+        "A": "them",
+        "B": "which",
+        "C": "whom",
+        "D": "who"
       },
-      "answer": "A",
-      "explanation": "考查复合介词短语。by means of 意为“借助……手段；通过……方式”，符合句意“借助现代卫星导航设备”。"
+      "answer": "C",
+      "explanation": "考查“部分词/数量词 + of + 关系代词”结构。先行词是 40 students（指人），介词 of 后接宾格关系代词 whom。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The student council president delivered an inspiring speech ______ all the graduating students.",
+      "question": "He is no longer the ambitious young man _____ he used to be ten years ago.",
       "options": {
-        "A": "in charge of",
-        "B": "in search of",
-        "C": "in memory of",
-        "D": "on behalf of"
+        "A": "who",
+        "B": "which",
+        "C": "what",
+        "D": "that"
       },
       "answer": "D",
-      "explanation": "考查介词短语辨析。on behalf of 意为“代表……（利益/立场）”；in charge of 负责；in search of 寻找；in memory of 纪念。"
+      "explanation": "考查表语从句/定语从句的特殊关系词。当关系代词在从句中作表语（指人的特征、身份或品格）时，通常用 that 代替 who/whom。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "In contrast ______ his brother who prefers quiet indoor activities, Mark enjoys outdoor adventures.",
+      "question": "The company is introducing a new policy, the purpose of _____ is to improve work efficiency.",
       "options": {
-        "A": "for",
-        "B": "to",
-        "C": "about",
-        "D": "inside"
+        "A": "which",
+        "B": "that",
+        "C": "it",
+        "D": "what"
       },
-      "answer": "B",
-      "explanation": "考查固定短语。in contrast to/with 意为“与……形成对比；与……截然不同”。选项中用 to。"
+      "answer": "A",
+      "explanation": "考查非限制性定语从句“the + 名词 + of + 关系代词”。先行词是 a new policy（指物），介词 of 后面必须接 which。"
     }
   ]
 }

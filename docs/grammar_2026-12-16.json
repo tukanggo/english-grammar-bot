@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-16",
+  "target_audience": "Primary & Secondary School (Ages 9-17)",
+  "topic": "定语从句全景突破 (Attributive Clauses: From Basic Relative Pronouns to Advanced Relative Clauses)",
+  "teaching_notes": "1. 【核心概念】：定语从句就像是给名词穿上一件“魔法修饰外套”。被修饰的名词叫“先行词”，后面跟着的修饰句子叫“定语从句”，连接两者的桥梁叫做“关系词”。\n2. 【语法公式与口诀】：\n   - 先行词人/物分清：指人用 who/whom/that，指物用 which/that，表示“谁的”用 whose！\n   - 地点时间看成分：状语用 where/when/why，主宾只选 which/that！\n   - 介词后面需留神：介词后指人用 whom，指物用 which，that 绝对不跟介词走！\n3. 【中小学生易错点】：\n   - 误区一：混淆 where/when 与 which/that。切记：看从句是否缺主语或宾语，缺主/宾选 which/that，主谓宾完整选 where/when。\n   - 误区二：逗号后面用 that。非限制性定语从句（带逗号）中绝对不能使用 that！\n   - 误区三：whose 后面漏接名词。whose 表示“……的”，后面必须紧跟其修饰的名词。\n4. 【经典例句】：\n   - Primary: The girl who is singing on the stage is my sister. (在舞台上唱歌的那个女孩是我妹妹。)\n   - Junior Secondary: This is the museum which we visited last summer. (这是我们去年夏天参观过的博物馆。)\n   - Senior Secondary: Hangzhou, where the Asian Games were held, is a breathtaking city. (举办过亚运会的杭州是一座令人惊叹的城市。)",
+  "questions": [
+    {
+      "id": 1,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Look at the boy _____ is playing basketball over there. He is my brother.",
+      "options": {
+        "A": "who",
+        "B": "which",
+        "C": "where",
+        "D": "when"
+      },
+      "answer": "A",
+      "explanation": "考查关系代词。先行词是 the boy（指人），在从句中担当主语，故用 who。"
+    },
+    {
+      "id": 2,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Do you like the storybook _____ I bought yesterday?",
+      "options": {
+        "A": "who",
+        "B": "which",
+        "C": "whose",
+        "D": "where"
+      },
+      "answer": "B",
+      "explanation": "考查关系代词。先行词是 the storybook（指物），在从句中担当 bought 的宾语，故用 which。"
+    },
+    {
+      "id": 3,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The house _____ roof is red belongs to my uncle.",
+      "options": {
+        "A": "who",
+        "B": "which",
+        "C": "whose",
+        "D": "that"
+      },
+      "answer": "C",
+      "explanation": "考查关系代词。先行词是 The house，与 roof 之间存在所有关系（房子的屋顶），故用 whose。"
+    },
+    {
+      "id": 4,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "I still remember the farm _____ we picked strawberries last Sunday.",
+      "options": {
+        "A": "which",
+        "B": "who",
+        "C": "that",
+        "D": "where"
+      },
+      "answer": "D",
+      "explanation": "考查关系副词。先行词是 the farm（地点名词），从句“we picked strawberries”主谓宾完整，缺地点状语，故用 where。"
+    },
+    {
+      "id": 5,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The man _____ helped us fix the bicycle yesterday is a teacher.",
+      "options": {
+        "A": "who",
+        "B": "which",
+        "C": "where",
+        "D": "whose"
+      },
+      "answer": "A",
+      "explanation": "考查关系代词。先行词是 The man（指人），在从句中作主语，故选 A。"
+    },
+    {
+      "id": 6,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Can you show me the picture _____ you took in Beijing?",
+      "options": {
+        "A": "who",
+        "B": "that",
+        "C": "where",
+        "D": "whose"
+      },
+      "answer": "B",
+      "explanation": "考查关系代词。先行词是 the picture（指物），在从句中作 took 的宾语，这里可以用 that 或 which，选项中只有 that 符合。"
+    },
+    {
+      "id": 7,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "This is the smart dog _____ can open the door by itself.",
+      "options": {
+        "A": "who",
+        "B": "where",
+        "C": "whose",
+        "D": "which"
+      },
+      "answer": "D",
+      "explanation": "考查关系代词。先行词是 the smart dog（指动物/物），在从句中作主语，故选 which。"
+    },
+    {
+      "id": 8,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Mr. Li is the teacher _____ house is next to our school.",
+      "options": {
+        "A": "who",
+        "B": "which",
+        "C": "whose",
+        "D": "where"
+      },
+      "answer": "C",
+      "explanation": "考查关系代词。先行词是 the teacher，与 house 构成所属关系（老师的房子），故用 whose。"
+    },
+    {
+      "id": 9,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The girl _____ is talking to the teacher comes from Canada.",
+      "options": {
+        "A": "who",
+        "B": "which",
+        "C": "where",
+        "D": "when"
+      },
+      "answer": "A",
+      "explanation": "考查关系代词。先行词是 The girl（指人），从句缺少主语，用 who。"
+    },
+    {
+      "id": 10,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Yesterday I watched a movie _____ was very funny and exciting.",
+      "options": {
+        "A": "who",
+        "B": "that",
+        "C": "where",
+        "D": "whose"
+      },
+      "answer": "B",
+      "explanation": "考查关系代词。先行词是 a movie（指物），在从句中作主语，可选 that 或 which，故答案为 B。"
+    },
+    {
+      "id": 11,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The park _____ we had a picnic last week is very beautiful.",
+      "options": {
+        "A": "which",
+        "B": "who",
+        "C": "whose",
+        "D": "where"
+      },
+      "answer": "D",
+      "explanation": "考查关系副词。先行词是 The park（地点），从句“we had a picnic”句子完整，需要地点状语，故用 where。"
+    },
+    {
+      "id": 12,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The doctor _____ saved the old man's life is very famous.",
+      "options": {
+        "A": "who",
+        "B": "which",
+        "C": "where",
+        "D": "whose"
+      },
+      "answer": "A",
+      "explanation": "考查关系代词。先行词是 The doctor（指人），在从句中作主语，故选 who。"
+    },
+    {
+      "id": 13,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "This is the book _____ my dad gave me for my 10th birthday.",
+      "options": {
+        "A": "who",
+        "B": "which",
+        "C": "where",
+        "D": "whose"
+      },
+      "answer": "B",
+      "explanation": "考查关系代词。先行词是 the book（指物），在从句中作 gave 的直接宾语，用 which。"
+    },
+    {
+      "id": 14,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Look at the puppy _____ tail is very short! It looks so cute.",
+      "options": {
+        "A": "who",
+        "B": "which",
+        "C": "whose",
+        "D": "where"
+      },
+      "answer": "C",
+      "explanation": "考查关系代词。先行词是 the puppy，修饰尾巴（小狗的尾巴），表示所属关系，用 whose。"
+    },
+    {
+      "id": 15,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The school _____ I study is near a giant library.",
+      "options": {
+        "A": "which",
+        "B": "who",
+        "C": "whose",
+        "D": "where"
+      },
+      "answer": "D",
+      "explanation": "考查关系副词。先行词是 The school，从句表达“在学校学习”，成分完整缺地点状语，故用 where。"
+    },
+    {
+      "id": 16,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Is this the factory _____ your father used to work ten years ago?",
+      "options": {
+        "A": "that",
+        "B": "which",
+        "C": "where",
+        "D": "what"
+      },
+      "answer": "C",
+      "explanation": "考查高阶地点状语判断。work 为不及物动词，完整表达应为 work in the factory。从句缺少地点状语，因此用关系副词 where。"
+    },
+    {
+      "id": 17,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The teacher, with _____ we had a long discussion yesterday, is coming to give us a lecture.",
+      "options": {
+        "A": "who",
+        "B": "that",
+        "C": "whose",
+        "D": "whom"
+      },
+      "answer": "D",
+      "explanation": "考查“介词+关系代词”结构。介词 with 后面指人时，必须使用宾格形式 whom，不能用 who 或 that。"
+    },
+    {
+      "id": 18,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "This is the most impressive film _____ I have ever seen in the cinema.",
+      "options": {
+        "A": "that",
+        "B": "which",
+        "C": "what",
+        "D": "who"
+      },
+      "answer": "A",
+      "explanation": "考查只用 that 的特殊规则。当先行词被形容词最高级（the most impressive）修饰时，关系代词只能用 that，不用 which。"
+    },
+    {
+      "id": 19,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "He failed the final exam again, _____ made his parents very disappointed.",
+      "options": {
+        "A": "that",
+        "B": "which",
+        "C": "it",
+        "D": "what"
+      },
+      "answer": "B",
+      "explanation": "考查非限制性定语从句。which 在此指代前面整句话的内容“他又一次期末考试不及格”。逗号后面不能用 that。"
+    },
+    {
+      "id": 20,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The house, the windows of _____ face south, gets a lot of sunshine during the day.",
+      "options": {
+        "A": "that",
+        "B": "where",
+        "C": "which",
+        "D": "it"
+      },
+      "answer": "C",
+      "explanation": "考查“the + 名词 + of + 关系代词”结构。先行词是 The house（指物），介词 of 后用 which，相当于 whose windows。"
+    },
+    {
+      "id": 21,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "You are the very person _____ I have been looking for all these years.",
+      "options": {
+        "A": "who",
+        "B": "which",
+        "C": "whom",
+        "D": "that"
+      },
+      "answer": "D",
+      "explanation": "考查只用 that 的特殊规则。当先行词被 the very（正是那个）修饰时，关系代词须用 that。"
+    },
+    {
+      "id": 22,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "_____ is reported in the newspaper, China has made great achievements in space exploration.",
+      "options": {
+        "A": "Which",
+        "B": "As",
+        "C": "It",
+        "D": "What"
+      },
+      "answer": "B",
+      "explanation": "考查 as 引导的非限制性定语从句。as 位于句首，表示“正如……”，指代后面主句的整体内容。which 一般不放在句首。"
+    },
+    {
+      "id": 23,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "I will never forget the days _____ we spent together in the summer camp.",
+      "options": {
+        "A": "when",
+        "B": "where",
+        "C": "which",
+        "D": "why"
+      },
+      "answer": "C",
+      "explanation": "考查易错判定（时间先行词与关系代词）。先行词是 the days，但从句谓语动词 spent 是及物动词，缺宾语（spend days），因此不能选 when，而应选 which 或 that。"
+    },
+    {
+      "id": 24,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The reason _____ he gave for his absence was not convincing at all.",
+      "options": {
+        "A": "why",
+        "B": "because",
+        "C": "where",
+        "D": "which"
+      },
+      "answer": "D",
+      "explanation": "考查易错判定（原因先行词与关系代词）。先行词是 The reason，但从句谓语 gave 缺宾语（give a reason），故只能选关系代词 which/that，不能用 why。"
+    },
+    {
+      "id": 25,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "They talked about the people and the things _____ they saw during their trip to Yunnan.",
+      "options": {
+        "A": "that",
+        "B": "which",
+        "C": "who",
+        "D": "whom"
+      },
+      "answer": "A",
+      "explanation": "考查只用 that 的规则。当先行词既包含人（the people）又包含物（the things）时，关系代词只能用 that。"
+    },
+    {
+      "id": 26,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The hotel _____ we stayed during our trip to Hainan was right next to the beach.",
+      "options": {
+        "A": "which",
+        "B": "in which",
+        "C": "where in",
+        "D": "what"
+      },
+      "answer": "B",
+      "explanation": "考查“介词+关系代词”还原法。 stay 属于不及物动词，在酒店入住为 stay in the hotel，相当于 where we stayed，故选用 in which。"
+    },
+    {
+      "id": 27,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The professor, _____ daughter won the national English speech contest, gave us a speech today.",
+      "options": {
+        "A": "whose",
+        "B": "who",
+        "C": "of whom",
+        "D": "her"
+      },
+      "answer": "A",
+      "explanation": "考查非限制性定语从句中的所属关系。The professor 与 daughter 为父女/母女所属关系，用 whose 引导。"
+    },
+    {
+      "id": 28,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "There are 40 students in our class, most of _____ are fond of outdoor sports.",
+      "options": {
+        "A": "them",
+        "B": "which",
+        "C": "whom",
+        "D": "who"
+      },
+      "answer": "C",
+      "explanation": "考查“部分词/数量词 + of + 关系代词”结构。先行词是 40 students（指人），介词 of 后接宾格关系代词 whom。"
+    },
+    {
+      "id": 29,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "He is no longer the ambitious young man _____ he used to be ten years ago.",
+      "options": {
+        "A": "who",
+        "B": "which",
+        "C": "what",
+        "D": "that"
+      },
+      "answer": "D",
+      "explanation": "考查表语从句/定语从句的特殊关系词。当关系代词在从句中作表语（指人的特征、身份或品格）时，通常用 that 代替 who/whom。"
+    },
+    {
+      "id": 30,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The company is introducing a new policy, the purpose of _____ is to improve work efficiency.",
+      "options": {
+        "A": "which",
+        "B": "that",
+        "C": "it",
+        "D": "what"
+      },
+      "answer": "A",
+      "explanation": "考查非限制性定语从句“the + 名词 + of + 关系代词”。先行词是 a new policy（指物），介词 of 后面必须接 which。"
+    }
+  ]
+}
