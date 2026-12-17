@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "定语从句全景突破 (Attributive Clauses: From Basic Relative Pronouns to Advanced Relative Clauses)",
-  "teaching_notes": "1. 【核心概念】：定语从句就像是给名词穿上一件“魔法修饰外套”。被修饰的名词叫“先行词”，后面跟着的修饰句子叫“定语从句”，连接两者的桥梁叫做“关系词”。\n2. 【语法公式与口诀】：\n   - 先行词人/物分清：指人用 who/whom/that，指物用 which/that，表示“谁的”用 whose！\n   - 地点时间看成分：状语用 where/when/why，主宾只选 which/that！\n   - 介词后面需留神：介词后指人用 whom，指物用 which，that 绝对不跟介词走！\n3. 【中小学生易错点】：\n   - 误区一：混淆 where/when 与 which/that。切记：看从句是否缺主语或宾语，缺主/宾选 which/that，主谓宾完整选 where/when。\n   - 误区二：逗号后面用 that。非限制性定语从句（带逗号）中绝对不能使用 that！\n   - 误区三：whose 后面漏接名词。whose 表示“……的”，后面必须紧跟其修饰的名词。\n4. 【经典例句】：\n   - Primary: The girl who is singing on the stage is my sister. (在舞台上唱歌的那个女孩是我妹妹。)\n   - Junior Secondary: This is the museum which we visited last summer. (这是我们去年夏天参观过的博物馆。)\n   - Senior Secondary: Hangzhou, where the Asian Games were held, is a breathtaking city. (举办过亚运会的杭州是一座令人惊叹的城市。)",
+  "topic": "附加疑问句（反意疑问句）全景突破 (Tag Questions: From Basic Rules to Advanced Exam Traps)",
+  "teaching_notes": "1. 【核心概念】：附加疑问句（Tag Questions）就像我们平时说话结尾加上的“对吧？”或“是不是？”，用来向对方确认信息或寻求赞同。\n2. 【语法公式与口诀】：“前正后负，前负后正；主谓一致，时态呼应。”前半句是肯定句，疑问尾巴就用否定（助动词/系动词/情态动词 + not 的缩写 + 代词）；前半句是否定句，疑问尾巴就用肯定。\n3. 【避坑指南】：\n   ① 隐性否定陷阱：句中若含有 hardly, never, few, little 等否定词，句子算否定句，尾巴必须用肯定！但若带有 unhappy, dislike 等“否定前缀/后缀”，语法上仍算肯定句，尾巴要用否定。\n   ② 祈使句特殊规则：Let's 开头用 shall we?；Let us / 肯定祈使句开头用 will you?；否定祈使句（Don't...）用 will you?\n   ③ 不定代词主语转换：指人的不定代词（everyone/somebody等）尾巴主语用 they；指物的（everything/something等）尾巴主语用 it。\n4. 【经典例句】：\n   - She is a clever girl, isn't she? (她是个聪明的女孩，对吧？)\n   - You don't like ice cream, do you? (你不喜欢冰淇淋，对吗？)\n   - Let's play soccer after school, shall we? (我们放学后去踢足球，好吗？)",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Look at the boy _____ is playing basketball over there. He is my brother.",
+      "question": "He is a very hardworking student, _____?",
       "options": {
-        "A": "who",
-        "B": "which",
-        "C": "where",
-        "D": "when"
+        "A": "isn't he",
+        "B": "is he",
+        "C": "doesn't he",
+        "D": "aren't he"
       },
       "answer": "A",
-      "explanation": "考查关系代词。先行词是 the boy（指人），在从句中担当主语，故用 who。"
+      "explanation": "考查基础附加疑问句。前半句为肯定句（is），简短问句遵循“前正后负”，使用系动词 is 的否定缩写 isn't 加主语代词 he。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Do you like the storybook _____ I bought yesterday?",
+      "question": "You don't like eating onions, _____?",
       "options": {
-        "A": "who",
-        "B": "which",
-        "C": "whose",
-        "D": "where"
+        "A": "don't you",
+        "B": "do you",
+        "C": "aren't you",
+        "D": "won't you"
       },
       "answer": "B",
-      "explanation": "考查关系代词。先行词是 the storybook（指物），在从句中担当 bought 的宾语，故用 which。"
+      "explanation": "考查“前负后正”。前半句带有助动词否定式 don't，后半句疑问部分应使用肯定形式 do you。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The house _____ roof is red belongs to my uncle.",
+      "question": "She can play the violin very well, _____?",
       "options": {
-        "A": "who",
-        "B": "which",
-        "C": "whose",
-        "D": "that"
+        "A": "can she",
+        "B": "is she",
+        "C": "can't she",
+        "D": "doesn't she"
       },
       "answer": "C",
-      "explanation": "考查关系代词。先行词是 The house，与 roof 之间存在所有关系（房子的屋顶），故用 whose。"
+      "explanation": "前半句含有情态动词 can，属于肯定句。疑问尾巴需用 can 的否定缩写形式 can't，保持主语 she 不变。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I still remember the farm _____ we picked strawberries last Sunday.",
+      "question": "They visited the History Museum last Sunday, _____?",
       "options": {
-        "A": "which",
-        "B": "who",
-        "C": "that",
-        "D": "where"
+        "A": "did they",
+        "B": "were they",
+        "C": "don't they",
+        "D": "didn't they"
       },
       "answer": "D",
-      "explanation": "考查关系副词。先行词是 the farm（地点名词），从句“we picked strawberries”主谓宾完整，缺地点状语，故用 where。"
+      "explanation": "前半句是一般过去时的肯定句（visited），疑问部分需借助过去时助动词 did 的否定形式 didn't，后接人称代词 they。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The man _____ helped us fix the bicycle yesterday is a teacher.",
+      "question": "Your father is watching a football match in the living room, _____?",
       "options": {
-        "A": "who",
-        "B": "which",
-        "C": "where",
-        "D": "whose"
+        "A": "isn't he",
+        "B": "is he",
+        "C": "doesn't he",
+        "D": "aren't they"
       },
       "answer": "A",
-      "explanation": "考查关系代词。先行词是 The man（指人），在从句中作主语，故选 A。"
+      "explanation": "前半句为现在进行时的肯定句，主语 Your father 对应代词 he，系动词 is 改为否定形式 isn't。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Can you show me the picture _____ you took in Beijing?",
+      "question": "We have two pet dogs at home, _____?",
       "options": {
-        "A": "who",
-        "B": "that",
-        "C": "where",
-        "D": "whose"
+        "A": "haven't we",
+        "B": "don't we",
+        "C": "do we",
+        "D": "are we"
       },
       "answer": "B",
-      "explanation": "考查关系代词。先行词是 the picture（指物），在从句中作 took 的宾语，这里可以用 that 或 which，选项中只有 that 符合。"
+      "explanation": "在美式及现代英语中小学考纲中，have 作为实义动词表示“有”时，一般现在时的反意疑问句借助助动词 do/don't。前正后负，故选 don't we。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "This is the smart dog _____ can open the door by itself.",
+      "question": "There is a wooden desk in the bedroom, _____?",
       "options": {
-        "A": "who",
-        "B": "where",
-        "C": "whose",
-        "D": "which"
+        "A": "is there",
+        "B": "isn't it",
+        "C": "isn't there",
+        "D": "is it"
       },
-      "answer": "D",
-      "explanation": "考查关系代词。先行词是 the smart dog（指动物/物），在从句中作主语，故选 which。"
+      "answer": "C",
+      "explanation": "There be 句型的附加疑问句，主语位置保留 there，前半句为肯定 is，后半句用 isn't there。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Mr. Li is the teacher _____ house is next to our school.",
+      "question": "Tom didn't clean his bedroom yesterday, _____?",
       "options": {
-        "A": "who",
-        "B": "which",
-        "C": "whose",
-        "D": "where"
+        "A": "doesn't he",
+        "B": "didn't he",
+        "C": "was he",
+        "D": "did he"
       },
-      "answer": "C",
-      "explanation": "考查关系代词。先行词是 the teacher，与 house 构成所属关系（老师的房子），故用 whose。"
+      "answer": "D",
+      "explanation": "前半句为否定句（didn't clean），反意疑问部分应为肯定形式 did，主语 Tom 转换为人称代词 he。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The girl _____ is talking to the teacher comes from Canada.",
+      "question": "Lucy and Lily are twin sisters, _____?",
       "options": {
-        "A": "who",
-        "B": "which",
-        "C": "where",
-        "D": "when"
+        "A": "aren't they",
+        "B": "are they",
+        "C": "isn't she",
+        "D": "don't they"
       },
       "answer": "A",
-      "explanation": "考查关系代词。先行词是 The girl（指人），从句缺少主语，用 who。"
+      "explanation": "主语 Lucy and Lily 是复数，对应代词 they。前半句肯定 are，尾巴用 aren't they。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Yesterday I watched a movie _____ was very funny and exciting.",
+      "question": "It will rain tomorrow morning, _____?",
       "options": {
-        "A": "who",
-        "B": "that",
-        "C": "where",
-        "D": "whose"
+        "A": "will it",
+        "B": "won't it",
+        "C": "isn't it",
+        "D": "doesn't it"
       },
       "answer": "B",
-      "explanation": "考查关系代词。先行词是 a movie（指物），在从句中作主语，可选 that 或 which，故答案为 B。"
+      "explanation": "一般将来时 will 的否定缩写为 won't，遵守前正后负规则，故用 won't it。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The park _____ we had a picnic last week is very beautiful.",
+      "question": "Let's go for a walk in the park after dinner, _____?",
       "options": {
-        "A": "which",
-        "B": "who",
-        "C": "whose",
-        "D": "where"
+        "A": "will you",
+        "B": "do we",
+        "C": "shall we",
+        "D": "don't we"
       },
-      "answer": "D",
-      "explanation": "考查关系副词。先行词是 The park（地点），从句“we had a picnic”句子完整，需要地点状语，故用 where。"
+      "answer": "C",
+      "explanation": "固定搭配：Let's（包含说话者和听者在内）开头的祈使句，附加疑问句固定使用 shall we?"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The doctor _____ saved the old man's life is very famous.",
+      "question": "Please open the window for fresh air, _____?",
       "options": {
-        "A": "who",
-        "B": "which",
-        "C": "where",
-        "D": "whose"
+        "A": "don't you",
+        "B": "shall we",
+        "C": "do you",
+        "D": "will you"
       },
-      "answer": "A",
-      "explanation": "考查关系代词。先行词是 The doctor（指人），在从句中作主语，故选 who。"
+      "answer": "D",
+      "explanation": "肯定祈使句表达请求或命令时，反意疑问部分常用 will you? 或 won't you?，选项中D为标准答案。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "This is the book _____ my dad gave me for my 10th birthday.",
+      "question": "I am late for class today, _____?",
       "options": {
-        "A": "who",
-        "B": "which",
-        "C": "where",
-        "D": "whose"
+        "A": "aren't I",
+        "B": "am not I",
+        "C": "don't I",
+        "D": "isn't I"
       },
-      "answer": "B",
-      "explanation": "考查关系代词。先行词是 the book（指物），在从句中作 gave 的直接宾语，用 which。"
+      "answer": "A",
+      "explanation": "特殊规则考点：当主句为 I am ... 肯定结构时，附加疑问句习惯用 aren't I? 形式（标准英语中无 amnot 缩写）。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Look at the puppy _____ tail is very short! It looks so cute.",
+      "question": "That is your new English textbook, _____?",
       "options": {
-        "A": "who",
-        "B": "which",
-        "C": "whose",
-        "D": "where"
+        "A": "isn't that",
+        "B": "isn't it",
+        "C": "is it",
+        "D": "is that"
       },
-      "answer": "C",
-      "explanation": "考查关系代词。先行词是 the puppy，修饰尾巴（小狗的尾巴），表示所属关系，用 whose。"
+      "answer": "B",
+      "explanation": "当主句主语是指示代词 this 或 that 时，附加疑问句的主语需转换为人称代词 it。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The school _____ I study is near a giant library.",
+      "question": "The children didn't break the rules, _____?",
       "options": {
-        "A": "which",
-        "B": "who",
-        "C": "whose",
-        "D": "where"
+        "A": "didn't they",
+        "B": "do they",
+        "C": "did they",
+        "D": "were they"
       },
-      "answer": "D",
-      "explanation": "考查关系副词。先行词是 The school，从句表达“在学校学习”，成分完整缺地点状语，故用 where。"
+      "answer": "C",
+      "explanation": "前半句否定（didn't），疑问部分用肯定 did，主语 The children 用复数代词 they 代替。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Is this the factory _____ your father used to work ten years ago?",
+      "question": "She hardly ate anything for breakfast this morning, _____?",
       "options": {
-        "A": "that",
-        "B": "which",
-        "C": "where",
-        "D": "what"
+        "A": "didn't she",
+        "B": "wasn't she",
+        "C": "did not she",
+        "D": "did she"
       },
-      "answer": "C",
-      "explanation": "考查高阶地点状语判断。work 为不及物动词，完整表达应为 work in the factory。从句缺少地点状语，因此用关系副词 where。"
+      "answer": "D",
+      "explanation": "隐性否定考点：句中含有半否定副词 hardly（几乎不），整句语法上视为否定句，附加疑问句必须使用肯定形式 did she。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The teacher, with _____ we had a long discussion yesterday, is coming to give us a lecture.",
+      "question": "Everyone has turned in their assignment on time, _____?",
       "options": {
-        "A": "who",
-        "B": "that",
-        "C": "whose",
-        "D": "whom"
+        "A": "haven't they",
+        "B": "hasn't he",
+        "C": "don't they",
+        "D": "didn't he"
       },
-      "answer": "D",
-      "explanation": "考查“介词+关系代词”结构。介词 with 后面指人时，必须使用宾格形式 whom，不能用 who 或 that。"
+      "answer": "A",
+      "explanation": "不定代词考点：主语为指人的不定代词 everyone/everybody 时，反意疑问句主语用 they。且疑问部分动词要与 they 保持单复数一致，故助动词 has 变为复数否定缩写 haven't。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "This is the most impressive film _____ I have ever seen in the cinema.",
+      "question": "Something is wrong with my computer, _____?",
       "options": {
-        "A": "that",
-        "B": "which",
-        "C": "what",
-        "D": "who"
+        "A": "isn't something",
+        "B": "isn't it",
+        "C": "is it",
+        "D": "aren't they"
       },
-      "answer": "A",
-      "explanation": "考查只用 that 的特殊规则。当先行词被形容词最高级（the most impressive）修饰时，关系代词只能用 that，不用 which。"
+      "answer": "B",
+      "explanation": "当主语为指物的不定代词 something, everything, nothing 时，反意疑问句的主语用单数代词 it 代替。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "He failed the final exam again, _____ made his parents very disappointed.",
+      "question": "You have to finish the annual report before Friday, _____?",
       "options": {
-        "A": "that",
-        "B": "which",
-        "C": "it",
-        "D": "what"
+        "A": "haven't you",
+        "B": "have you",
+        "C": "don't you",
+        "D": "must you"
       },
-      "answer": "B",
-      "explanation": "考查非限制性定语从句。which 在此指代前面整句话的内容“他又一次期末考试不及格”。逗号后面不能用 that。"
+      "answer": "C",
+      "explanation": "考查 have to 的否定疑问：have to 意为“必须/不得不”，其中 have 是实义动词，一般现在时变反意疑问句需借助助动词 don't/doesn't/didn't。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The house, the windows of _____ face south, gets a lot of sunshine during the day.",
+      "question": "He is unhappy about the final decision made by the committee, _____?",
       "options": {
-        "A": "that",
-        "B": "where",
-        "C": "which",
-        "D": "it"
+        "A": "is he",
+        "B": "does he",
+        "C": "doesn't he",
+        "D": "isn't he"
       },
-      "answer": "C",
-      "explanation": "考查“the + 名词 + of + 关系代词”结构。先行词是 The house（指物），介词 of 后用 which，相当于 whose windows。"
+      "answer": "D",
+      "explanation": "否定前缀陷阱：unhappy 虽然带有否定前缀 un-，但在语法结构上该句仍被认定为肯定句，因此附加疑问句仍需遵循“前正后负”，使用 isn't he。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "You are the very person _____ I have been looking for all these years.",
+      "question": "Let us help you carry these heavy boxes upstairs, _____?",
       "options": {
-        "A": "who",
-        "B": "which",
-        "C": "whom",
-        "D": "that"
+        "A": "will you",
+        "B": "shall we",
+        "C": "don't you",
+        "D": "won't we"
       },
-      "answer": "D",
-      "explanation": "考查只用 that 的特殊规则。当先行词被 the very（正是那个）修饰时，关系代词须用 that。"
+      "answer": "A",
+      "explanation": "对比区分考点：Let's 包含听者，尾巴用 shall we?；而 Let us 表示请求允许（“请允许我们做...”），听者是对方，尾巴用 will you? 或 won't you?"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ is reported in the newspaper, China has made great achievements in space exploration.",
+      "question": "You'd better consult your teacher before making the final choice, _____?",
       "options": {
-        "A": "Which",
-        "B": "As",
-        "C": "It",
-        "D": "What"
+        "A": "wouldn't you",
+        "B": "hadn't you",
+        "C": "don't you",
+        "D": "didn't you"
       },
       "answer": "B",
-      "explanation": "考查 as 引导的非限制性定语从句。as 位于句首，表示“正如……”，指代后面主句的整体内容。which 一般不放在句首。"
+      "explanation": "固定句型考点：had better 意为“最好”，其中 'd 是 had 的缩写。反意疑问句部分直接使用 hadn't + 主语。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "I will never forget the days _____ we spent together in the summer camp.",
+      "question": "There will be a science fair in our school next Friday, _____?",
       "options": {
-        "A": "when",
-        "B": "where",
-        "C": "which",
-        "D": "why"
+        "A": "won't it",
+        "B": "isn't there",
+        "C": "won't there",
+        "D": "will there"
       },
       "answer": "C",
-      "explanation": "考查易错判定（时间先行词与关系代词）。先行词是 the days，但从句谓语动词 spent 是及物动词，缺宾语（spend days），因此不能选 when，而应选 which 或 that。"
+      "explanation": "There be 句型的将来时（There will be），反意疑问部分既要保留将来时 will 的否定缩写 won't，又要保留 there 充当引导词，故选 won't there。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The reason _____ he gave for his absence was not convincing at all.",
+      "question": "I don't think he will solve the physics problem by himself, _____?",
       "options": {
-        "A": "why",
-        "B": "because",
-        "C": "where",
-        "D": "which"
+        "A": "do I",
+        "B": "won't he",
+        "C": "doesn't he",
+        "D": "will he"
       },
       "answer": "D",
-      "explanation": "考查易错判定（原因先行词与关系代词）。先行词是 The reason，但从句谓语 gave 缺宾语（give a reason），故只能选关系代词 which/that，不能用 why。"
+      "explanation": "主从复合句与否定转移考点：当主句为 I don't think / believe / suppose 时，否定转移到了主句。附加疑问句的主语和时态需看从句（he will solve），且从句被主句否定了，因此尾巴用肯定形式 will he。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "They talked about the people and the things _____ they saw during their trip to Yunnan.",
+      "question": "Look at the light in his room. He must be studying for the exam, _____?",
       "options": {
-        "A": "that",
-        "B": "which",
-        "C": "who",
-        "D": "whom"
+        "A": "isn't he",
+        "B": "mustn't he",
+        "C": "must he",
+        "D": "doesn't he"
       },
       "answer": "A",
-      "explanation": "考查只用 that 的规则。当先行词既包含人（the people）又包含物（the things）时，关系代词只能用 that。"
+      "explanation": "情态动词推测考点：must 表示对现在动作的推测（must be doing），反意疑问句的动词取决于被推测的实际动作状态（he is studying），故用 isn't he。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The hotel _____ we stayed during our trip to Hainan was right next to the beach.",
+      "question": "Few students managed to answer the challenging math question, _____?",
       "options": {
-        "A": "which",
-        "B": "in which",
-        "C": "where in",
-        "D": "what"
+        "A": "didn't they",
+        "B": "did they",
+        "C": "were they",
+        "D": "don't they"
       },
       "answer": "B",
-      "explanation": "考查“介词+关系代词”还原法。 stay 属于不及物动词，在酒店入住为 stay in the hotel，相当于 where we stayed，故选用 in which。"
+      "explanation": "否定修饰语考点：few 修饰可数名词表示“几乎没有”，整句表达否定含义。附加疑问句应用肯定形式，过去时谓语 managed 对应的助动词为 did，主语为 they。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The professor, _____ daughter won the national English speech contest, gave us a speech today.",
+      "question": "You would rather stay at home than attend the boring party, _____?",
       "options": {
-        "A": "whose",
-        "B": "who",
-        "C": "of whom",
-        "D": "her"
+        "A": "don't you",
+        "B": "hadn't you",
+        "C": "wouldn't you",
+        "D": "didn't you"
       },
-      "answer": "A",
-      "explanation": "考查非限制性定语从句中的所属关系。The professor 与 daughter 为父女/母女所属关系，用 whose 引导。"
+      "answer": "C",
+      "explanation": "固定句式考点：would rather ... than ...（宁愿……也不愿……），句中的 'd 为 would。附加疑问句应使用 wouldn't you。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "There are 40 students in our class, most of _____ are fond of outdoor sports.",
+      "question": "Don't make any noise during the self-study period, _____?",
       "options": {
-        "A": "them",
-        "B": "which",
-        "C": "whom",
-        "D": "who"
+        "A": "don't you",
+        "B": "shall we",
+        "C": "do you",
+        "D": "will you"
       },
-      "answer": "C",
-      "explanation": "考查“部分词/数量词 + of + 关系代词”结构。先行词是 40 students（指人），介词 of 后接宾格关系代词 whom。"
+      "answer": "D",
+      "explanation": "否定祈使句考点：否定祈使句（Don't do...）开头的句子，附加疑问句固定使用肯定形式 will you?"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "He is no longer the ambitious young man _____ he used to be ten years ago.",
+      "question": "He used to walk to school when he was a primary student, _____?",
       "options": {
-        "A": "who",
-        "B": "which",
-        "C": "what",
-        "D": "that"
+        "A": "didn't he",
+        "B": "wasn't he",
+        "C": "used he",
+        "D": "doesn't he"
       },
-      "answer": "D",
-      "explanation": "考查表语从句/定语从句的特殊关系词。当关系代词在从句中作表语（指人的特征、身份或品格）时，通常用 that 代替 who/whom。"
+      "answer": "A",
+      "explanation": "used to 结构考点：表示“过去常常”，其附加疑问句在现代标准英语考试中普遍使用助动词 didn't he?（少部分旧式用法为 usedn't he，但在单选题中最标准答案为 didn't he）。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The company is introducing a new policy, the purpose of _____ is to improve work efficiency.",
+      "question": "What the school needs most right now is modern laboratory equipment, _____?",
       "options": {
-        "A": "which",
-        "B": "that",
-        "C": "it",
-        "D": "what"
+        "A": "is it",
+        "B": "isn't it",
+        "C": "doesn't it",
+        "D": "aren't they"
       },
-      "answer": "A",
-      "explanation": "考查非限制性定语从句“the + 名词 + of + 关系代词”。先行词是 a new policy（指物），介词 of 后面必须接 which。"
+      "answer": "B",
+      "explanation": "主语从句压轴考点：句子的主语是一个主语从句（What the school needs most right now），当从句或非谓语动词短语充当主语时，附加疑问句的代词统一用单数 it 代替；前面系动词是 is，遵循前正后负用 isn't it。"
     }
   ]
 }
