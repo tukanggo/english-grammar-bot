@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "附加疑问句（反意疑问句）全景突破 (Tag Questions: From Basic Rules to Advanced Exam Traps)",
-  "teaching_notes": "1. 【核心概念】：附加疑问句（Tag Questions）就像我们平时说话结尾加上的“对吧？”或“是不是？”，用来向对方确认信息或寻求赞同。\n2. 【语法公式与口诀】：“前正后负，前负后正；主谓一致，时态呼应。”前半句是肯定句，疑问尾巴就用否定（助动词/系动词/情态动词 + not 的缩写 + 代词）；前半句是否定句，疑问尾巴就用肯定。\n3. 【避坑指南】：\n   ① 隐性否定陷阱：句中若含有 hardly, never, few, little 等否定词，句子算否定句，尾巴必须用肯定！但若带有 unhappy, dislike 等“否定前缀/后缀”，语法上仍算肯定句，尾巴要用否定。\n   ② 祈使句特殊规则：Let's 开头用 shall we?；Let us / 肯定祈使句开头用 will you?；否定祈使句（Don't...）用 will you?\n   ③ 不定代词主语转换：指人的不定代词（everyone/somebody等）尾巴主语用 they；指物的（everything/something等）尾巴主语用 it。\n4. 【经典例句】：\n   - She is a clever girl, isn't she? (她是个聪明的女孩，对吧？)\n   - You don't like ice cream, do you? (你不喜欢冰淇淋，对吗？)\n   - Let's play soccer after school, shall we? (我们放学后去踢足球，好吗？)",
+  "topic": "被动语态全景突破 (Passive Voice: From Basic Rules to Advanced Exam Traps)",
+  "teaching_notes": "1. 【核心概念】：被动语态就像是给动作“换主角”。主动语态强调“谁做了动作”（小明吃了苹果）；被动语态强调“谁承受了动作”（苹果被小明吃了）。当不知道动作是谁做的，或者更想强调受害者/受动目标时，就要用被动语态！\n2. 【语法公式与口诀】：基本结构：主语 + be + 动词过去分词 (V-ed) (+ by 动作执行者)。口诀：“被动语态 be 动词，时态人称变化中；动词必用分词态，by 把执行者带上。”\n3. 【中小学生易错点】：\n   ① 漏掉 be 动词：错写成 'The letter written yesterday.'（漏掉 was）；\n   ② 不及物动词误用被动：happen, take place, disappear 等不及物动词没有被动语态！\n   ③ 短语动词介词遗漏：'look after' 变被动时 after 不能漏掉（be looked after）。\n4. 【经典例句】：\n   - Primary: The classroom is cleaned by students every day.（教室每天都被学生打扫。）\n   - Secondary: A new hospital has been built in our town recently.（我们镇上最近建起了一所新医院。）\n   - Exam Trap: Great changes have taken place in my hometown.（我的家乡发生了巨大变化。[take place 不能用被动]）",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "He is a very hardworking student, _____?",
+      "question": "The flowers in the garden ______ by the gardener every morning.",
       "options": {
-        "A": "isn't he",
-        "B": "is he",
-        "C": "doesn't he",
-        "D": "aren't he"
+        "A": "water",
+        "B": "are watered",
+        "C": "were watered",
+        "D": "is watered"
       },
-      "answer": "A",
-      "explanation": "考查基础附加疑问句。前半句为肯定句（is），简短问句遵循“前正后负”，使用系动词 is 的否定缩写 isn't 加主语代词 he。"
+      "answer": "B",
+      "explanation": "本题考查一般现在时的被动语态。主语 flowers 是复数，时间状语 every morning 表一般现在时，故 be 动词用 are，后接动词过去分词 watered。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "You don't like eating onions, _____?",
+      "question": "This interesting storybook ______ by J.K. Rowling many years ago.",
       "options": {
-        "A": "don't you",
-        "B": "do you",
-        "C": "aren't you",
-        "D": "won't you"
+        "A": "was written",
+        "B": "is written",
+        "C": "wrote",
+        "D": "was writing"
       },
-      "answer": "B",
-      "explanation": "考查“前负后正”。前半句带有助动词否定式 don't，后半句疑问部分应使用肯定形式 do you。"
+      "answer": "A",
+      "explanation": "由 many years ago 可知用一般过去时。主语 this storybook 与 write 之间是被动关系（书被写），单数主语搭配 was written。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "She can play the violin very well, _____?",
+      "question": "Many young trees ______ in the park every spring to protect our environment.",
       "options": {
-        "A": "can she",
-        "B": "is she",
-        "C": "can't she",
-        "D": "doesn't she"
+        "A": "plant",
+        "B": "is planted",
+        "C": "are planted",
+        "D": "were planted"
       },
       "answer": "C",
-      "explanation": "前半句含有情态动词 can，属于肯定句。疑问尾巴需用 can 的否定缩写形式 can't，保持主语 she 不变。"
+      "explanation": "时间状语 every spring 提示一般现在时，主语 trees 为复数，树是被种的，因此使用 are planted。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "They visited the History Museum last Sunday, _____?",
+      "question": "Oh no! My bicycle ______ stolen yesterday afternoon.",
       "options": {
-        "A": "did they",
-        "B": "were they",
-        "C": "don't they",
-        "D": "didn't they"
+        "A": "is",
+        "B": "has",
+        "C": "were",
+        "D": "was"
       },
       "answer": "D",
-      "explanation": "前半句是一般过去时的肯定句（visited），疑问部分需借助过去时助动词 did 的否定形式 didn't，后接人称代词 they。"
+      "explanation": "yesterday afternoon 提示一般过去时，主语 My bicycle 为单数，被动语态结构为 was + 过去分词 (stolen)。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Your father is watching a football match in the living room, _____?",
+      "question": "English ______ only in the UK; it is used all over the world.",
       "options": {
-        "A": "isn't he",
-        "B": "is he",
-        "C": "doesn't he",
-        "D": "aren't they"
+        "A": "doesn't speak",
+        "B": "is not spoken",
+        "C": "isn't speak",
+        "D": "was not spoken"
       },
-      "answer": "A",
-      "explanation": "前半句为现在进行时的肯定句，主语 Your father 对应代词 he，系动词 is 改为否定形式 isn't。"
+      "answer": "B",
+      "explanation": "英语是被讲的，主语 English 为不可数名词，一般现在时被动语态否定式为 is not + 过去分词 spoken。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "We have two pet dogs at home, _____?",
+      "question": "Don't worry! The heavy box ______ easily if we work together.",
       "options": {
-        "A": "haven't we",
-        "B": "don't we",
-        "C": "do we",
-        "D": "are we"
+        "A": "can be moved",
+        "B": "can move",
+        "C": "be moved",
+        "D": "can be move"
       },
-      "answer": "B",
-      "explanation": "在美式及现代英语中小学考纲中，have 作为实义动词表示“有”时，一般现在时的反意疑问句借助助动词 do/don't。前正后负，故选 don't we。"
+      "answer": "A",
+      "explanation": "本题考查含情态动词的被动语态，结构为：情态动词 (can) + be + 过去分词 (moved)。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "There is a wooden desk in the bedroom, _____?",
+      "question": "______ basketball played by both boys and girls at your school?",
       "options": {
-        "A": "is there",
-        "B": "isn't it",
-        "C": "isn't there",
-        "D": "is it"
+        "A": "Does",
+        "B": "Do",
+        "C": "Is",
+        "D": "Are"
       },
       "answer": "C",
-      "explanation": "There be 句型的附加疑问句，主语位置保留 there，前半句为肯定 is，后半句用 isn't there。"
+      "explanation": "本题为一般现在时被动语态的一般疑问句。主语 basketball 是不可数名词，be 动词用 Is 提前。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Tom didn't clean his bedroom yesterday, _____?",
+      "question": "All the birthday party invitations ______ out by Tim yesterday.",
       "options": {
-        "A": "doesn't he",
-        "B": "didn't he",
-        "C": "was he",
-        "D": "did he"
+        "A": "sent",
+        "B": "was sent",
+        "C": "are sent",
+        "D": "were sent"
       },
       "answer": "D",
-      "explanation": "前半句为否定句（didn't clean），反意疑问部分应为肯定形式 did，主语 Tom 转换为人称代词 he。"
+      "explanation": "根据 yesterday 判断用过去时，主语 invitations 是复数名词，被动语态采用 were sent。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Lucy and Lily are twin sisters, _____?",
+      "question": "The glass was broken by Tom. -> The glass was broken by ______.",
       "options": {
-        "A": "aren't they",
-        "B": "are they",
-        "C": "isn't she",
-        "D": "don't they"
+        "A": "him",
+        "B": "he",
+        "C": "his",
+        "D": "himself"
       },
       "answer": "A",
-      "explanation": "主语 Lucy and Lily 是复数，对应代词 they。前半句肯定 are，尾巴用 aren't they。"
+      "explanation": "介词 by 后面接代词时必须使用宾格（him），表示动作的执行者。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "It will rain tomorrow morning, _____?",
+      "question": "Delicious meals ______ by my grandmother every evening.",
       "options": {
-        "A": "will it",
-        "B": "won't it",
-        "C": "isn't it",
-        "D": "doesn't it"
+        "A": "cook",
+        "B": "are cooked",
+        "C": "is cooked",
+        "D": "were cooked"
       },
       "answer": "B",
-      "explanation": "一般将来时 will 的否定缩写为 won't，遵守前正后负规则，故用 won't it。"
+      "explanation": "every evening 提示一般现在时，主语 meals 是复数，故选 are cooked。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Let's go for a walk in the park after dinner, _____?",
+      "question": "Trash ______ into the rubbish bins to keep our school clean.",
       "options": {
-        "A": "will you",
-        "B": "do we",
-        "C": "shall we",
-        "D": "don't we"
+        "A": "should throw",
+        "B": "should thrown",
+        "C": "should be thrown",
+        "D": "is throw"
       },
       "answer": "C",
-      "explanation": "固定搭配：Let's（包含说话者和听者在内）开头的祈使句，附加疑问句固定使用 shall we?"
+      "explanation": "垃圾应该被扔进垃圾桶。含有情态动词 should 的被动语态结构为 should be + 动词过去分词 (thrown)。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Please open the window for fresh air, _____?",
+      "question": "The old bridge ______ built last year; it was built five years ago.",
       "options": {
-        "A": "don't you",
-        "B": "shall we",
-        "C": "do you",
-        "D": "will you"
+        "A": "wasn't",
+        "B": "isn't",
+        "C": "didn't",
+        "D": "haven't"
       },
-      "answer": "D",
-      "explanation": "肯定祈使句表达请求或命令时，反意疑问部分常用 will you? 或 won't you?，选项中D为标准答案。"
+      "answer": "A",
+      "explanation": "由 last year 和后面 was built 可知，此处需要一般过去时被动语态的否定形式 wasn't built。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I am late for class today, _____?",
+      "question": "Paper ______ from wood, so we shouldn't waste paper.",
       "options": {
-        "A": "aren't I",
-        "B": "am not I",
-        "C": "don't I",
-        "D": "isn't I"
+        "A": "makes",
+        "B": "made",
+        "C": "are made",
+        "D": "is made"
       },
-      "answer": "A",
-      "explanation": "特殊规则考点：当主句为 I am ... 肯定结构时，附加疑问句习惯用 aren't I? 形式（标准英语中无 amnot 缩写）。"
+      "answer": "D",
+      "explanation": "描述客观事实用一般现在时。Paper 为不可数名词，与 make 之间是被动关系（纸由木头制成），故用 is made。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "That is your new English textbook, _____?",
+      "question": "This beautiful pop song is sung ______ a famous music star.",
       "options": {
-        "A": "isn't that",
-        "B": "isn't it",
-        "C": "is it",
-        "D": "is that"
+        "A": "with",
+        "B": "by",
+        "C": "for",
+        "D": "from"
       },
       "answer": "B",
-      "explanation": "当主句主语是指示代词 this 或 that 时，附加疑问句的主语需转换为人称代词 it。"
+      "explanation": "在被动语态中，引出动作执行者（谁唱的）要使用介词 by。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The children didn't break the rules, _____?",
+      "question": "The lost key ______ in the playground by Lucy yesterday.",
       "options": {
-        "A": "didn't they",
-        "B": "do they",
-        "C": "did they",
-        "D": "were they"
+        "A": "finds",
+        "B": "is found",
+        "C": "was found",
+        "D": "found"
       },
       "answer": "C",
-      "explanation": "前半句否定（didn't），疑问部分用肯定 did，主语 The children 用复数代词 they 代替。"
+      "explanation": "钥匙是被找到的，搭配 yesterday 使用一般过去时被动语态 was found。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "She hardly ate anything for breakfast this morning, _____?",
+      "question": "Look! The old library ______ down to make space for a new sports center.",
       "options": {
-        "A": "didn't she",
-        "B": "wasn't she",
-        "C": "did not she",
-        "D": "did she"
+        "A": "is being pulled",
+        "B": "is pulling",
+        "C": "has pulled",
+        "D": "was pulled"
       },
-      "answer": "D",
-      "explanation": "隐性否定考点：句中含有半否定副词 hardly（几乎不），整句语法上视为否定句，附加疑问句必须使用肯定形式 did she。"
+      "answer": "A",
+      "explanation": "Look! 提示动作正在发生，图书馆正在被拆除，需用现在进行时的被动语态 (is being + 过去分词 pulled)。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Everyone has turned in their assignment on time, _____?",
+      "question": "A modern hospital ______ in our community recently, improving local medical conditions.",
       "options": {
-        "A": "haven't they",
-        "B": "hasn't he",
-        "C": "don't they",
-        "D": "didn't he"
+        "A": "was built",
+        "B": "built",
+        "C": "has built",
+        "D": "has been built"
       },
-      "answer": "A",
-      "explanation": "不定代词考点：主语为指人的不定代词 everyone/everybody 时，反意疑问句主语用 they。且疑问部分动词要与 they 保持单复数一致，故助动词 has 变为复数否定缩写 haven't。"
+      "answer": "D",
+      "explanation": "recently（最近）常与现在完成时连用。医院是被建成的，故使用现在完成时的被动语态 (has been built)。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Something is wrong with my computer, _____?",
+      "question": "The sick child was well looked ______ by the nurses in the hospital.",
       "options": {
-        "A": "isn't something",
-        "B": "isn't it",
-        "C": "is it",
-        "D": "aren't they"
+        "A": "at",
+        "B": "after",
+        "C": "for",
+        "D": "up"
       },
       "answer": "B",
-      "explanation": "当主语为指物的不定代词 something, everything, nothing 时，反意疑问句的主语用单数代词 it 代替。"
+      "explanation": "考查动词短语被动语态的介词保留。look after（照顾）变为被动语态后，介词 after 绝对不可省略：be looked after。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "You have to finish the annual report before Friday, _____?",
+      "question": "A terrible traffic accident ______ on Main Street yesterday morning.",
       "options": {
-        "A": "haven't you",
-        "B": "have you",
-        "C": "don't you",
-        "D": "must you"
+        "A": "was happened",
+        "B": "was happening",
+        "C": "happened",
+        "D": "has happened"
       },
       "answer": "C",
-      "explanation": "考查 have to 的否定疑问：have to 意为“必须/不得不”，其中 have 是实义动词，一般现在时变反意疑问句需借助助动词 don't/doesn't/didn't。"
+      "explanation": "核心考点：happen 是不及物动词，没有被动语态！绝对不能写成 was happened。结合 yesterday morning 用一般过去时主动形式 happened。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "He is unhappy about the final decision made by the committee, _____?",
+      "question": "The top student was given ______ award for her excellent performance in English.",
       "options": {
-        "A": "is he",
-        "B": "does he",
-        "C": "doesn't he",
-        "D": "isn't he"
+        "A": "an",
+        "B": "a",
+        "C": "the",
+        "D": "/"
       },
-      "answer": "D",
-      "explanation": "否定前缀陷阱：unhappy 虽然带有否定前缀 un-，但在语法结构上该句仍被认定为肯定句，因此附加疑问句仍需遵循“前正后负”，使用 isn't he。"
+      "answer": "A",
+      "explanation": "双宾语动词 (give sb. sth.) 变为被动语态：sb. + be given + sth.。award 是以元音音素开头的可数名词单数，前加不定冠词 an。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Let us help you carry these heavy boxes upstairs, _____?",
+      "question": "The thief was seen ______ into the bank by a passerby late last night.",
       "options": {
-        "A": "will you",
-        "B": "shall we",
-        "C": "don't you",
-        "D": "won't we"
+        "A": "break",
+        "B": "to break",
+        "C": "broken",
+        "D": "broke"
       },
-      "answer": "A",
-      "explanation": "对比区分考点：Let's 包含听者，尾巴用 shall we?；而 Let us 表示请求允许（“请允许我们做...”），听者是对方，尾巴用 will you? 或 won't you?"
+      "answer": "B",
+      "explanation": "考点：感官动词 see/hear/watch sb. do sth. 在主动语态中省略 to，但在变被动语态时，必须恢复不定式符号 to！即 be seen to do sth.。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "You'd better consult your teacher before making the final choice, _____?",
+      "question": "When I entered the classroom, the dirty blackboard ______ by Peter.",
       "options": {
-        "A": "wouldn't you",
-        "B": "hadn't you",
-        "C": "don't you",
-        "D": "didn't you"
+        "A": "cleaned",
+        "B": "was cleaned",
+        "C": "is being cleaned",
+        "D": "was being cleaned"
       },
-      "answer": "B",
-      "explanation": "固定句型考点：had better 意为“最好”，其中 'd 是 had 的缩写。反意疑问句部分直接使用 hadn't + 主语。"
+      "answer": "D",
+      "explanation": "When I entered... 表达过去某个时间点，黑板当时正在被擦拭，因此使用过去进行时的被动语态 (was being cleaned)。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "There will be a science fair in our school next Friday, _____?",
+      "question": "By the time we arrived at the concert hall, all the tickets ______.",
       "options": {
-        "A": "won't it",
-        "B": "isn't there",
-        "C": "won't there",
-        "D": "will there"
+        "A": "have been sold out",
+        "B": "were sold out",
+        "C": "had been sold out",
+        "D": "would be sold out"
       },
       "answer": "C",
-      "explanation": "There be 句型的将来时（There will be），反意疑问部分既要保留将来时 will 的否定缩写 won't，又要保留 there 充当引导词，故选 won't there。"
+      "explanation": "By the time + 过去时从句，主句动作发生在“过去的过去”，应使用过去完成时。票是被售罄的，故用过去完成时被动语态 had been sold out。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "I don't think he will solve the physics problem by himself, _____?",
+      "question": "The parcel didn't arrive on time. It ______ sent to the wrong address.",
       "options": {
-        "A": "do I",
-        "B": "won't he",
-        "C": "doesn't he",
-        "D": "will he"
+        "A": "might have been",
+        "B": "must be",
+        "C": "should have",
+        "D": "can be"
       },
-      "answer": "D",
-      "explanation": "主从复合句与否定转移考点：当主句为 I don't think / believe / suppose 时，否定转移到了主句。附加疑问句的主语和时态需看从句（he will solve），且从句被主句否定了，因此尾巴用肯定形式 will he。"
+      "answer": "A",
+      "explanation": "对过去情况进行推测用“情态动词 + have been + 过去分词”。might have been sent 表示“过去可能已经被寄到了错误地址”。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Look at the light in his room. He must be studying for the exam, _____?",
+      "question": "Your dirty shoes need ______, or you shouldn't wear them to the party.",
       "options": {
-        "A": "isn't he",
-        "B": "mustn't he",
-        "C": "must he",
-        "D": "doesn't he"
+        "A": "to wash",
+        "B": "washing to",
+        "C": "to be washed",
+        "D": "washed"
       },
-      "answer": "A",
-      "explanation": "情态动词推测考点：must 表示对现在动作的推测（must be doing），反意疑问句的动词取决于被推测的实际动作状态（he is studying），故用 isn't he。"
+      "answer": "C",
+      "explanation": "need 表示“需要被做”时，后接 to be done 或 doing。本题选项 C (to be washed) 符合被动不定式结构（如用动名词则为 need washing）。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Few students managed to answer the challenging math question, _____?",
+      "question": "It ______ that a mysterious creature was spotted in the lake last week.",
       "options": {
-        "A": "didn't they",
-        "B": "did they",
-        "C": "were they",
-        "D": "don't they"
+        "A": "reports",
+        "B": "is reported",
+        "C": "was reporting",
+        "D": "reported"
       },
       "answer": "B",
-      "explanation": "否定修饰语考点：few 修饰可数名词表示“几乎没有”，整句表达否定含义。附加疑问句应用肯定形式，过去时谓语 managed 对应的助动词为 did，主语为 they。"
+      "explanation": "考查固定被动句型：It is reported that...（据报道……）。It 为形式主语，that 引导主语从句。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "You would rather stay at home than attend the boring party, _____?",
+      "question": "This valuable antique painting ______ to a collector in London.",
       "options": {
-        "A": "don't you",
-        "B": "hadn't you",
-        "C": "wouldn't you",
-        "D": "didn't you"
+        "A": "is belonged",
+        "B": "was belonged",
+        "C": "is belonging",
+        "D": "belongs"
       },
-      "answer": "C",
-      "explanation": "固定句式考点：would rather ... than ...（宁愿……也不愿……），句中的 'd 为 would。附加疑问句应使用 wouldn't you。"
+      "answer": "D",
+      "explanation": "核心考点：belong to（属于）状态动词，没有被动语态，也不用于进行时。直接用一般现在时主动形式 belongs。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Don't make any noise during the self-study period, _____?",
+      "question": "A brand new subway line ______ in our city by the end of next year.",
       "options": {
-        "A": "don't you",
-        "B": "shall we",
-        "C": "do you",
-        "D": "will you"
+        "A": "will be completed",
+        "B": "is completed",
+        "C": "was completed",
+        "D": "has completed"
       },
-      "answer": "D",
-      "explanation": "否定祈使句考点：否定祈使句（Don't do...）开头的句子，附加疑问句固定使用肯定形式 will you?"
+      "answer": "A",
+      "explanation": "by the end of next year 指向将来时间，地铁线将被建成，需使用一般将来时的被动语态 (will be completed)。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "He used to walk to school when he was a primary student, _____?",
+      "question": "All students ______ to hand in their homework before 5:00 PM today.",
       "options": {
-        "A": "didn't he",
-        "B": "wasn't he",
-        "C": "used he",
-        "D": "doesn't he"
+        "A": "suppose",
+        "B": "are supposing",
+        "C": "are supposed",
+        "D": "supposed"
       },
-      "answer": "A",
-      "explanation": "used to 结构考点：表示“过去常常”，其附加疑问句在现代标准英语考试中普遍使用助动词 didn't he?（少部分旧式用法为 usedn't he，但在单选题中最标准答案为 didn't he）。"
+      "answer": "C",
+      "explanation": "考查固定结构 be supposed to do sth.（被要求/按规定应该做某事），此处用复数形式 are supposed。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "What the school needs most right now is modern laboratory equipment, _____?",
+      "question": "This newly-designed shirt ______ very smoothly and doesn't fade easily.",
       "options": {
-        "A": "is it",
-        "B": "isn't it",
-        "C": "doesn't it",
-        "D": "aren't they"
+        "A": "is washed",
+        "B": "was washed",
+        "C": "is washing",
+        "D": "washes"
       },
-      "answer": "B",
-      "explanation": "主语从句压轴考点：句子的主语是一个主语从句（What the school needs most right now），当从句或非谓语动词短语充当主语时，附加疑问句的代词统一用单数 it 代替；前面系动词是 is，遵循前正后负用 isn't it。"
+      "answer": "D",
+      "explanation": "高阶考点：某些动词（如 wash, read, write, sell, lock）表示主语本身的内在属性特征时，用主动形式表示被动意义。wash well/smoothly 意为“耐洗/洗起来良好”，故选 washes。"
     }
   ]
 }
