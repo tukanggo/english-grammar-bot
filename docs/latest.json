@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "被动语态全景突破 (Passive Voice: From Basic Rules to Advanced Exam Traps)",
-  "teaching_notes": "1. 【核心概念】：被动语态就像是给动作“换主角”。主动语态强调“谁做了动作”（小明吃了苹果）；被动语态强调“谁承受了动作”（苹果被小明吃了）。当不知道动作是谁做的，或者更想强调受害者/受动目标时，就要用被动语态！\n2. 【语法公式与口诀】：基本结构：主语 + be + 动词过去分词 (V-ed) (+ by 动作执行者)。口诀：“被动语态 be 动词，时态人称变化中；动词必用分词态，by 把执行者带上。”\n3. 【中小学生易错点】：\n   ① 漏掉 be 动词：错写成 'The letter written yesterday.'（漏掉 was）；\n   ② 不及物动词误用被动：happen, take place, disappear 等不及物动词没有被动语态！\n   ③ 短语动词介词遗漏：'look after' 变被动时 after 不能漏掉（be looked after）。\n4. 【经典例句】：\n   - Primary: The classroom is cleaned by students every day.（教室每天都被学生打扫。）\n   - Secondary: A new hospital has been built in our town recently.（我们镇上最近建起了一所新医院。）\n   - Exam Trap: Great changes have taken place in my hometown.（我的家乡发生了巨大变化。[take place 不能用被动]）",
+  "topic": "名词与冠词全景突破 (Nouns & Articles: Countable/Uncountable, Plurals, Articles & Exam Traps)",
+  "teaching_notes": "1. 【核心概念】：名词是事物的“名字”，分为可数与不可数；冠词（a/an/the）则是名词的小帽子。a/an 是“泛指帽子”，用在第一次提及或表示“一个”时；the 是“特指帽子”，用在双方都知道或独一无二的事物前；如果不戴帽子（零冠词），通常用来表示泛指复数、抽象概念或特定习惯表达。\n2. 【语法公式与口诀】：\n- 冠词选择口诀：辅音音素前用 a，元音音素前用 an（看读音而非字母！）；特指、独一、世上无双用 the；复数/不可数泛指用零冠词。\n- 名词复数变法：直加 -s，辅加 y 变 ies；o 结尾有生命加 -es（如 potato/tomato），无生命加 -s（如 photo/piano）；f/fe 结尾常变 ves（如 knife/leaves）。\n3. 【中小学生易错点】：\n- 误区一：混淆“字母”与“音素”。如 an hour（h不发音，开头是元音音素），a university（u发/juː/，开头是辅音音素）。\n- 误区二：不可数名词误加 -s 或 a/an。如 equipment, advice, information, news, furniture 均为不可数名词，不能直接加 a 或变复数。\n- 误区三：特指与泛指混淆。如 乐器前用 the（play the piano），球类前用零冠词（play basketball）。\n4. 【经典例句】：\n- She ordered a cup of coffee and an apple for breakfast.（她早餐点了一杯咖啡和一个苹果。）\n- The sun rises in the east and sets in the west.（太阳东升西落。）\n- My father gave me two valuable pieces of advice.（我父亲给了我两条宝贵的建议。）",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The flowers in the garden ______ by the gardener every morning.",
+      "question": "Tom had ______ hour of free time before his piano lesson started.",
       "options": {
-        "A": "water",
-        "B": "are watered",
-        "C": "were watered",
-        "D": "is watered"
+        "A": "a",
+        "B": "an",
+        "C": "the",
+        "D": "/"
       },
       "answer": "B",
-      "explanation": "本题考查一般现在时的被动语态。主语 flowers 是复数，时间状语 every morning 表一般现在时，故 be 动词用 are，后接动词过去分词 watered。"
+      "explanation": "hour 的首字母 h 不发音，开头音素为元音音素 /aʊə/，因此不定冠词需用 an。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "This interesting storybook ______ by J.K. Rowling many years ago.",
+      "question": "Look! There are three ______ playing happily in the park.",
       "options": {
-        "A": "was written",
-        "B": "is written",
-        "C": "wrote",
-        "D": "was writing"
+        "A": "child",
+        "B": "childs",
+        "C": "children",
+        "D": "childrens"
       },
-      "answer": "A",
-      "explanation": "由 many years ago 可知用一般过去时。主语 this storybook 与 write 之间是被动关系（书被写），单数主语搭配 was written。"
+      "answer": "C",
+      "explanation": "child（儿童）的复数是不规则变化 children，不能加 -s 或 -es。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Many young trees ______ in the park every spring to protect our environment.",
+      "question": "Can you give me ______ about how to learn English well?",
       "options": {
-        "A": "plant",
-        "B": "is planted",
-        "C": "are planted",
-        "D": "were planted"
+        "A": "a piece of advice",
+        "B": "an advice",
+        "C": "many advices",
+        "D": "a few advice"
       },
-      "answer": "C",
-      "explanation": "时间状语 every spring 提示一般现在时，主语 trees 为复数，树是被种的，因此使用 are planted。"
+      "answer": "A",
+      "explanation": "advice（建议）是不可数名词，不能用 an 或直接加 -s。表达“一条建议”需要用量词短语 a piece of advice。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Oh no! My bicycle ______ stolen yesterday afternoon.",
+      "question": "______ moon is very bright and beautiful tonight.",
       "options": {
-        "A": "is",
-        "B": "has",
-        "C": "were",
-        "D": "was"
+        "A": "A",
+        "B": "An",
+        "C": "/",
+        "D": "The"
       },
       "answer": "D",
-      "explanation": "yesterday afternoon 提示一般过去时，主语 My bicycle 为单数，被动语态结构为 was + 过去分词 (stolen)。"
+      "explanation": "世界上独一无二的事物（如 sun, moon, earth）前必须加定冠词 the。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "English ______ only in the UK; it is used all over the world.",
+      "question": "This is the ______ bedroom. It is clean and tidy.",
       "options": {
-        "A": "doesn't speak",
-        "B": "is not spoken",
-        "C": "isn't speak",
-        "D": "was not spoken"
+        "A": "boys'",
+        "B": "boy's",
+        "C": "boys",
+        "D": "boy"
       },
-      "answer": "B",
-      "explanation": "英语是被讲的，主语 English 为不可数名词，一般现在时被动语态否定式为 is not + 过去分词 spoken。"
+      "answer": "A",
+      "explanation": "表示“男孩们共同的”卧室，以 s 结尾的复数名词所有格只需在右上角加省字号 '，即 boys'。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Don't worry! The heavy box ______ easily if we work together.",
+      "question": "Don't drink too ______ milk before going to bed.",
       "options": {
-        "A": "can be moved",
-        "B": "can move",
-        "C": "be moved",
-        "D": "can be move"
+        "A": "many",
+        "B": "a few",
+        "C": "much",
+        "D": "few"
       },
-      "answer": "A",
-      "explanation": "本题考查含情态动词的被动语态，结构为：情态动词 (can) + be + 过去分词 (moved)。"
+      "answer": "C",
+      "explanation": "milk 是不可数名词，修饰不可数名词表示“许多/太多”要用 much；many, a few, few 均修饰可数名词复数。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "______ basketball played by both boys and girls at your school?",
+      "question": "The farmer has ten ______ and twenty cows on his big farm.",
       "options": {
-        "A": "Does",
-        "B": "Do",
-        "C": "Is",
-        "D": "Are"
+        "A": "sheeps",
+        "B": "sheep",
+        "C": "sheepes",
+        "D": "a sheep"
       },
-      "answer": "C",
-      "explanation": "本题为一般现在时被动语态的一般疑问句。主语 basketball 是不可数名词，be 动词用 Is 提前。"
+      "answer": "B",
+      "explanation": "sheep（绵羊）是单复数同形的名词，十只羊的复数形式仍为 sheep。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "All the birthday party invitations ______ out by Tim yesterday.",
+      "question": "My sister likes to play ______ piano, while I prefer to play ______ football.",
       "options": {
-        "A": "sent",
-        "B": "was sent",
-        "C": "are sent",
-        "D": "were sent"
+        "A": "the; the",
+        "B": "/; the",
+        "C": "a; /",
+        "D": "the; /"
       },
       "answer": "D",
-      "explanation": "根据 yesterday 判断用过去时，主语 invitations 是复数名词，被动语态采用 were sent。"
+      "explanation": "乐器名称前通常加定冠词 the（play the piano）；球类运动名称前不用冠词（play football）。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The glass was broken by Tom. -> The glass was broken by ______.",
+      "question": "We usually have ______ lunch at 12:30 p.m. every day.",
       "options": {
-        "A": "him",
-        "B": "he",
-        "C": "his",
-        "D": "himself"
+        "A": "/",
+        "B": "a",
+        "C": "an",
+        "D": "the"
       },
       "answer": "A",
-      "explanation": "介词 by 后面接代词时必须使用宾格（him），表示动作的执行者。"
+      "explanation": "一日三餐（breakfast, lunch, dinner）前一般用零冠词（不加冠词）。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Delicious meals ______ by my grandmother every evening.",
+      "question": "There are only ______ strawberries left in the fridge. We need to buy some more.",
       "options": {
-        "A": "cook",
-        "B": "are cooked",
-        "C": "is cooked",
-        "D": "were cooked"
+        "A": "a little",
+        "B": "much",
+        "C": "a few",
+        "D": "little"
       },
-      "answer": "B",
-      "explanation": "every evening 提示一般现在时，主语 meals 是复数，故选 are cooked。"
+      "answer": "C",
+      "explanation": "strawberries 是可数名词复数，且表示“还有几个（肯定含义）”，应用 a few；a little/little 修饰不可数名词。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Trash ______ into the rubbish bins to keep our school clean.",
+      "question": "Mum bought some ______ and carrots from the supermarket to make soup.",
       "options": {
-        "A": "should throw",
-        "B": "should thrown",
-        "C": "should be thrown",
-        "D": "is throw"
+        "A": "potato",
+        "B": "tomatoes",
+        "C": "potatos",
+        "D": "tomato"
       },
-      "answer": "C",
-      "explanation": "垃圾应该被扔进垃圾桶。含有情态动词 should 的被动语态结构为 should be + 动词过去分词 (thrown)。"
+      "answer": "B",
+      "explanation": "tomato（番茄）和 potato（土豆）是以字母 o 结尾的有生命名词，变复数时需加 -es，即 tomatoes / potatoes。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The old bridge ______ built last year; it was built five years ago.",
+      "question": "This is ______ bedroom. They have shared it for two years.",
       "options": {
-        "A": "wasn't",
-        "B": "isn't",
-        "C": "didn't",
-        "D": "haven't"
+        "A": "Lucy's and Lily's",
+        "B": "Lucy and Lily",
+        "C": "Lucy's and Lily",
+        "D": "Lucy and Lily's"
       },
-      "answer": "A",
-      "explanation": "由 last year 和后面 was built 可知，此处需要一般过去时被动语态的否定形式 wasn't built。"
+      "answer": "D",
+      "explanation": "表示两人共有的财产/房间时，只在最后一个名词后加 's（Lucy and Lily's）；如果表示各自拥有的房间，则用 Lucy's and Lily's bedrooms。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Paper ______ from wood, so we shouldn't waste paper.",
+      "question": "Russia is ______ largest country in the world by land area.",
       "options": {
-        "A": "makes",
-        "B": "made",
-        "C": "are made",
-        "D": "is made"
+        "A": "the",
+        "B": "a",
+        "C": "an",
+        "D": "/"
       },
-      "answer": "D",
-      "explanation": "描述客观事实用一般现在时。Paper 为不可数名词，与 make 之间是被动关系（纸由木头制成），故用 is made。"
+      "answer": "A",
+      "explanation": "形容词最高级（largest）前必须加定冠词 the。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "This beautiful pop song is sung ______ a famous music star.",
+      "question": "Be careful with those sharp ______ on the kitchen table!",
       "options": {
-        "A": "with",
-        "B": "by",
-        "C": "for",
-        "D": "from"
+        "A": "knifes",
+        "B": "knife",
+        "C": "knives",
+        "D": "knifess"
       },
-      "answer": "B",
-      "explanation": "在被动语态中，引出动作执行者（谁唱的）要使用介词 by。"
+      "answer": "C",
+      "explanation": "knife 以 -fe 结尾，变复数时需变 -fe 为 -v 再加 -es，即 knives。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The lost key ______ in the playground by Lucy yesterday.",
+      "question": "The children go to ______ school on foot every morning.",
       "options": {
-        "A": "finds",
-        "B": "is found",
-        "C": "was found",
-        "D": "found"
+        "A": "a",
+        "B": "/",
+        "C": "the",
+        "D": "an"
       },
-      "answer": "C",
-      "explanation": "钥匙是被找到的，搭配 yesterday 使用一般过去时被动语态 was found。"
+      "answer": "B",
+      "explanation": "go to school 表示“去上学”（去从事该场所的核心功能），用零冠词；如果去学校做别的事（如家长会），才用 go to the school。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Look! The old library ______ down to make space for a new sports center.",
+      "question": "The school has recently bought some new ______ for the science laboratory.",
       "options": {
-        "A": "is being pulled",
-        "B": "is pulling",
-        "C": "has pulled",
-        "D": "was pulled"
+        "A": "equipments",
+        "B": "an equipment",
+        "C": "pieces of equipments",
+        "D": "equipment"
       },
-      "answer": "A",
-      "explanation": "Look! 提示动作正在发生，图书馆正在被拆除，需用现在进行时的被动语态 (is being + 过去分词 pulled)。"
+      "answer": "D",
+      "explanation": "equipment（设备）是不可数名词，没有复数形式，也不能直接加不定冠词 an。即使表示复数含义，也用 equipment 或 pieces of equipment。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "A modern hospital ______ in our community recently, improving local medical conditions.",
+      "question": "Mr. Smith is a close friend of my ______.",
       "options": {
-        "A": "was built",
-        "B": "built",
-        "C": "has built",
-        "D": "has been built"
+        "A": "father",
+        "B": "father's",
+        "C": "fathers",
+        "D": "fathers's"
       },
-      "answer": "D",
-      "explanation": "recently（最近）常与现在完成时连用。医院是被建成的，故使用现在完成时的被动语态 (has been built)。"
+      "answer": "B",
+      "explanation": "“a + 名词 + of + 名词所有格/名词性物主代词”构成双重所有格，表达“我父亲众多朋友中的一位”，故用 my father's。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The sick child was well looked ______ by the nurses in the hospital.",
+      "question": "______ Alps are a famous mountain range in Europe, while ______ Mount Everest is the highest peak.",
       "options": {
-        "A": "at",
-        "B": "after",
-        "C": "for",
-        "D": "up"
+        "A": "The; /",
+        "B": "/; The",
+        "C": "The; the",
+        "D": "/; /"
       },
-      "answer": "B",
-      "explanation": "考查动词短语被动语态的介词保留。look after（照顾）变为被动语态后，介词 after 绝对不可省略：be looked after。"
+      "answer": "A",
+      "explanation": "山脉名称（复数形式的地理名词，如 The Alps）前必须加定冠词 the；而具体的单座山峰名称（如 Mount Everest）前用零冠词。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "A terrible traffic accident ______ on Main Street yesterday morning.",
+      "question": "In many developed countries, ______ elderly are provided with free healthcare services.",
       "options": {
-        "A": "was happened",
-        "B": "was happening",
-        "C": "happened",
-        "D": "has happened"
+        "A": "a",
+        "B": "an",
+        "C": "the",
+        "D": "/"
       },
       "answer": "C",
-      "explanation": "核心考点：happen 是不及物动词，没有被动语态！绝对不能写成 was happened。结合 yesterday morning 用一般过去时主动形式 happened。"
+      "explanation": "“the + 形容词”结构（如 the elderly, the poor, the rich）表示一类人，谓语动词用复数。此处 the elderly 表示“老年人群体”。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The top student was given ______ award for her excellent performance in English.",
+      "question": "Dr. Li has ______ good knowledge of Chinese history and culture.",
       "options": {
-        "A": "an",
+        "A": "the",
         "B": "a",
-        "C": "the",
-        "D": "/"
+        "C": "/",
+        "D": "an"
       },
-      "answer": "A",
-      "explanation": "双宾语动词 (give sb. sth.) 变为被动语态：sb. + be given + sth.。award 是以元音音素开头的可数名词单数，前加不定冠词 an。"
+      "answer": "B",
+      "explanation": "抽象名词 knowledge 本身不可数，但当其前面有形容词修饰且表示“某种程度的知识/了解”时，常用固定句型 have a good/deep knowledge of..."
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The thief was seen ______ into the bank by a passerby late last night.",
+      "question": "Physics ______ my favorite subject when I was in high school.",
       "options": {
-        "A": "break",
-        "B": "to break",
-        "C": "broken",
-        "D": "broke"
+        "A": "were",
+        "B": "are",
+        "C": "be",
+        "D": "was"
       },
-      "answer": "B",
-      "explanation": "考点：感官动词 see/hear/watch sb. do sth. 在主动语态中省略 to，但在变被动语态时，必须恢复不定式符号 to！即 be seen to do sth.。"
+      "answer": "D",
+      "explanation": "Physics（物理学）虽然以 -s 结尾，但属于表示学科的不可数名词，谓语动词用单数。结合过去时态，故选 was。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "When I entered the classroom, the dirty blackboard ______ by Peter.",
+      "question": "When the speaker forgot his lines, he was completely at ______ loss.",
       "options": {
-        "A": "cleaned",
-        "B": "was cleaned",
-        "C": "is being cleaned",
-        "D": "was being cleaned"
+        "A": "a",
+        "B": "the",
+        "C": "/",
+        "D": "an"
       },
-      "answer": "D",
-      "explanation": "When I entered... 表达过去某个时间点，黑板当时正在被擦拭，因此使用过去进行时的被动语态 (was being cleaned)。"
+      "answer": "A",
+      "explanation": "at a loss 是固定短语，意为“不知所措、茫然”。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "By the time we arrived at the concert hall, all the tickets ______.",
+      "question": "After failing the test, she decided to try ______ second time.",
       "options": {
-        "A": "have been sold out",
-        "B": "were sold out",
-        "C": "had been sold out",
-        "D": "would be sold out"
+        "A": "the",
+        "B": "/",
+        "C": "a",
+        "D": "an"
       },
       "answer": "C",
-      "explanation": "By the time + 过去时从句，主句动作发生在“过去的过去”，应使用过去完成时。票是被售罄的，故用过去完成时被动语态 had been sold out。"
+      "explanation": "序数词前用 a/an 表示“又一、再一”（another），不强调具体顺序；用 the 表示“第几次（强调特定次序）”。此处表达“再考一次”，故用 a second time。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The parcel didn't arrive on time. It ______ sent to the wrong address.",
+      "question": "The police ______ investigating the cause of the traffic accident.",
       "options": {
-        "A": "might have been",
-        "B": "must be",
-        "C": "should have",
-        "D": "can be"
+        "A": "is",
+        "B": "are",
+        "C": "was",
+        "D": "has been"
       },
-      "answer": "A",
-      "explanation": "对过去情况进行推测用“情态动词 + have been + 过去分词”。might have been sent 表示“过去可能已经被寄到了错误地址”。"
+      "answer": "B",
+      "explanation": "police（警察）是集合名词，形式上为单数，但语法意义始终为复数，谓语动词必须用复数形式（are/were）。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Your dirty shoes need ______, or you shouldn't wear them to the party.",
+      "question": "Several ______ stopped to help the injured driver after the crash.",
       "options": {
-        "A": "to wash",
-        "B": "washing to",
-        "C": "to be washed",
-        "D": "washed"
+        "A": "passer-bys",
+        "B": "passer-by",
+        "C": "passers-byes",
+        "D": "passers-by"
       },
-      "answer": "C",
-      "explanation": "need 表示“需要被做”时，后接 to be done 或 doing。本题选项 C (to be washed) 符合被动不定式结构（如用动名词则为 need washing）。"
+      "answer": "D",
+      "explanation": "合成名词变复数时，通常将修饰主体变复数。passer-by（过路人）的主体是 passer，因此复数形式为 passers-by。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "It ______ that a mysterious creature was spotted in the lake last week.",
+      "question": "You must declare all goods at ______ when entering a foreign country.",
       "options": {
-        "A": "reports",
-        "B": "is reported",
-        "C": "was reporting",
-        "D": "reported"
+        "A": "customs",
+        "B": "custom",
+        "C": "the custom",
+        "D": "a custom"
       },
-      "answer": "B",
-      "explanation": "考查固定被动句型：It is reported that...（据报道……）。It 为形式主语，that 引导主语从句。"
+      "answer": "A",
+      "explanation": "custom 意为“风俗、习惯”；而复数形式 customs 作为专有名词时表示“海关”。句意为入境时必须在海关申报物品。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "This valuable antique painting ______ to a collector in London.",
+      "question": "______ more you practice speaking English, ______ more fluent you will become.",
       "options": {
-        "A": "is belonged",
-        "B": "was belonged",
-        "C": "is belonging",
-        "D": "belongs"
+        "A": "A; a",
+        "B": "/; /",
+        "C": "The; the",
+        "D": "The; a"
       },
-      "answer": "D",
-      "explanation": "核心考点：belong to（属于）状态动词，没有被动语态，也不用于进行时。直接用一般现在时主动形式 belongs。"
+      "answer": "C",
+      "explanation": "“The + 比较级..., the + 比较级...”为固定句型，意为“越……，就越……”"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "A brand new subway line ______ in our city by the end of next year.",
+      "question": "Mr. Jackson was elected ______ president of the university last month.",
       "options": {
-        "A": "will be completed",
-        "B": "is completed",
-        "C": "was completed",
-        "D": "has completed"
+        "A": "a",
+        "B": "/",
+        "C": "the",
+        "D": "an"
       },
-      "answer": "A",
-      "explanation": "by the end of next year 指向将来时间，地铁线将被建成，需使用一般将来时的被动语态 (will be completed)。"
+      "answer": "B",
+      "explanation": "表示独一无二的头衔、职位或身份（如 president, chairman, principal）在句中做补足语、表语或同位语时，通常用零冠词。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "All students ______ to hand in their homework before 5:00 PM today.",
+      "question": "By a miracle ______ of luck, he managed to escape from the burning building unhurt.",
       "options": {
-        "A": "suppose",
-        "B": "are supposing",
-        "C": "are supposed",
-        "D": "supposed"
+        "A": "piece",
+        "B": "bit",
+        "C": "slice",
+        "D": "stroke"
       },
-      "answer": "C",
-      "explanation": "考查固定结构 be supposed to do sth.（被要求/按规定应该做某事），此处用复数形式 are supposed。"
+      "answer": "D",
+      "explanation": "搭配抽象名词 luck 时，惯用量词短语为 a stroke of luck（一抹好运/巧合的好运）。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "This newly-designed shirt ______ very smoothly and doesn't fade easily.",
+      "question": "The museum is holding a memorial exhibition for ______ late Professor Hawking.",
       "options": {
-        "A": "is washed",
-        "B": "was washed",
-        "C": "is washing",
-        "D": "washes"
+        "A": "the",
+        "B": "a",
+        "C": "/",
+        "D": "an"
       },
-      "answer": "D",
-      "explanation": "高阶考点：某些动词（如 wash, read, write, sell, lock）表示主语本身的内在属性特征时，用主动形式表示被动意义。wash well/smoothly 意为“耐洗/洗起来良好”，故选 washes。"
+      "answer": "A",
+      "explanation": "“the late + 人名” 为固定用法，意为“已故的……先生/教授”。"
     }
   ]
 }

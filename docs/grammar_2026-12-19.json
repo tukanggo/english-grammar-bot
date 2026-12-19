@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-19",
+  "target_audience": "Primary & Secondary School (Ages 9-17)",
+  "topic": "名词与冠词全景突破 (Nouns & Articles: Countable/Uncountable, Plurals, Articles & Exam Traps)",
+  "teaching_notes": "1. 【核心概念】：名词是事物的“名字”，分为可数与不可数；冠词（a/an/the）则是名词的小帽子。a/an 是“泛指帽子”，用在第一次提及或表示“一个”时；the 是“特指帽子”，用在双方都知道或独一无二的事物前；如果不戴帽子（零冠词），通常用来表示泛指复数、抽象概念或特定习惯表达。\n2. 【语法公式与口诀】：\n- 冠词选择口诀：辅音音素前用 a，元音音素前用 an（看读音而非字母！）；特指、独一、世上无双用 the；复数/不可数泛指用零冠词。\n- 名词复数变法：直加 -s，辅加 y 变 ies；o 结尾有生命加 -es（如 potato/tomato），无生命加 -s（如 photo/piano）；f/fe 结尾常变 ves（如 knife/leaves）。\n3. 【中小学生易错点】：\n- 误区一：混淆“字母”与“音素”。如 an hour（h不发音，开头是元音音素），a university（u发/juː/，开头是辅音音素）。\n- 误区二：不可数名词误加 -s 或 a/an。如 equipment, advice, information, news, furniture 均为不可数名词，不能直接加 a 或变复数。\n- 误区三：特指与泛指混淆。如 乐器前用 the（play the piano），球类前用零冠词（play basketball）。\n4. 【经典例句】：\n- She ordered a cup of coffee and an apple for breakfast.（她早餐点了一杯咖啡和一个苹果。）\n- The sun rises in the east and sets in the west.（太阳东升西落。）\n- My father gave me two valuable pieces of advice.（我父亲给了我两条宝贵的建议。）",
+  "questions": [
+    {
+      "id": 1,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Tom had ______ hour of free time before his piano lesson started.",
+      "options": {
+        "A": "a",
+        "B": "an",
+        "C": "the",
+        "D": "/"
+      },
+      "answer": "B",
+      "explanation": "hour 的首字母 h 不发音，开头音素为元音音素 /aʊə/，因此不定冠词需用 an。"
+    },
+    {
+      "id": 2,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Look! There are three ______ playing happily in the park.",
+      "options": {
+        "A": "child",
+        "B": "childs",
+        "C": "children",
+        "D": "childrens"
+      },
+      "answer": "C",
+      "explanation": "child（儿童）的复数是不规则变化 children，不能加 -s 或 -es。"
+    },
+    {
+      "id": 3,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Can you give me ______ about how to learn English well?",
+      "options": {
+        "A": "a piece of advice",
+        "B": "an advice",
+        "C": "many advices",
+        "D": "a few advice"
+      },
+      "answer": "A",
+      "explanation": "advice（建议）是不可数名词，不能用 an 或直接加 -s。表达“一条建议”需要用量词短语 a piece of advice。"
+    },
+    {
+      "id": 4,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "______ moon is very bright and beautiful tonight.",
+      "options": {
+        "A": "A",
+        "B": "An",
+        "C": "/",
+        "D": "The"
+      },
+      "answer": "D",
+      "explanation": "世界上独一无二的事物（如 sun, moon, earth）前必须加定冠词 the。"
+    },
+    {
+      "id": 5,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "This is the ______ bedroom. It is clean and tidy.",
+      "options": {
+        "A": "boys'",
+        "B": "boy's",
+        "C": "boys",
+        "D": "boy"
+      },
+      "answer": "A",
+      "explanation": "表示“男孩们共同的”卧室，以 s 结尾的复数名词所有格只需在右上角加省字号 '，即 boys'。"
+    },
+    {
+      "id": 6,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Don't drink too ______ milk before going to bed.",
+      "options": {
+        "A": "many",
+        "B": "a few",
+        "C": "much",
+        "D": "few"
+      },
+      "answer": "C",
+      "explanation": "milk 是不可数名词，修饰不可数名词表示“许多/太多”要用 much；many, a few, few 均修饰可数名词复数。"
+    },
+    {
+      "id": 7,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The farmer has ten ______ and twenty cows on his big farm.",
+      "options": {
+        "A": "sheeps",
+        "B": "sheep",
+        "C": "sheepes",
+        "D": "a sheep"
+      },
+      "answer": "B",
+      "explanation": "sheep（绵羊）是单复数同形的名词，十只羊的复数形式仍为 sheep。"
+    },
+    {
+      "id": 8,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "My sister likes to play ______ piano, while I prefer to play ______ football.",
+      "options": {
+        "A": "the; the",
+        "B": "/; the",
+        "C": "a; /",
+        "D": "the; /"
+      },
+      "answer": "D",
+      "explanation": "乐器名称前通常加定冠词 the（play the piano）；球类运动名称前不用冠词（play football）。"
+    },
+    {
+      "id": 9,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "We usually have ______ lunch at 12:30 p.m. every day.",
+      "options": {
+        "A": "/",
+        "B": "a",
+        "C": "an",
+        "D": "the"
+      },
+      "answer": "A",
+      "explanation": "一日三餐（breakfast, lunch, dinner）前一般用零冠词（不加冠词）。"
+    },
+    {
+      "id": 10,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "There are only ______ strawberries left in the fridge. We need to buy some more.",
+      "options": {
+        "A": "a little",
+        "B": "much",
+        "C": "a few",
+        "D": "little"
+      },
+      "answer": "C",
+      "explanation": "strawberries 是可数名词复数，且表示“还有几个（肯定含义）”，应用 a few；a little/little 修饰不可数名词。"
+    },
+    {
+      "id": 11,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Mum bought some ______ and carrots from the supermarket to make soup.",
+      "options": {
+        "A": "potato",
+        "B": "tomatoes",
+        "C": "potatos",
+        "D": "tomato"
+      },
+      "answer": "B",
+      "explanation": "tomato（番茄）和 potato（土豆）是以字母 o 结尾的有生命名词，变复数时需加 -es，即 tomatoes / potatoes。"
+    },
+    {
+      "id": 12,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "This is ______ bedroom. They have shared it for two years.",
+      "options": {
+        "A": "Lucy's and Lily's",
+        "B": "Lucy and Lily",
+        "C": "Lucy's and Lily",
+        "D": "Lucy and Lily's"
+      },
+      "answer": "D",
+      "explanation": "表示两人共有的财产/房间时，只在最后一个名词后加 's（Lucy and Lily's）；如果表示各自拥有的房间，则用 Lucy's and Lily's bedrooms。"
+    },
+    {
+      "id": 13,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Russia is ______ largest country in the world by land area.",
+      "options": {
+        "A": "the",
+        "B": "a",
+        "C": "an",
+        "D": "/"
+      },
+      "answer": "A",
+      "explanation": "形容词最高级（largest）前必须加定冠词 the。"
+    },
+    {
+      "id": 14,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Be careful with those sharp ______ on the kitchen table!",
+      "options": {
+        "A": "knifes",
+        "B": "knife",
+        "C": "knives",
+        "D": "knifess"
+      },
+      "answer": "C",
+      "explanation": "knife 以 -fe 结尾，变复数时需变 -fe 为 -v 再加 -es，即 knives。"
+    },
+    {
+      "id": 15,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The children go to ______ school on foot every morning.",
+      "options": {
+        "A": "a",
+        "B": "/",
+        "C": "the",
+        "D": "an"
+      },
+      "answer": "B",
+      "explanation": "go to school 表示“去上学”（去从事该场所的核心功能），用零冠词；如果去学校做别的事（如家长会），才用 go to the school。"
+    },
+    {
+      "id": 16,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The school has recently bought some new ______ for the science laboratory.",
+      "options": {
+        "A": "equipments",
+        "B": "an equipment",
+        "C": "pieces of equipments",
+        "D": "equipment"
+      },
+      "answer": "D",
+      "explanation": "equipment（设备）是不可数名词，没有复数形式，也不能直接加不定冠词 an。即使表示复数含义，也用 equipment 或 pieces of equipment。"
+    },
+    {
+      "id": 17,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Mr. Smith is a close friend of my ______.",
+      "options": {
+        "A": "father",
+        "B": "father's",
+        "C": "fathers",
+        "D": "fathers's"
+      },
+      "answer": "B",
+      "explanation": "“a + 名词 + of + 名词所有格/名词性物主代词”构成双重所有格，表达“我父亲众多朋友中的一位”，故用 my father's。"
+    },
+    {
+      "id": 18,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "______ Alps are a famous mountain range in Europe, while ______ Mount Everest is the highest peak.",
+      "options": {
+        "A": "The; /",
+        "B": "/; The",
+        "C": "The; the",
+        "D": "/; /"
+      },
+      "answer": "A",
+      "explanation": "山脉名称（复数形式的地理名词，如 The Alps）前必须加定冠词 the；而具体的单座山峰名称（如 Mount Everest）前用零冠词。"
+    },
+    {
+      "id": 19,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "In many developed countries, ______ elderly are provided with free healthcare services.",
+      "options": {
+        "A": "a",
+        "B": "an",
+        "C": "the",
+        "D": "/"
+      },
+      "answer": "C",
+      "explanation": "“the + 形容词”结构（如 the elderly, the poor, the rich）表示一类人，谓语动词用复数。此处 the elderly 表示“老年人群体”。"
+    },
+    {
+      "id": 20,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Dr. Li has ______ good knowledge of Chinese history and culture.",
+      "options": {
+        "A": "the",
+        "B": "a",
+        "C": "/",
+        "D": "an"
+      },
+      "answer": "B",
+      "explanation": "抽象名词 knowledge 本身不可数，但当其前面有形容词修饰且表示“某种程度的知识/了解”时，常用固定句型 have a good/deep knowledge of..."
+    },
+    {
+      "id": 21,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Physics ______ my favorite subject when I was in high school.",
+      "options": {
+        "A": "were",
+        "B": "are",
+        "C": "be",
+        "D": "was"
+      },
+      "answer": "D",
+      "explanation": "Physics（物理学）虽然以 -s 结尾，但属于表示学科的不可数名词，谓语动词用单数。结合过去时态，故选 was。"
+    },
+    {
+      "id": 22,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "When the speaker forgot his lines, he was completely at ______ loss.",
+      "options": {
+        "A": "a",
+        "B": "the",
+        "C": "/",
+        "D": "an"
+      },
+      "answer": "A",
+      "explanation": "at a loss 是固定短语，意为“不知所措、茫然”。"
+    },
+    {
+      "id": 23,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "After failing the test, she decided to try ______ second time.",
+      "options": {
+        "A": "the",
+        "B": "/",
+        "C": "a",
+        "D": "an"
+      },
+      "answer": "C",
+      "explanation": "序数词前用 a/an 表示“又一、再一”（another），不强调具体顺序；用 the 表示“第几次（强调特定次序）”。此处表达“再考一次”，故用 a second time。"
+    },
+    {
+      "id": 24,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The police ______ investigating the cause of the traffic accident.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "was",
+        "D": "has been"
+      },
+      "answer": "B",
+      "explanation": "police（警察）是集合名词，形式上为单数，但语法意义始终为复数，谓语动词必须用复数形式（are/were）。"
+    },
+    {
+      "id": 25,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Several ______ stopped to help the injured driver after the crash.",
+      "options": {
+        "A": "passer-bys",
+        "B": "passer-by",
+        "C": "passers-byes",
+        "D": "passers-by"
+      },
+      "answer": "D",
+      "explanation": "合成名词变复数时，通常将修饰主体变复数。passer-by（过路人）的主体是 passer，因此复数形式为 passers-by。"
+    },
+    {
+      "id": 26,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "You must declare all goods at ______ when entering a foreign country.",
+      "options": {
+        "A": "customs",
+        "B": "custom",
+        "C": "the custom",
+        "D": "a custom"
+      },
+      "answer": "A",
+      "explanation": "custom 意为“风俗、习惯”；而复数形式 customs 作为专有名词时表示“海关”。句意为入境时必须在海关申报物品。"
+    },
+    {
+      "id": 27,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "______ more you practice speaking English, ______ more fluent you will become.",
+      "options": {
+        "A": "A; a",
+        "B": "/; /",
+        "C": "The; the",
+        "D": "The; a"
+      },
+      "answer": "C",
+      "explanation": "“The + 比较级..., the + 比较级...”为固定句型，意为“越……，就越……”"
+    },
+    {
+      "id": 28,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Mr. Jackson was elected ______ president of the university last month.",
+      "options": {
+        "A": "a",
+        "B": "/",
+        "C": "the",
+        "D": "an"
+      },
+      "answer": "B",
+      "explanation": "表示独一无二的头衔、职位或身份（如 president, chairman, principal）在句中做补足语、表语或同位语时，通常用零冠词。"
+    },
+    {
+      "id": 29,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "By a miracle ______ of luck, he managed to escape from the burning building unhurt.",
+      "options": {
+        "A": "piece",
+        "B": "bit",
+        "C": "slice",
+        "D": "stroke"
+      },
+      "answer": "D",
+      "explanation": "搭配抽象名词 luck 时，惯用量词短语为 a stroke of luck（一抹好运/巧合的好运）。"
+    },
+    {
+      "id": 30,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The museum is holding a memorial exhibition for ______ late Professor Hawking.",
+      "options": {
+        "A": "the",
+        "B": "a",
+        "C": "/",
+        "D": "an"
+      },
+      "answer": "A",
+      "explanation": "“the late + 人名” 为固定用法，意为“已故的……先生/教授”。"
+    }
+  ]
+}
