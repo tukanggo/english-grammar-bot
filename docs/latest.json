@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "名词与冠词全景突破 (Nouns & Articles: Countable/Uncountable, Plurals, Articles & Exam Traps)",
-  "teaching_notes": "1. 【核心概念】：名词是事物的“名字”，分为可数与不可数；冠词（a/an/the）则是名词的小帽子。a/an 是“泛指帽子”，用在第一次提及或表示“一个”时；the 是“特指帽子”，用在双方都知道或独一无二的事物前；如果不戴帽子（零冠词），通常用来表示泛指复数、抽象概念或特定习惯表达。\n2. 【语法公式与口诀】：\n- 冠词选择口诀：辅音音素前用 a，元音音素前用 an（看读音而非字母！）；特指、独一、世上无双用 the；复数/不可数泛指用零冠词。\n- 名词复数变法：直加 -s，辅加 y 变 ies；o 结尾有生命加 -es（如 potato/tomato），无生命加 -s（如 photo/piano）；f/fe 结尾常变 ves（如 knife/leaves）。\n3. 【中小学生易错点】：\n- 误区一：混淆“字母”与“音素”。如 an hour（h不发音，开头是元音音素），a university（u发/juː/，开头是辅音音素）。\n- 误区二：不可数名词误加 -s 或 a/an。如 equipment, advice, information, news, furniture 均为不可数名词，不能直接加 a 或变复数。\n- 误区三：特指与泛指混淆。如 乐器前用 the（play the piano），球类前用零冠词（play basketball）。\n4. 【经典例句】：\n- She ordered a cup of coffee and an apple for breakfast.（她早餐点了一杯咖啡和一个苹果。）\n- The sun rises in the east and sets in the west.（太阳东升西落。）\n- My father gave me two valuable pieces of advice.（我父亲给了我两条宝贵的建议。）",
+  "topic": "非谓语动词全景突破 (Non-finite Verbs: Infinitives, Gerunds & Participles)",
+  "teaching_notes": "1. 【核心概念】：非谓语动词就像动词变身的“百变小魔术师”。在一句话中，只能有一个真正的“谓语动词”；其他动词若想出场，就必须变身为“不定式 (to do)”、“动名词 (doing)”或“分词 (doing/done)”，去担任主语、宾语、定语或状语等角色。\n2. 【口诀与公式】：\n- 记忆口诀：“一主不容二谓语，变身非谓来帮忙。To do未做表目的，Doing习惯或正在，Done表被动与完成。”\n- 常用结构：want/plan/decide + to do (打算做)；enjoy/finish/mind + doing (做完/喜欢做)；be + done (被动/已完成)。\n3. 【避坑指南】：\n① 混淆动词习惯搭配：如 regret to do（抱歉要做未做之事）与 regret doing（后悔做了某事）；\n② 介词陷阱：look forward to / pay attention to 中的 to 是介词，后面必须接 doing，不能接动词原形；\n③ 分词状语逻辑主语不一致（悬垂分词）：分词的动作发出者必须与句子主语保持一致。\n4. 【经典例句】：\n- She decided to study hard for the English exam.（她决定为英语考试努力学习。— to do 表目的/未来未做之事）\n- Swimming in the deep blue sea is my favorite summer activity.（在深蓝色的海里游泳是我最喜欢的夏天活动。— doing 作主语）\n- Inspired by the encouraging words, Tom never gave up.（受到鼓励话语的鼓舞，汤姆从未放弃。— done 作状语表被动与完成）",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Tom had ______ hour of free time before his piano lesson started.",
+      "question": "I want _____ a warm cup of hot chocolate because it is cold outside today.",
       "options": {
-        "A": "a",
-        "B": "an",
-        "C": "the",
-        "D": "/"
+        "A": "drink",
+        "B": "to drink",
+        "C": "drinking",
+        "D": "drank"
       },
       "answer": "B",
-      "explanation": "hour 的首字母 h 不发音，开头音素为元音音素 /aʊə/，因此不定冠词需用 an。"
+      "explanation": "考查动词不定式作宾语。want 后接动词不定式作宾语，即 want to do sth.，意为“想要做某事”。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Look! There are three ______ playing happily in the park.",
+      "question": "Tom enjoys _____ computer games with his friends on weekends.",
       "options": {
-        "A": "child",
-        "B": "childs",
-        "C": "children",
-        "D": "childrens"
+        "A": "to play",
+        "B": "played",
+        "C": "play",
+        "D": "playing"
       },
-      "answer": "C",
-      "explanation": "child（儿童）的复数是不规则变化 children，不能加 -s 或 -es。"
+      "answer": "D",
+      "explanation": "考查动名词作宾语。enjoy 后需接动名词形式，即 enjoy doing sth.，意为“喜欢/享受做某事”。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Can you give me ______ about how to learn English well?",
+      "question": "My mother told me _____ the lights before leaving the classroom.",
       "options": {
-        "A": "a piece of advice",
-        "B": "an advice",
-        "C": "many advices",
-        "D": "a few advice"
+        "A": "turn off",
+        "B": "turning off",
+        "C": "to turn off",
+        "D": "turned off"
       },
-      "answer": "A",
-      "explanation": "advice（建议）是不可数名词，不能用 an 或直接加 -s。表达“一条建议”需要用量词短语 a piece of advice。"
+      "answer": "C",
+      "explanation": "考查不定式作宾语补足语。tell sb. to do sth. 意为“告诉某人去做某事”。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "______ moon is very bright and beautiful tonight.",
+      "question": "Thank you for _____ me with my math homework yesterday.",
       "options": {
-        "A": "A",
-        "B": "An",
-        "C": "/",
-        "D": "The"
+        "A": "help",
+        "B": "to help",
+        "C": "helped",
+        "D": "helping"
       },
       "answer": "D",
-      "explanation": "世界上独一无二的事物（如 sun, moon, earth）前必须加定冠词 the。"
+      "explanation": "考查介词后接动名词。介词 (for) 后面接动词时，必须使用动名词形式 (v-ing)。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "This is the ______ bedroom. It is clean and tidy.",
+      "question": "The teacher asked us to stop _____ and listen to her carefully.",
       "options": {
-        "A": "boys'",
-        "B": "boy's",
-        "C": "boys",
-        "D": "boy"
+        "A": "talk",
+        "B": "talking",
+        "C": "to talk",
+        "D": "talked"
       },
-      "answer": "A",
-      "explanation": "表示“男孩们共同的”卧室，以 s 结尾的复数名词所有格只需在右上角加省字号 '，即 boys'。"
+      "answer": "B",
+      "explanation": "考查 stop doing 与 stop to do 的区别。根据语境“停止讲话并认真听讲”，stop doing sth. 表示“停止正在做的事情”。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Don't drink too ______ milk before going to bed.",
+      "question": "It is very important for students _____ enough sleep every night.",
       "options": {
-        "A": "many",
-        "B": "a few",
-        "C": "much",
-        "D": "few"
+        "A": "get",
+        "B": "getting",
+        "C": "to get",
+        "D": "got"
       },
       "answer": "C",
-      "explanation": "milk 是不可数名词，修饰不可数名词表示“许多/太多”要用 much；many, a few, few 均修饰可数名词复数。"
+      "explanation": "考查形式主语结构。“It is + adj. + for sb. to do sth.” 中，It 是形式主语，真正的主语是动词不定式 (to do)。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The farmer has ten ______ and twenty cows on his big farm.",
+      "question": "We plan _____ the natural history museum next Sunday morning.",
       "options": {
-        "A": "sheeps",
-        "B": "sheep",
-        "C": "sheepes",
-        "D": "a sheep"
+        "A": "visit",
+        "B": "visiting",
+        "C": "visited",
+        "D": "to visit"
       },
-      "answer": "B",
-      "explanation": "sheep（绵羊）是单复数同形的名词，十只羊的复数形式仍为 sheep。"
+      "answer": "D",
+      "explanation": "考查动词不定式作宾语。plan 后接不定式表示将来的计划，即 plan to do sth."
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "My sister likes to play ______ piano, while I prefer to play ______ football.",
+      "question": "Do you mind _____ the window? It is getting a bit noisy outside.",
       "options": {
-        "A": "the; the",
-        "B": "/; the",
-        "C": "a; /",
-        "D": "the; /"
+        "A": "closing",
+        "B": "to close",
+        "C": "close",
+        "D": "closed"
       },
-      "answer": "D",
-      "explanation": "乐器名称前通常加定冠词 the（play the piano）；球类运动名称前不用冠词（play football）。"
+      "answer": "A",
+      "explanation": "考查动名词作宾语。mind 后面固定接动名词，即 mind doing sth.（介意做某事）。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "We usually have ______ lunch at 12:30 p.m. every day.",
+      "question": "He practiced _____ English every day to win the speaking competition.",
       "options": {
-        "A": "/",
-        "B": "a",
-        "C": "an",
-        "D": "the"
+        "A": "speak",
+        "B": "to speak",
+        "C": "speaking",
+        "D": "spoke"
       },
-      "answer": "A",
-      "explanation": "一日三餐（breakfast, lunch, dinner）前一般用零冠词（不加冠词）。"
+      "answer": "C",
+      "explanation": "考查动名词作宾语。practice 后面接动名词，即 practice doing sth.（练习做某事）。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "There are only ______ strawberries left in the fridge. We need to buy some more.",
+      "question": "Lucy ran quickly to the bus stop _____ the early morning bus.",
       "options": {
-        "A": "a little",
-        "B": "much",
-        "C": "a few",
-        "D": "little"
+        "A": "catch",
+        "B": "catching",
+        "C": "caught",
+        "D": "to catch"
       },
-      "answer": "C",
-      "explanation": "strawberries 是可数名词复数，且表示“还有几个（肯定含义）”，应用 a few；a little/little 修饰不可数名词。"
+      "answer": "D",
+      "explanation": "考查动词不定式作目的状语。句意为“露西快速跑到公交站以便赶上早班车”，用 to catch 表示目的。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Mum bought some ______ and carrots from the supermarket to make soup.",
+      "question": "My little sister is afraid of _____ in the dark room alone.",
       "options": {
-        "A": "potato",
-        "B": "tomatoes",
-        "C": "potatos",
-        "D": "tomato"
+        "A": "sleep",
+        "B": "to sleep",
+        "C": "sleeping",
+        "D": "slept"
       },
-      "answer": "B",
-      "explanation": "tomato（番茄）和 potato（土豆）是以字母 o 结尾的有生命名词，变复数时需加 -es，即 tomatoes / potatoes。"
+      "answer": "C",
+      "explanation": "考查固定短语搭配。be afraid of 后的 of 是介词，后面需跟动名词 sleeping。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "This is ______ bedroom. They have shared it for two years.",
+      "question": "Don't forget _____ your homework to school tomorrow!",
       "options": {
-        "A": "Lucy's and Lily's",
-        "B": "Lucy and Lily",
-        "C": "Lucy's and Lily",
-        "D": "Lucy and Lily's"
+        "A": "bring",
+        "B": "to bring",
+        "C": "bringing",
+        "D": "brought"
       },
-      "answer": "D",
-      "explanation": "表示两人共有的财产/房间时，只在最后一个名词后加 's（Lucy and Lily's）；如果表示各自拥有的房间，则用 Lucy's and Lily's bedrooms。"
+      "answer": "B",
+      "explanation": "考查 forget to do 的用法。forget to do 表示“别忘了去做某事（未做）”，forget doing 表示“忘记做过某事（已做）”。此处指明天别忘了带作业。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Russia is ______ largest country in the world by land area.",
+      "question": "_____ a bicycle uphill is quite tiring work for a young child.",
       "options": {
-        "A": "the",
-        "B": "a",
-        "C": "an",
-        "D": "/"
+        "A": "Riding",
+        "B": "Ride",
+        "C": "Rode",
+        "D": "To riding"
       },
       "answer": "A",
-      "explanation": "形容词最高级（largest）前必须加定冠词 the。"
+      "explanation": "考查动名词作主语。动名词或动名词短语放在句首作句子的主语，谓语动词用单数。 Riding a bicycle..."
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Be careful with those sharp ______ on the kitchen table!",
+      "question": "Mr. Green invited all of us _____ his birthday party this Saturday.",
       "options": {
-        "A": "knifes",
-        "B": "knife",
-        "C": "knives",
-        "D": "knifess"
+        "A": "attend",
+        "B": "attending",
+        "C": "attended",
+        "D": "to attend"
       },
-      "answer": "C",
-      "explanation": "knife 以 -fe 结尾，变复数时需变 -fe 为 -v 再加 -es，即 knives。"
+      "answer": "D",
+      "explanation": "考查不定式作宾补。invite sb. to do sth. 意为“邀请某人做某事”。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The children go to ______ school on foot every morning.",
+      "question": "The boy gave up _____ fast food in order to keep healthy.",
       "options": {
-        "A": "a",
-        "B": "/",
-        "C": "the",
-        "D": "an"
+        "A": "eat",
+        "B": "to eat",
+        "C": "eating",
+        "D": "ate"
       },
-      "answer": "B",
-      "explanation": "go to school 表示“去上学”（去从事该场所的核心功能），用零冠词；如果去学校做别的事（如家长会），才用 go to the school。"
+      "answer": "C",
+      "explanation": "考查动名词作宾语。give up（放弃）是动词短语，up 是介词，后面接动名词 eating。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The school has recently bought some new ______ for the science laboratory.",
+      "question": "_____ by the breathtaking scenery, the tourists stayed on the top of the mountain for hours.",
       "options": {
-        "A": "equipments",
-        "B": "an equipment",
-        "C": "pieces of equipments",
-        "D": "equipment"
+        "A": "Fascinating",
+        "B": "Fascinated",
+        "C": "To fascinate",
+        "D": "Having fascinated"
       },
-      "answer": "D",
-      "explanation": "equipment（设备）是不可数名词，没有复数形式，也不能直接加不定冠词 an。即使表示复数含义，也用 equipment 或 pieces of equipment。"
+      "answer": "B",
+      "explanation": "考查过去分词作状语。逻辑主语 the tourists 与 fascinate 之间是被动关系（被风景吸引），故用过去分词 Fascinated 作原因/状态状语。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Mr. Smith is a close friend of my ______.",
+      "question": "The scientist devoted all his life to _____ a cure for the rare disease.",
       "options": {
-        "A": "father",
-        "B": "father's",
-        "C": "fathers",
-        "D": "fathers's"
+        "A": "find",
+        "B": "to find",
+        "C": "found",
+        "D": "finding"
       },
-      "answer": "B",
-      "explanation": "“a + 名词 + of + 名词所有格/名词性物主代词”构成双重所有格，表达“我父亲众多朋友中的一位”，故用 my father's。"
+      "answer": "D",
+      "explanation": "考查介词陷阱与固定搭配。devote one's life to 中的 to 是介词，后面必须使用动名词 finding。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "______ Alps are a famous mountain range in Europe, while ______ Mount Everest is the highest peak.",
+      "question": "I heard someone _____ on the door softly, so I stood up to open it.",
       "options": {
-        "A": "The; /",
-        "B": "/; The",
-        "C": "The; the",
-        "D": "/; /"
+        "A": "knock",
+        "B": "to knock",
+        "C": "knocked",
+        "D": "to be knocking"
       },
       "answer": "A",
-      "explanation": "山脉名称（复数形式的地理名词，如 The Alps）前必须加定冠词 the；而具体的单座山峰名称（如 Mount Everest）前用零冠词。"
+      "explanation": "考查感官动词的宾语补足语。hear sb. do sth. 表示听到某人做了某事（强调全过程或动作发生），其中 do 为省 to 的不定式。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "In many developed countries, ______ elderly are provided with free healthcare services.",
+      "question": "_____ in 1912, the Titanic was considered one of the largest and most luxurious ships of its time.",
       "options": {
-        "A": "a",
-        "B": "an",
-        "C": "the",
-        "D": "/"
+        "A": "Building",
+        "B": "Built",
+        "C": "Having built",
+        "D": "To build"
       },
-      "answer": "C",
-      "explanation": "“the + 形容词”结构（如 the elderly, the poor, the rich）表示一类人，谓语动词用复数。此处 the elderly 表示“老年人群体”。"
+      "answer": "B",
+      "explanation": "考查过去分词作定语/状语。The Titanic 与 build 属于被动且已完成关系，Built in 1912 相当于过去的被动分词短语作状语。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Dr. Li has ______ good knowledge of Chinese history and culture.",
+      "question": "The boy admitted _____ the ancient vase, but he promised it was an accident.",
       "options": {
-        "A": "the",
-        "B": "a",
-        "C": "/",
-        "D": "an"
+        "A": "break",
+        "B": "to break",
+        "C": "breaking",
+        "D": "broken"
       },
-      "answer": "B",
-      "explanation": "抽象名词 knowledge 本身不可数，但当其前面有形容词修饰且表示“某种程度的知识/了解”时，常用固定句型 have a good/deep knowledge of..."
+      "answer": "C",
+      "explanation": "考查动名词作宾语。admit doing sth. 为固定搭配，表示“承认做了某事”。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Physics ______ my favorite subject when I was in high school.",
+      "question": "With all the preparations _____, the event manager gave the signal to start the concert.",
       "options": {
-        "A": "were",
-        "B": "are",
-        "C": "be",
-        "D": "was"
+        "A": "completing",
+        "B": "to complete",
+        "C": "complete",
+        "D": "completed"
       },
       "answer": "D",
-      "explanation": "Physics（物理学）虽然以 -s 结尾，但属于表示学科的不可数名词，谓语动词用单数。结合过去时态，故选 was。"
+      "explanation": "考查 with 复合结构。With + 宾语 (preparations) + 宾补 (completed)，由于准备工作是被完成且已完成，故用过去分词 completed。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "When the speaker forgot his lines, he was completely at ______ loss.",
+      "question": "Not _____ which path to choose at the fork in the forest, the hikers stopped to look at their map.",
       "options": {
-        "A": "a",
-        "B": "the",
-        "C": "/",
-        "D": "an"
+        "A": "knowing",
+        "B": "known",
+        "C": "to know",
+        "D": "having known"
       },
       "answer": "A",
-      "explanation": "at a loss 是固定短语，意为“不知所措、茫然”。"
+      "explanation": "考查现在分词的否定形式作状语。the hikers 与 know 是主动关系，否定词 Not 直接加在分词前，即 Not knowing..."
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "After failing the test, she decided to try ______ second time.",
+      "question": "She was seen _____ out of the office building in a hurry at 10:00 p.m. last night.",
       "options": {
-        "A": "the",
-        "B": "/",
-        "C": "a",
-        "D": "an"
+        "A": "walk",
+        "B": "to walk",
+        "C": "walking",
+        "D": "walked"
       },
       "answer": "C",
-      "explanation": "序数词前用 a/an 表示“又一、再一”（another），不强调具体顺序；用 the 表示“第几次（强调特定次序）”。此处表达“再考一次”，故用 a second time。"
+      "explanation": "考查感官动词被动语态中的非谓语。be seen doing sth. 侧重“被看到正在做某事”的动作进行状态。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The police ______ investigating the cause of the traffic accident.",
+      "question": "The problem _____ at tomorrow's staff meeting is of vital importance to our future development.",
       "options": {
-        "A": "is",
-        "B": "are",
-        "C": "was",
-        "D": "has been"
+        "A": "discussed",
+        "B": "discussing",
+        "C": "to be discussed",
+        "D": "to discuss"
       },
-      "answer": "B",
-      "explanation": "police（警察）是集合名词，形式上为单数，但语法意义始终为复数，谓语动词必须用复数形式（are/were）。"
+      "answer": "C",
+      "explanation": "考查不定式的被动式作后置定语。tomorrow 提示动作发生在将来，problem 与 discuss 之间是被动关系，故用 to be discussed。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Several ______ stopped to help the injured driver after the crash.",
+      "question": "Having failed the driving test twice, Tom decided _____ it again until he got more practice.",
       "options": {
-        "A": "passer-bys",
-        "B": "passer-by",
-        "C": "passers-byes",
-        "D": "passers-by"
+        "A": "not to take",
+        "B": "to not take",
+        "C": "not taking",
+        "D": "no taking"
       },
-      "answer": "D",
-      "explanation": "合成名词变复数时，通常将修饰主体变复数。passer-by（过路人）的主体是 passer，因此复数形式为 passers-by。"
+      "answer": "A",
+      "explanation": "考查不定式的否定形式。decide to do sth. 的否定式为 decide not to do sth.，否定词 not 须放在不定式符号 to 的前面。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "You must declare all goods at ______ when entering a foreign country.",
+      "question": "My brother is looking forward to _____ his favorite pop star live at the stadium next month.",
       "options": {
-        "A": "customs",
-        "B": "custom",
-        "C": "the custom",
-        "D": "a custom"
+        "A": "see",
+        "B": "seeing",
+        "C": "to see",
+        "D": "saw"
       },
-      "answer": "A",
-      "explanation": "custom 意为“风俗、习惯”；而复数形式 customs 作为专有名词时表示“海关”。句意为入境时必须在海关申报物品。"
+      "answer": "B",
+      "explanation": "考查中考/高考高频考点。look forward to 中的 to 为介词，后面须接动名词 seeing。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "______ more you practice speaking English, ______ more fluent you will become.",
+      "question": "Rather than _____ in line for two hours, we chose to order our movie tickets online in advance.",
       "options": {
-        "A": "A; a",
-        "B": "/; /",
-        "C": "The; the",
-        "D": "The; a"
+        "A": "stand",
+        "B": "to stand",
+        "C": "standing",
+        "D": "stood"
       },
-      "answer": "C",
-      "explanation": "“The + 比较级..., the + 比较级...”为固定句型，意为“越……，就越……”"
+      "answer": "A",
+      "explanation": "考查固定句型。rather than 后面常接不带 to 的动词不定式（即动词原形），即 rather than do sth.。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Mr. Jackson was elected ______ president of the university last month.",
+      "question": "_____ all his homework, Kevin was allowed to play video games for an hour.",
       "options": {
-        "A": "a",
-        "B": "/",
-        "C": "the",
-        "D": "an"
+        "A": "Finished",
+        "B": "Finishing",
+        "C": "To finish",
+        "D": "Having finished"
       },
-      "answer": "B",
-      "explanation": "表示独一无二的头衔、职位或身份（如 president, chairman, principal）在句中做补足语、表语或同位语时，通常用零冠词。"
+      "answer": "D",
+      "explanation": "考查现在分词的完成式。Kevin 与 finish 为主动关系，且“完成作业”发生在“被允许玩游戏”之前，用完成完成式 Having finished 表示动作的先后顺序。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "By a miracle ______ of luck, he managed to escape from the burning building unhurt.",
+      "question": "The music produced by the newly invented instrument sounds extremely _____.",
       "options": {
-        "A": "piece",
-        "B": "bit",
-        "C": "slice",
-        "D": "stroke"
+        "A": "relaxed",
+        "B": "relaxing",
+        "C": "to relax",
+        "D": "relax"
       },
-      "answer": "D",
-      "explanation": "搭配抽象名词 luck 时，惯用量词短语为 a stroke of luck（一抹好运/巧合的好运）。"
+      "answer": "B",
+      "explanation": "考查分词作形容词/表语。relaxing 意为“令人轻松愉快的”，常用于修饰物或事（music）；relaxed 意为“感到轻松的”，用于修饰人。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The museum is holding a memorial exhibition for ______ late Professor Hawking.",
+      "question": "The police officer ordered the suspect _____ his hands where everyone could see them.",
       "options": {
-        "A": "the",
-        "B": "a",
-        "C": "/",
-        "D": "an"
+        "A": "keep",
+        "B": "keeping",
+        "C": "to keep",
+        "D": "kept"
       },
-      "answer": "A",
-      "explanation": "“the late + 人名” 为固定用法，意为“已故的……先生/教授”。"
+      "answer": "C",
+      "explanation": "考查不定式作宾补。order sb. to do sth. 为标准命令句型，意为“命令某人做某事”。"
     }
   ]
 }
