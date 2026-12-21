@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "非谓语动词全景突破 (Non-finite Verbs: Infinitives, Gerunds & Participles)",
-  "teaching_notes": "1. 【核心概念】：非谓语动词就像动词变身的“百变小魔术师”。在一句话中，只能有一个真正的“谓语动词”；其他动词若想出场，就必须变身为“不定式 (to do)”、“动名词 (doing)”或“分词 (doing/done)”，去担任主语、宾语、定语或状语等角色。\n2. 【口诀与公式】：\n- 记忆口诀：“一主不容二谓语，变身非谓来帮忙。To do未做表目的，Doing习惯或正在，Done表被动与完成。”\n- 常用结构：want/plan/decide + to do (打算做)；enjoy/finish/mind + doing (做完/喜欢做)；be + done (被动/已完成)。\n3. 【避坑指南】：\n① 混淆动词习惯搭配：如 regret to do（抱歉要做未做之事）与 regret doing（后悔做了某事）；\n② 介词陷阱：look forward to / pay attention to 中的 to 是介词，后面必须接 doing，不能接动词原形；\n③ 分词状语逻辑主语不一致（悬垂分词）：分词的动作发出者必须与句子主语保持一致。\n4. 【经典例句】：\n- She decided to study hard for the English exam.（她决定为英语考试努力学习。— to do 表目的/未来未做之事）\n- Swimming in the deep blue sea is my favorite summer activity.（在深蓝色的海里游泳是我最喜欢的夏天活动。— doing 作主语）\n- Inspired by the encouraging words, Tom never gave up.（受到鼓励话语的鼓舞，汤姆从未放弃。— done 作状语表被动与完成）",
+  "topic": "情态动词全景突破 (Modal Verbs: Ability, Permission, Obligation & Advanced Deduction)",
+  "teaching_notes": "1. 【核心概念】：情态动词就像是动词的“语气助推器”或“表情包”。它们本身不能单独作谓语，必须紧跟动词原形，用来表达说话人的态度、能力、请求、义务或对事情的推测。\n2. 【语法公式与口诀】：\n公式：情态动词 + 动词原形（Modal + Verb in Base Form）。\n口诀：情态动词无人称，主语变了形不变；否定not跟后排，疑问提至最前沿；推测过去要记牢，“情态 + have done”最关键！\n3. 【中小学生易错点】：\n① 误在情态动词后加动词三单或过去式（如：He can speaks ❌ -> He can speak ✔️）。\n② 混淆 mustn't 与 don't have to：mustn me 表示“严禁/绝对不能”，而“不必”要用 don't have to 或 needn't。\n③ 过去推测混淆：must have done（过去肯定做了）vs should have done（本应该做却没做）。\n4. 【经典例句】：\n① You must finish your homework before watching TV. (你必须在看电视前完成作业。)\n② Can I borrow your English dictionary, please? (我可以借用一下你的英语字典吗？)\n③ Look at the wet ground. It must have rained last night. (看这湿漉漉的地面，昨晚肯定下雨了。)",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I want _____ a warm cup of hot chocolate because it is cold outside today.",
+      "question": "Look! Tim _____ speak three languages fluently, including English, French, and Chinese.",
       "options": {
-        "A": "drink",
-        "B": "to drink",
-        "C": "drinking",
-        "D": "drank"
+        "A": "can",
+        "B": "must",
+        "C": "should",
+        "D": "need"
       },
-      "answer": "B",
-      "explanation": "考查动词不定式作宾语。want 后接动词不定式作宾语，即 want to do sth.，意为“想要做某事”。"
+      "answer": "A",
+      "explanation": "考查能力。can 表示具备某种能力，意为“会，能”。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Tom enjoys _____ computer games with his friends on weekends.",
+      "question": "You _____ touch the hot stove! It is very dangerous and will burn your hand.",
       "options": {
-        "A": "to play",
-        "B": "played",
-        "C": "play",
-        "D": "playing"
+        "A": "don't have to",
+        "B": "mustn't",
+        "C": "shouldn't",
+        "D": "needn't"
       },
-      "answer": "D",
-      "explanation": "考查动名词作宾语。enjoy 后需接动名词形式，即 enjoy doing sth.，意为“喜欢/享受做某事”。"
+      "answer": "B",
+      "explanation": "考查禁止事项。mustn't 表示“绝不能、严禁”，符合在危险炉火面前的警告语境。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "My mother told me _____ the lights before leaving the classroom.",
+      "question": "— _____ I use your ruler for a moment? Mine is broken.\n— Yes, of course. Here you are.",
       "options": {
-        "A": "turn off",
-        "B": "turning off",
-        "C": "to turn off",
-        "D": "turned off"
+        "A": "Must",
+        "B": "Would",
+        "C": "May",
+        "D": "Should"
       },
       "answer": "C",
-      "explanation": "考查不定式作宾语补足语。tell sb. to do sth. 意为“告诉某人去做某事”。"
+      "explanation": "考查征求许可。May I... 是表达礼貌请求许可的标准句型，意为“我可以……吗？”。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Thank you for _____ me with my math homework yesterday.",
+      "question": "Ten years ago, my grandfather _____ run five kilometers without feeling tired.",
       "options": {
-        "A": "help",
-        "B": "to help",
-        "C": "helped",
-        "D": "helping"
+        "A": "can",
+        "B": "may",
+        "C": "must",
+        "D": "could"
       },
       "answer": "D",
-      "explanation": "考查介词后接动名词。介词 (for) 后面接动词时，必须使用动名词形式 (v-ing)。"
+      "explanation": "考查过去的的能力。句中有明确的时间状语 Ten years ago，因此用 can 的过去式 could。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The teacher asked us to stop _____ and listen to her carefully.",
+      "question": "The doctor said that Peter _____ eat more vegetables and exercise regularly to stay healthy.",
       "options": {
-        "A": "talk",
-        "B": "talking",
-        "C": "to talk",
-        "D": "talked"
+        "A": "should",
+        "B": "can",
+        "C": "may",
+        "D": "must"
       },
-      "answer": "B",
-      "explanation": "考查 stop doing 与 stop to do 的区别。根据语境“停止讲话并认真听讲”，stop doing sth. 表示“停止正在做的事情”。"
+      "answer": "A",
+      "explanation": "考查提出建议。should 表示“应该”，常用于医嘱或朋友间给出的合理建议。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "It is very important for students _____ enough sleep every night.",
+      "question": "Tomorrow is Saturday, so we _____ get up early. We can sleep in!",
       "options": {
-        "A": "get",
-        "B": "getting",
-        "C": "to get",
-        "D": "got"
+        "A": "mustn't",
+        "B": "don't have to",
+        "C": "can't",
+        "D": "shouldn't"
       },
-      "answer": "C",
-      "explanation": "考查形式主语结构。“It is + adj. + for sb. to do sth.” 中，It 是形式主语，真正的主语是动词不定式 (to do)。"
+      "answer": "B",
+      "explanation": "考查缺乏必要性。don't have to 表示“不必/没有必要”，符合周六可以睡懒觉的语境。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "We plan _____ the natural history museum next Sunday morning.",
+      "question": "Listen! Someone is playing the piano upstairs. It _____ be Sarah; she is the only pianist in our building.",
       "options": {
-        "A": "visit",
-        "B": "visiting",
-        "C": "visited",
-        "D": "to visit"
+        "A": "can",
+        "B": "may",
+        "C": "must",
+        "D": "need"
       },
-      "answer": "D",
-      "explanation": "考查动词不定式作宾语。plan 后接不定式表示将来的计划，即 plan to do sth."
+      "answer": "C",
+      "explanation": "考查对当下的肯定推测。must be 表示“一定，肯定”，语气十分确定。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Do you mind _____ the window? It is getting a bit noisy outside.",
+      "question": "Rules in the reading room: Readers _____ keep quiet and must not make any noise.",
       "options": {
-        "A": "closing",
-        "B": "to close",
-        "C": "close",
-        "D": "closed"
+        "A": "can",
+        "B": "may",
+        "C": "might",
+        "D": "must"
       },
-      "answer": "A",
-      "explanation": "考查动名词作宾语。mind 后面固定接动名词，即 mind doing sth.（介意做某事）。"
+      "answer": "D",
+      "explanation": "考查规则义务。must 表示规则、规定要求的“必须”。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "He practiced _____ English every day to win the speaking competition.",
+      "question": "My younger brother can _____ a bicycle now without any help from my parents.",
       "options": {
-        "A": "speak",
-        "B": "to speak",
-        "C": "speaking",
-        "D": "spoke"
+        "A": "ride",
+        "B": "rides",
+        "C": "riding",
+        "D": "rode"
       },
-      "answer": "C",
-      "explanation": "考查动名词作宾语。practice 后面接动名词，即 practice doing sth.（练习做某事）。"
+      "answer": "A",
+      "explanation": "考查情态动词基本语法。情态动词 can 后面必须紧跟动词原形 ride。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Lucy ran quickly to the bus stop _____ the early morning bus.",
+      "question": "— _____ you please open the window? It's getting a bit hot inside.\n— Sure, no problem!",
       "options": {
-        "A": "catch",
-        "B": "catching",
-        "C": "caught",
-        "D": "to catch"
+        "A": "Must",
+        "B": "Could",
+        "C": "Should",
+        "D": "Need"
       },
-      "answer": "D",
-      "explanation": "考查动词不定式作目的状语。句意为“露西快速跑到公交站以便赶上早班车”，用 to catch 表示目的。"
+      "answer": "B",
+      "explanation": "考查委婉请求。Could you please... 比 Can you... 更加礼貌客气。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "My little sister is afraid of _____ in the dark room alone.",
+      "question": "Take an umbrella with you when going out. It _____ rain later this afternoon, according to the weather forecast.",
       "options": {
-        "A": "sleep",
-        "B": "to sleep",
-        "C": "sleeping",
-        "D": "slept"
+        "A": "must",
+        "B": "should",
+        "C": "might",
+        "D": "need"
       },
       "answer": "C",
-      "explanation": "考查固定短语搭配。be afraid of 后的 of 是介词，后面需跟动名词 sleeping。"
+      "explanation": "考查不确定的推测。might 表示“可能，也许”，语气较弱，符合天气预报的可能推测。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Don't forget _____ your homework to school tomorrow!",
+      "question": "If you want to enter the museum, you _____ show your student ID card at the entrance.",
       "options": {
-        "A": "bring",
-        "B": "to bring",
-        "C": "bringing",
-        "D": "brought"
+        "A": "may",
+        "B": "can",
+        "C": "might",
+        "D": "have to"
       },
-      "answer": "B",
-      "explanation": "考查 forget to do 的用法。forget to do 表示“别忘了去做某事（未做）”，forget doing 表示“忘记做过某事（已做）”。此处指明天别忘了带作业。"
+      "answer": "D",
+      "explanation": "考查客观条件的必要性。have to 强调由客观规定或情境所决定的“不得不，必须”。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "_____ a bicycle uphill is quite tiring work for a young child.",
+      "question": "You had better _____ your heavy jacket before going outside; it is freezing cold.",
       "options": {
-        "A": "Riding",
-        "B": "Ride",
-        "C": "Rode",
-        "D": "To riding"
+        "A": "put on",
+        "B": "to put on",
+        "C": "putting on",
+        "D": "puts on"
       },
       "answer": "A",
-      "explanation": "考查动名词作主语。动名词或动名词短语放在句首作句子的主语，谓语动词用单数。 Riding a bicycle..."
+      "explanation": "考查固定句型。had better do sth. 意为“最好做某事”，后面接动词原形。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Mr. Green invited all of us _____ his birthday party this Saturday.",
+      "question": "— _____ I carry this heavy suitcase upstairs for you, grandma?\n— Thank you so much, my dear. That's very kind of you.",
       "options": {
-        "A": "attend",
-        "B": "attending",
-        "C": "attended",
-        "D": "to attend"
+        "A": "Must",
+        "B": "Shall",
+        "C": "Would",
+        "D": "Might"
       },
-      "answer": "D",
-      "explanation": "考查不定式作宾补。invite sb. to do sth. 意为“邀请某人做某事”。"
+      "answer": "B",
+      "explanation": "考查主动提供帮助。Shall I... 句型用于第一人称主动询问对方是否需要自己提供帮助。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The boy gave up _____ fast food in order to keep healthy.",
+      "question": "— Must I finish all the English exercises before 5 o'clock today?\n— No, you _____. You can turn them in tomorrow morning.",
       "options": {
-        "A": "eat",
-        "B": "to eat",
-        "C": "eating",
-        "D": "ate"
+        "A": "mustn't",
+        "B": "can't",
+        "C": "needn't",
+        "D": "shouldn't"
       },
       "answer": "C",
-      "explanation": "考查动名词作宾语。give up（放弃）是动词短语，up 是介词，后面接动名词 eating。"
+      "explanation": "考查对 Must 提问的否定回答。Must I...? 的否定回答必须用 No, you needn't. 或 No, you don't have to.，表示“不必要”。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ by the breathtaking scenery, the tourists stayed on the top of the mountain for hours.",
+      "question": "The lights in Mr. Jackson's office are off and his car is gone. He _____ home already.",
       "options": {
-        "A": "Fascinating",
-        "B": "Fascinated",
-        "C": "To fascinate",
-        "D": "Having fascinated"
+        "A": "should go",
+        "B": "must go",
+        "C": "could go",
+        "D": "must have gone"
       },
-      "answer": "B",
-      "explanation": "考查过去分词作状语。逻辑主语 the tourists 与 fascinate 之间是被动关系（被风景吸引），故用过去分词 Fascinated 作原因/状态状语。"
+      "answer": "D",
+      "explanation": "考查对过去情况的肯定推测。must have done 表示对过去已发生事情的有把握的推测（一定已经……了）。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The scientist devoted all his life to _____ a cure for the rare disease.",
+      "question": "You _____ the final exam easily if you had prepared more carefully, but you spent all your time playing video games.",
       "options": {
-        "A": "find",
-        "B": "to find",
-        "C": "found",
-        "D": "finding"
+        "A": "should have passed",
+        "B": "must have passed",
+        "C": "couldn't pass",
+        "D": "needn't have passed"
       },
-      "answer": "D",
-      "explanation": "考查介词陷阱与固定搭配。devote one's life to 中的 to 是介词，后面必须使用动名词 finding。"
+      "answer": "A",
+      "explanation": "考查虚拟语气与情态动词。should have done 表示“本应该做某事但实际上未做”，带有责备或遗憾的语气。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "I heard someone _____ on the door softly, so I stood up to open it.",
+      "question": "Look at the photo! This boy has short black hair, but Tom has long blonde hair. He _____ Tom!",
       "options": {
-        "A": "knock",
-        "B": "to knock",
-        "C": "knocked",
-        "D": "to be knocking"
+        "A": "must be",
+        "B": "can't be",
+        "C": "needn't be",
+        "D": "shouldn't be"
       },
-      "answer": "A",
-      "explanation": "考查感官动词的宾语补足语。hear sb. do sth. 表示听到某人做了某事（强调全过程或动作发生），其中 do 为省 to 的不定式。"
+      "answer": "B",
+      "explanation": "考查对当前情况的否定推测。can't be 表示“绝对不可能/肯定不是”，否定推测不能用 mustn't be。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ in 1912, the Titanic was considered one of the largest and most luxurious ships of its time.",
+      "question": "It rained heavily yesterday evening, but Jerry forgot his umbrella. He _____ wet on his way back home.",
       "options": {
-        "A": "Building",
-        "B": "Built",
-        "C": "Having built",
-        "D": "To build"
+        "A": "must get",
+        "B": "might get",
+        "C": "could have got",
+        "D": "should get"
       },
-      "answer": "B",
-      "explanation": "考查过去分词作定语/状语。The Titanic 与 build 属于被动且已完成关系，Built in 1912 相当于过去的被动分词短语作状语。"
+      "answer": "C",
+      "explanation": "考查对过去事实的可能性推测。could have done 表示“当时原本有可能……”，用于描述过去的可能性或隐患。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The boy admitted _____ the ancient vase, but he promised it was an accident.",
+      "question": "I would rather _____ at home listening to classical music than go to the noisy shopping center today.",
       "options": {
-        "A": "break",
-        "B": "to break",
-        "C": "breaking",
-        "D": "broken"
+        "A": "to stay",
+        "B": "staying",
+        "C": "stayed",
+        "D": "stay"
       },
-      "answer": "C",
-      "explanation": "考查动名词作宾语。admit doing sth. 为固定搭配，表示“承认做了某事”。"
+      "answer": "D",
+      "explanation": "考查固定搭配。would rather do A than do B（宁愿做A也不愿做B），would rather 后面必须跟动词原形。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "With all the preparations _____, the event manager gave the signal to start the concert.",
+      "question": "You _____ come to the afternoon meeting if you are busy; we will send you the summary notes later.",
       "options": {
-        "A": "completing",
-        "B": "to complete",
-        "C": "complete",
-        "D": "completed"
+        "A": "don't need to",
+        "B": "needs not to",
+        "C": "don't need",
+        "D": "haven't needed"
       },
-      "answer": "D",
-      "explanation": "考查 with 复合结构。With + 宾语 (preparations) + 宾补 (completed)，由于准备工作是被完成且已完成，故用过去分词 completed。"
+      "answer": "A",
+      "explanation": "考查 need 的实义动词用法。need 作为实义动词时，否定形式为 don't/doesn't need to do sth.。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Not _____ which path to choose at the fork in the forest, the hikers stopped to look at their map.",
+      "question": "Why didn't you answer my phone call at 10 p.m. last night? You _____ sleeping when I called.",
       "options": {
-        "A": "knowing",
-        "B": "known",
-        "C": "to know",
-        "D": "having known"
+        "A": "must be",
+        "B": "might have been",
+        "C": "can be",
+        "D": "should be"
       },
-      "answer": "A",
-      "explanation": "考查现在分词的否定形式作状语。the hikers 与 know 是主动关系，否定词 Not 直接加在分词前，即 Not knowing..."
+      "answer": "B",
+      "explanation": "考查对过去特定时刻正在进行动作的推测。might have been doing 表示“当时可能正在做某事”。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "She was seen _____ out of the office building in a hurry at 10:00 p.m. last night.",
+      "question": "The missing confidential files _____ in this drawer, as I personally checked every single corner five minutes ago.",
       "options": {
-        "A": "walk",
-        "B": "to walk",
-        "C": "walking",
-        "D": "walked"
+        "A": "mustn't be",
+        "B": "shouldn't be",
+        "C": "can't be",
+        "D": "needn't be"
       },
       "answer": "C",
-      "explanation": "考查感官动词被动语态中的非谓语。be seen doing sth. 侧重“被看到正在做某事”的动作进行状态。"
+      "explanation": "考查高阶否定推测。基于已知客观证据推断“不可能在里面”，用 can't be。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The problem _____ at tomorrow's staff meeting is of vital importance to our future development.",
+      "question": "We have plenty of time before the express train departs, so we _____ rush to the platform just yet.",
       "options": {
-        "A": "discussed",
-        "B": "discussing",
-        "C": "to be discussed",
-        "D": "to discuss"
+        "A": "had better",
+        "B": "ought to",
+        "C": "may as well",
+        "D": "needn't"
       },
-      "answer": "C",
-      "explanation": "考查不定式的被动式作后置定语。tomorrow 提示动作发生在将来，problem 与 discuss 之间是被动关系，故用 to be discussed。"
+      "answer": "D",
+      "explanation": "考查逻辑辨析。根据“时间充足”可知，“不需要”匆忙赶往月台，needn't 表达没有必要。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Having failed the driving test twice, Tom decided _____ it again until he got more practice.",
+      "question": "How _____ you talk to your English teacher in such an impolite manner! Go and apologize to her at once!",
       "options": {
-        "A": "not to take",
-        "B": "to not take",
-        "C": "not taking",
-        "D": "no taking"
+        "A": "dare",
+        "B": "should",
+        "C": "must",
+        "D": "need"
       },
       "answer": "A",
-      "explanation": "考查不定式的否定形式。decide to do sth. 的否定式为 decide not to do sth.，否定词 not 须放在不定式符号 to 的前面。"
+      "explanation": "考查情态动词 dare 的固定句型。How dare you... 意为“你竟敢……！”，用来表达强烈的愤慨与责备。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "My brother is looking forward to _____ his favorite pop star live at the stadium next month.",
+      "question": "I bought three expensive tickets for the concert, but then I realized it was free for students. I _____ so much money.",
       "options": {
-        "A": "see",
-        "B": "seeing",
-        "C": "to see",
-        "D": "saw"
+        "A": "didn't need to spend",
+        "B": "needn't have spent",
+        "C": "couldn't spend",
+        "D": "mustn't spend"
       },
       "answer": "B",
-      "explanation": "考查中考/高考高频考点。look forward to 中的 to 为介词，后面须接动名词 seeing。"
+      "explanation": "考查考纲核心考点：needn't have done 表示“本来没必要做某事，但实际上已经做了（白做了）”。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Rather than _____ in line for two hours, we chose to order our movie tickets online in advance.",
+      "question": "No matter how hard we tried to persuade him, Mark _____ listen to our advice and insisted on leaving the team.",
       "options": {
-        "A": "stand",
-        "B": "to stand",
-        "C": "standing",
-        "D": "stood"
+        "A": "wouldn't",
+        "B": "shouldn't",
+        "C": "couldn't",
+        "D": "needn't"
       },
       "answer": "A",
-      "explanation": "考查固定句型。rather than 后面常接不带 to 的动词不定式（即动词原形），即 rather than do sth.。"
+      "explanation": "考查 would 的特殊语气。wouldn't 可用于过去时中表达“偏不/固执地不肯做某事”。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ all his homework, Kevin was allowed to play video games for an hour.",
+      "question": "Although the river was deep and swift, the brave boy _____ swim across it and saved the drowning puppy.",
       "options": {
-        "A": "Finished",
-        "B": "Finishing",
-        "C": "To finish",
-        "D": "Having finished"
+        "A": "could",
+        "B": "might",
+        "C": "should",
+        "D": "was able to"
       },
       "answer": "D",
-      "explanation": "考查现在分词的完成式。Kevin 与 finish 为主动关系，且“完成作业”发生在“被允许玩游戏”之前，用完成完成式 Having finished 表示动作的先后顺序。"
+      "explanation": "考查 could vs. was/were able to 的区别。在特定的艰难困境中成功做成某事（managed to do），必须用 was/were able to，而 could 仅代表一般能力。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The music produced by the newly invented instrument sounds extremely _____.",
+      "question": "According to the official schedule, the intercity train _____ arrive at the central station in ten minutes.",
       "options": {
-        "A": "relaxed",
-        "B": "relaxing",
-        "C": "to relax",
-        "D": "relax"
+        "A": "should",
+        "B": "must have",
+        "C": "can",
+        "D": "would"
       },
-      "answer": "B",
-      "explanation": "考查分词作形容词/表语。relaxing 意为“令人轻松愉快的”，常用于修饰物或事（music）；relaxed 意为“感到轻松的”，用于修饰人。"
+      "answer": "A",
+      "explanation": "考查 should 表示“预期/按理说应该”。should 基于计划、时刻表或常理推断“预计会发生”。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The police officer ordered the suspect _____ his hands where everyone could see them.",
+      "question": "Since the severe storm damaged all the power lines last night, all the local residents _____ use candles for light.",
       "options": {
-        "A": "keep",
-        "B": "keeping",
-        "C": "to keep",
-        "D": "kept"
+        "A": "must",
+        "B": "had to",
+        "C": "should",
+        "D": "must have"
       },
-      "answer": "C",
-      "explanation": "考查不定式作宾补。order sb. to do sth. 为标准命令句型，意为“命令某人做某事”。"
+      "answer": "B",
+      "explanation": "考查过去客观选择的必要性。had to 是 have to 的过去式，表示在过去的某种客观迫使下“不得不/必须”。"
     }
   ]
 }
