@@ -145,5 +145,12 @@
     "status": "success",
     "topic": "情态动词全景突破 (Modal Verbs: Ability, Permission, Obligation & Advanced Deduction)",
     "message": "30 题"
+  },
+  {
+    "date": "2026-12-22",
+    "time": "11:20:24",
+    "status": "failed",
+    "topic": null,
+    "message": "调用 Gemini 失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
   }
 ]
