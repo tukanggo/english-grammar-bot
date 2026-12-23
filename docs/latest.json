@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-23",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "情态动词全景突破 (Modal Verbs: Ability, Permission, Obligation & Advanced Deduction)",
-  "teaching_notes": "1. 【核心概念】：情态动词就像是动词的“语气助推器”或“表情包”。它们本身不能单独作谓语，必须紧跟动词原形，用来表达说话人的态度、能力、请求、义务或对事情的推测。\n2. 【语法公式与口诀】：\n公式：情态动词 + 动词原形（Modal + Verb in Base Form）。\n口诀：情态动词无人称，主语变了形不变；否定not跟后排，疑问提至最前沿；推测过去要记牢，“情态 + have done”最关键！\n3. 【中小学生易错点】：\n① 误在情态动词后加动词三单或过去式（如：He can speaks ❌ -> He can speak ✔️）。\n② 混淆 mustn't 与 don't have to：mustn me 表示“严禁/绝对不能”，而“不必”要用 don't have to 或 needn't。\n③ 过去推测混淆：must have done（过去肯定做了）vs should have done（本应该做却没做）。\n4. 【经典例句】：\n① You must finish your homework before watching TV. (你必须在看电视前完成作业。)\n② Can I borrow your English dictionary, please? (我可以借用一下你的英语字典吗？)\n③ Look at the wet ground. It must have rained last night. (看这湿漉漉的地面，昨晚肯定下雨了。)",
+  "topic": "中小学核心语法：代词全景突破 (Pronouns: Personal, Possessive, Reflexive, Indefinite & Exam Traps)",
+  "teaching_notes": "1. 【核心概念】：代词就是名词的“替身演员”！当不想重复说话中的名字或物品时，代词就会闪亮登场（如用 he 代替 Tom，用 mine 代替 my book），让句子更简洁、流畅。\n2. 【语法公式与口诀】：\n   ① 主格作主（动词前），宾格作宾（动/介后）。\n   ② 有名用形（形容词性物主代词+名词，如 my car），无名用名（名词性物主代词独立用，如 mine）。\n   ③ 两者范围用 both/neither/either，三者及以上用 all/none/any。\n3. 【中小学生易错点】：\n   ① 混淆形容词性与名词性物主代词：记住“无名用名”（错写：This book is my. 应该是 mine）。\n   ② another / the other / others 混淆：两者用 the other，三者以上泛指用 others，特指剩余全部用 the others。\n   ③ 介词后误用主格：介词后面必须跟宾格（错写：between you and I，应为 between you and me）。\n4. 【经典例句】：\n   - This is not my eraser; mine is in the pencil box.（这不是我的橡皮；我的在铅笔盒里。）\n   - Jack has two dogs; one is black and the other is white.（杰克有两只狗；一只是黑色的，另一只是白色的。）\n   - Though the task was hard, she completed it all by herself.（尽管任务很艰巨，她完全靠自己完成了。）",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Look! Tim _____ speak three languages fluently, including English, French, and Chinese.",
+      "question": "Miss Li asked _____ to help clean the blackboard after class.",
       "options": {
-        "A": "can",
-        "B": "must",
-        "C": "should",
-        "D": "need"
+        "A": "he",
+        "B": "him",
+        "C": "his",
+        "D": "himself"
       },
-      "answer": "A",
-      "explanation": "考查能力。can 表示具备某种能力，意为“会，能”。"
+      "answer": "B",
+      "explanation": "动词 asked 后面需要接宾格代词作宾语，he 的宾格形式是 him。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "You _____ touch the hot stove! It is very dangerous and will burn your hand.",
+      "question": "Is this _____ pencil on the desk? No, it isn't. Mine is in my bag.",
       "options": {
-        "A": "don't have to",
-        "B": "mustn't",
-        "C": "shouldn't",
-        "D": "needn't"
+        "A": "your",
+        "B": "yours",
+        "C": "you",
+        "D": "yourself"
       },
-      "answer": "B",
-      "explanation": "考查禁止事项。mustn't 表示“绝不能、严禁”，符合在危险炉火面前的警告语境。"
+      "answer": "A",
+      "explanation": "空格后紧跟名词 pencil，需要填入形容词性物主代词 your（你的）。yours 为名词性物主代词，不能直接修饰名词。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "— _____ I use your ruler for a moment? Mine is broken.\n— Yes, of course. Here you are.",
+      "question": "That blue coat does not belong to me. It must be _____.",
       "options": {
-        "A": "Must",
-        "B": "Would",
-        "C": "May",
-        "D": "Should"
+        "A": "she",
+        "B": "her",
+        "C": "hers",
+        "D": "herself"
       },
       "answer": "C",
-      "explanation": "考查征求许可。May I... 是表达礼貌请求许可的标准句型，意为“我可以……吗？”。"
+      "explanation": "空格后面没有名词，表达“是她的（外套）”，需要用名词性物主代词 hers（相当于 her coat）。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Ten years ago, my grandfather _____ run five kilometers without feeling tired.",
+      "question": "Little Tim is already six years old and he can dress _____ now.",
       "options": {
-        "A": "can",
-        "B": "may",
-        "C": "must",
-        "D": "could"
+        "A": "him",
+        "B": "his",
+        "C": "he",
+        "D": "himself"
       },
       "answer": "D",
-      "explanation": "考查过去的的能力。句中有明确的时间状语 Ten years ago，因此用 can 的过去式 could。"
+      "explanation": "当动作的发起者和承受者是同一个人时，要用反身代词。dress himself 表示“自己穿衣服”。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The doctor said that Peter _____ eat more vegetables and exercise regularly to stay healthy.",
+      "question": "Listen! Is there _____ knocking at the door?",
       "options": {
-        "A": "should",
-        "B": "can",
-        "C": "may",
-        "D": "must"
+        "A": "somebody",
+        "B": "anybody",
+        "C": "nobody",
+        "D": "everybody"
       },
-      "answer": "A",
-      "explanation": "考查提出建议。should 表示“应该”，常用于医嘱或朋友间给出的合理建议。"
+      "answer": "B",
+      "explanation": "一般疑问句中表示“有人”通常用 anybody；somebody 多用于肯定句中。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Tomorrow is Saturday, so we _____ get up early. We can sleep in!",
+      "question": "Sarah and _____ went to the museum together yesterday morning.",
       "options": {
-        "A": "mustn't",
-        "B": "don't have to",
-        "C": "can't",
-        "D": "shouldn't"
+        "A": "I",
+        "B": "me",
+        "C": "my",
+        "D": "myself"
       },
-      "answer": "B",
-      "explanation": "考查缺乏必要性。don't have to 表示“不必/没有必要”，符合周六可以睡懒觉的语境。"
+      "answer": "A",
+      "explanation": "空格处在句中与 Sarah 共同充当主语，因此需要使用人称代词的主格 I。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Listen! Someone is playing the piano upstairs. It _____ be Sarah; she is the only pianist in our building.",
+      "question": "My grandmother baked a delicious chocolate cake for my brother and _____.",
       "options": {
-        "A": "can",
-        "B": "may",
-        "C": "must",
-        "D": "need"
+        "A": "I",
+        "B": "my",
+        "C": "me",
+        "D": "mine"
       },
       "answer": "C",
-      "explanation": "考查对当下的肯定推测。must be 表示“一定，肯定”，语气十分确定。"
+      "explanation": "介词 for 后面需要接宾格代词，for my brother and me 表示“给我和我的兄弟”。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Rules in the reading room: Readers _____ keep quiet and must not make any noise.",
+      "question": "Look at those apples on the table. _____ look very fresh and sweet.",
       "options": {
-        "A": "can",
-        "B": "may",
-        "C": "might",
-        "D": "must"
+        "A": "It",
+        "B": "Them",
+        "C": "Their",
+        "D": "They"
       },
       "answer": "D",
-      "explanation": "考查规则义务。must 表示规则、规定要求的“必须”。"
+      "explanation": "代指复数名词 apples 且在句首作主语，应使用人称代词主格 They。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "My younger brother can _____ a bicycle now without any help from my parents.",
+      "question": "Our class won the football match! The big shiny trophy is _____!",
       "options": {
-        "A": "ride",
-        "B": "rides",
-        "C": "riding",
-        "D": "rode"
+        "A": "ours",
+        "B": "our",
+        "C": "us",
+        "D": "we"
       },
       "answer": "A",
-      "explanation": "考查情态动词基本语法。情态动词 can 后面必须紧跟动词原形 ride。"
+      "explanation": "句末没有名词，表示“是我们的（奖杯）”，需使用名词性物主代词 ours。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "— _____ you please open the window? It's getting a bit hot inside.\n— Sure, no problem!",
+      "question": "I am very hungry after school. Can I have _____ to eat?",
       "options": {
-        "A": "Must",
-        "B": "Could",
-        "C": "Should",
-        "D": "Need"
+        "A": "nothing",
+        "B": "something",
+        "C": "everything",
+        "D": "anything"
       },
       "answer": "B",
-      "explanation": "考查委婉请求。Could you please... 比 Can you... 更加礼貌客气。"
+      "explanation": "在表示请求、建议并希望得到肯定答复的疑问句中，用 something 而非 anything。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Take an umbrella with you when going out. It _____ rain later this afternoon, according to the weather forecast.",
+      "question": "We really enjoyed _____ at the summer camp last week.",
       "options": {
-        "A": "must",
-        "B": "should",
-        "C": "might",
-        "D": "need"
+        "A": "our",
+        "B": "us",
+        "C": "ourselves",
+        "D": "ours"
       },
       "answer": "C",
-      "explanation": "考查不确定的推测。might 表示“可能，也许”，语气较弱，符合天气预报的可能推测。"
+      "explanation": "常用固定短语 enjoy oneself 表示“玩得开心/过得愉快”，主语是 We，故用反身代词 ourselves。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "If you want to enter the museum, you _____ show your student ID card at the entrance.",
+      "question": "Look at _____ birds high up in the tree over there!",
       "options": {
-        "A": "may",
-        "B": "can",
-        "C": "might",
-        "D": "have to"
+        "A": "this",
+        "B": "that",
+        "C": "these",
+        "D": "those"
       },
       "answer": "D",
-      "explanation": "考查客观条件的必要性。have to 强调由客观规定或情境所决定的“不得不，必须”。"
+      "explanation": "over there 表示远处，birds 为复数名词，故应使用远指复数指示代词 those。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "You had better _____ your heavy jacket before going outside; it is freezing cold.",
+      "question": "Everybody in our class _____ going to join the school singing contest.",
       "options": {
-        "A": "put on",
-        "B": "to put on",
-        "C": "putting on",
-        "D": "puts on"
+        "A": "is",
+        "B": "are",
+        "C": "be",
+        "D": "were"
       },
       "answer": "A",
-      "explanation": "考查固定句型。had better do sth. 意为“最好做某事”，后面接动词原形。"
+      "explanation": "不定代词 Everybody 作主语时，视作单数，谓语动词用单数形式 is。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "— _____ I carry this heavy suitcase upstairs for you, grandma?\n— Thank you so much, my dear. That's very kind of you.",
+      "question": "Her schoolbag is red, but _____ is dark blue.",
       "options": {
-        "A": "Must",
-        "B": "Shall",
-        "C": "Would",
-        "D": "Might"
+        "A": "my",
+        "B": "mine",
+        "C": "me",
+        "D": "I"
       },
       "answer": "B",
-      "explanation": "考查主动提供帮助。Shall I... 句型用于第一人称主动询问对方是否需要自己提供帮助。"
+      "explanation": "空格处作后半句的主语，意为“我的书包”，后面无名词，应使用名词性物主代词 mine。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "— Must I finish all the English exercises before 5 o'clock today?\n— No, you _____. You can turn them in tomorrow morning.",
+      "question": "The cute little cat washed _____ face with its paw after eating fish.",
       "options": {
-        "A": "mustn't",
-        "B": "can't",
-        "C": "needn't",
-        "D": "shouldn't"
+        "A": "it",
+        "B": "it's",
+        "C": "its",
+        "D": "itself"
       },
       "answer": "C",
-      "explanation": "考查对 Must 提问的否定回答。Must I...? 的否定回答必须用 No, you needn't. 或 No, you don't have to.，表示“不必要”。"
+      "explanation": "空格后有名词 face，需要填入形容词性物主代词 its（它的）。注意 it's 是 it is 的缩写。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The lights in Mr. Jackson's office are off and his car is gone. He _____ home already.",
+      "question": "David has two sisters. One is a doctor in London, and _____ is a teacher in Oxford.",
       "options": {
-        "A": "should go",
-        "B": "must go",
-        "C": "could go",
-        "D": "must have gone"
+        "A": "another",
+        "B": "other",
+        "C": "others",
+        "D": "the other"
       },
       "answer": "D",
-      "explanation": "考查对过去情况的肯定推测。must have done 表示对过去已发生事情的有把握的推测（一定已经……了）。"
+      "explanation": "两者中的“一个……另一个……”使用固定表达 \"one ... the other ...\"。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "You _____ the final exam easily if you had prepared more carefully, but you spent all your time playing video games.",
+      "question": "Neither of the two solutions proposed by the team _____ practical enough for the project.",
       "options": {
-        "A": "should have passed",
-        "B": "must have passed",
-        "C": "couldn't pass",
-        "D": "needn't have passed"
+        "A": "is",
+        "B": "are",
+        "C": "be",
+        "D": "were"
       },
       "answer": "A",
-      "explanation": "考查虚拟语气与情态动词。should have done 表示“本应该做某事但实际上未做”，带有责备或遗憾的语气。"
+      "explanation": "\"Neither of + 复数名词/代词\" 表示“两者都不”，作主语时谓语动词在标准考试中用单数形式 is。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Look at the photo! This boy has short black hair, but Tom has long blonde hair. He _____ Tom!",
+      "question": "The student found _____ impossible to solve the difficult math problem in ten minutes.",
       "options": {
-        "A": "must be",
-        "B": "can't be",
-        "C": "needn't be",
-        "D": "shouldn't be"
+        "A": "this",
+        "B": "that",
+        "C": "it",
+        "D": "one"
       },
-      "answer": "B",
-      "explanation": "考查对当前情况的否定推测。can't be 表示“绝对不可能/肯定不是”，否定推测不能用 mustn't be。"
+      "answer": "C",
+      "explanation": "考查形式宾语结构 \"find + it + adj. + to do sth.\"，其中的 it 充当形式宾语，真正的宾语是后面的动词不定式短语。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "It rained heavily yesterday evening, but Jerry forgot his umbrella. He _____ wet on his way back home.",
+      "question": "The climate of Kunming is much milder than _____ of Beijing in winter.",
       "options": {
-        "A": "must get",
-        "B": "might get",
-        "C": "could have got",
-        "D": "should get"
+        "A": "it",
+        "B": "that",
+        "C": "one",
+        "D": "this"
       },
-      "answer": "C",
-      "explanation": "考查对过去事实的可能性推测。could have done 表示“当时原本有可能……”，用于描述过去的可能性或隐患。"
+      "answer": "B",
+      "explanation": "在比较级句型中，为了避免重复代指前面特指的不可数名词 climate，须用代词 that。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "I would rather _____ at home listening to classical music than go to the noisy shopping center today.",
+      "question": "Did you hear _____ about the upcoming school concert when you were at the office?",
       "options": {
-        "A": "to stay",
-        "B": "staying",
-        "C": "stayed",
-        "D": "stay"
+        "A": "interesting anything",
+        "B": "interesting something",
+        "C": "something interesting",
+        "D": "anything interesting"
       },
       "answer": "D",
-      "explanation": "考查固定搭配。would rather do A than do B（宁愿做A也不愿做B），would rather 后面必须跟动词原形。"
+      "explanation": "形容词修饰不定代词时必须后置；一般疑问句中通常用 anything，故为 anything interesting。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "You _____ come to the afternoon meeting if you are busy; we will send you the summary notes later.",
+      "question": "Welcome to our home! Please help _____ to some fresh orange juice and cookies, boys and girls.",
       "options": {
-        "A": "don't need to",
-        "B": "needs not to",
-        "C": "don't need",
-        "D": "haven't needed"
+        "A": "yourself",
+        "B": "him",
+        "C": "yourselves",
+        "D": "them"
       },
-      "answer": "A",
-      "explanation": "考查 need 的实义动词用法。need 作为实义动词时，否定形式为 don't/doesn't need to do sth.。"
+      "answer": "C",
+      "explanation": "考查固定短语 help oneself to...（请随便吃/用……）。根据呼语 \"boys and girls\" 为复数，反身代词需选用 yourselves。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Why didn't you answer my phone call at 10 p.m. last night? You _____ sleeping when I called.",
+      "question": "Some students prefer to study in the library, while _____ enjoy listening to music while revising.",
       "options": {
-        "A": "must be",
-        "B": "might have been",
-        "C": "can be",
-        "D": "should be"
+        "A": "another",
+        "B": "others",
+        "C": "the other",
+        "D": "other"
       },
       "answer": "B",
-      "explanation": "考查对过去特定时刻正在进行动作的推测。might have been doing 表示“当时可能正在做某事”。"
+      "explanation": "考查 \"some ... others ...\" 搭配，表示“一些人……，其他人……”（泛指其余部分人），故选 others。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The missing confidential files _____ in this drawer, as I personally checked every single corner five minutes ago.",
+      "question": "I lost my umbrella on the bus yesterday, so I have to buy a new _____ today.",
       "options": {
-        "A": "mustn't be",
-        "B": "shouldn't be",
-        "C": "can't be",
-        "D": "needn't be"
+        "A": "one",
+        "B": "it",
+        "C": "that",
+        "D": "this"
       },
-      "answer": "C",
-      "explanation": "考查高阶否定推测。基于已知客观证据推断“不可能在里面”，用 can't be。"
+      "answer": "A",
+      "explanation": "one 用来替代前面提到过的同类泛指可数名词（umbrella），表示“同类异物”；而 it 表示同名同物。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "We have plenty of time before the express train departs, so we _____ rush to the platform just yet.",
+      "question": "There are five laptops on the desk, but _____ of them belongs to Mr. Smith.",
       "options": {
-        "A": "had better",
-        "B": "ought to",
-        "C": "may as well",
-        "D": "needn't"
+        "A": "neither",
+        "B": "both",
+        "C": "all",
+        "D": "none"
       },
       "answer": "D",
-      "explanation": "考查逻辑辨析。根据“时间充足”可知，“不需要”匆忙赶往月台，needn't 表达没有必要。"
+      "explanation": "范围是五台（三者及以上），表示完全否定“没有一台”，需用 none。neither 仅用于两者否定。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "How _____ you talk to your English teacher in such an impolite manner! Go and apologize to her at once!",
+      "question": "Between you and _____, I think the newly announced rule will benefit all students.",
       "options": {
-        "A": "dare",
-        "B": "should",
-        "C": "must",
-        "D": "need"
+        "A": "I",
+        "B": "me",
+        "C": "my",
+        "D": "myself"
       },
-      "answer": "A",
-      "explanation": "考查情态动词 dare 的固定句型。How dare you... 意为“你竟敢……！”，用来表达强烈的愤慨与责备。"
+      "answer": "B",
+      "explanation": "between 是介词，后面接并列宾语必须用宾格代词 me。习惯短语 between you and me 意为“在同你我之间/私下里”。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "I bought three expensive tickets for the concert, but then I realized it was free for students. I _____ so much money.",
+      "question": "_____ is widely reported that the high-speed railway connecting the two cities will open next month.",
       "options": {
-        "A": "didn't need to spend",
-        "B": "needn't have spent",
-        "C": "couldn't spend",
-        "D": "mustn't spend"
+        "A": "It",
+        "B": "That",
+        "C": "This",
+        "D": "What"
       },
-      "answer": "B",
-      "explanation": "考查考纲核心考点：needn't have done 表示“本来没必要做某事，但实际上已经做了（白做了）”。"
+      "answer": "A",
+      "explanation": "考查形式主语句型 \"It is + p.p. + that 从句\"，句首的 It 为形式主语，真正的主语是后面的 that 从句。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "No matter how hard we tried to persuade him, Mark _____ listen to our advice and insisted on leaving the team.",
+      "question": "The apples produced in Shandong are usually larger than _____ grown in southern regions.",
       "options": {
-        "A": "wouldn't",
-        "B": "shouldn't",
-        "C": "couldn't",
-        "D": "needn't"
+        "A": "it",
+        "B": "that",
+        "C": "those",
+        "D": "ones"
       },
-      "answer": "A",
-      "explanation": "考查 would 的特殊语气。wouldn't 可用于过去时中表达“偏不/固执地不肯做某事”。"
+      "answer": "C",
+      "explanation": "在对比句型中，替代前面提到的复数特指名词 apples，应使用代词 those（相当于 the ones）。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Although the river was deep and swift, the brave boy _____ swim across it and saved the drowning puppy.",
+      "question": "The project requires a lot of preparation, so we will need _____ two days to finish it.",
       "options": {
-        "A": "could",
-        "B": "might",
-        "C": "should",
-        "D": "was able to"
+        "A": "other",
+        "B": "another",
+        "C": "more",
+        "D": "the other"
       },
-      "answer": "D",
-      "explanation": "考查 could vs. was/were able to 的区别。在特定的艰难困境中成功做成某事（managed to do），必须用 was/were able to，而 could 仅代表一般能力。"
+      "answer": "B",
+      "explanation": "\"another + 数词 + 复数名词\" 表示“额外的/再需要若干个……”，another two days 意为“再需要两天”。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "According to the official schedule, the intercity train _____ arrive at the central station in ten minutes.",
+      "question": "The wind was blowing very hard, and the bedroom door suddenly closed _____.",
       "options": {
-        "A": "should",
-        "B": "must have",
-        "C": "can",
-        "D": "would"
+        "A": "by itself",
+        "B": "for itself",
+        "C": "to itself",
+        "D": "of itself"
       },
-      "answer": "A",
-      "explanation": "考查 should 表示“预期/按理说应该”。should 基于计划、时刻表或常理推断“预计会发生”。"
+      "answer": "D",
+      "explanation": "of itself 为固定短语，意为“自动地、自然而然地（发生）”；by oneself 意为“独自”。此处指门因风吹而“自动关上”。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Since the severe storm damaged all the power lines last night, all the local residents _____ use candles for light.",
+      "question": "There are two paths leading to the top of the mountain; you can take _____ of them.",
       "options": {
-        "A": "must",
-        "B": "had to",
-        "C": "should",
-        "D": "must have"
+        "A": "either",
+        "B": "neither",
+        "C": "none",
+        "D": "all"
       },
-      "answer": "B",
-      "explanation": "考查过去客观选择的必要性。had to 是 have to 的过去式，表示在过去的某种客观迫使下“不得不/必须”。"
+      "answer": "A",
+      "explanation": "两者中“任意一个”用 either；both 表示“两者都”；none/all 用于三者及以上。句意表示两条山路走任意一条均可到达山顶。"
     }
   ]
 }

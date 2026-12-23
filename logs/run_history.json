@@ -152,5 +152,12 @@
     "status": "failed",
     "topic": null,
     "message": "调用 Gemini 失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  {
+    "date": "2026-12-23",
+    "time": "10:16:55",
+    "status": "success",
+    "topic": "中小学核心语法：代词全景突破 (Pronouns: Personal, Possessive, Reflexive, Indefinite & Exam Traps)",
+    "message": "30 题"
   }
 ]

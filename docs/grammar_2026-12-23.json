@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-23",
+  "target_audience": "Primary & Secondary School (Ages 9-17)",
+  "topic": "中小学核心语法：代词全景突破 (Pronouns: Personal, Possessive, Reflexive, Indefinite & Exam Traps)",
+  "teaching_notes": "1. 【核心概念】：代词就是名词的“替身演员”！当不想重复说话中的名字或物品时，代词就会闪亮登场（如用 he 代替 Tom，用 mine 代替 my book），让句子更简洁、流畅。\n2. 【语法公式与口诀】：\n   ① 主格作主（动词前），宾格作宾（动/介后）。\n   ② 有名用形（形容词性物主代词+名词，如 my car），无名用名（名词性物主代词独立用，如 mine）。\n   ③ 两者范围用 both/neither/either，三者及以上用 all/none/any。\n3. 【中小学生易错点】：\n   ① 混淆形容词性与名词性物主代词：记住“无名用名”（错写：This book is my. 应该是 mine）。\n   ② another / the other / others 混淆：两者用 the other，三者以上泛指用 others，特指剩余全部用 the others。\n   ③ 介词后误用主格：介词后面必须跟宾格（错写：between you and I，应为 between you and me）。\n4. 【经典例句】：\n   - This is not my eraser; mine is in the pencil box.（这不是我的橡皮；我的在铅笔盒里。）\n   - Jack has two dogs; one is black and the other is white.（杰克有两只狗；一只是黑色的，另一只是白色的。）\n   - Though the task was hard, she completed it all by herself.（尽管任务很艰巨，她完全靠自己完成了。）",
+  "questions": [
+    {
+      "id": 1,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Miss Li asked _____ to help clean the blackboard after class.",
+      "options": {
+        "A": "he",
+        "B": "him",
+        "C": "his",
+        "D": "himself"
+      },
+      "answer": "B",
+      "explanation": "动词 asked 后面需要接宾格代词作宾语，he 的宾格形式是 him。"
+    },
+    {
+      "id": 2,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Is this _____ pencil on the desk? No, it isn't. Mine is in my bag.",
+      "options": {
+        "A": "your",
+        "B": "yours",
+        "C": "you",
+        "D": "yourself"
+      },
+      "answer": "A",
+      "explanation": "空格后紧跟名词 pencil，需要填入形容词性物主代词 your（你的）。yours 为名词性物主代词，不能直接修饰名词。"
+    },
+    {
+      "id": 3,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "That blue coat does not belong to me. It must be _____.",
+      "options": {
+        "A": "she",
+        "B": "her",
+        "C": "hers",
+        "D": "herself"
+      },
+      "answer": "C",
+      "explanation": "空格后面没有名词，表达“是她的（外套）”，需要用名词性物主代词 hers（相当于 her coat）。"
+    },
+    {
+      "id": 4,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Little Tim is already six years old and he can dress _____ now.",
+      "options": {
+        "A": "him",
+        "B": "his",
+        "C": "he",
+        "D": "himself"
+      },
+      "answer": "D",
+      "explanation": "当动作的发起者和承受者是同一个人时，要用反身代词。dress himself 表示“自己穿衣服”。"
+    },
+    {
+      "id": 5,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Listen! Is there _____ knocking at the door?",
+      "options": {
+        "A": "somebody",
+        "B": "anybody",
+        "C": "nobody",
+        "D": "everybody"
+      },
+      "answer": "B",
+      "explanation": "一般疑问句中表示“有人”通常用 anybody；somebody 多用于肯定句中。"
+    },
+    {
+      "id": 6,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Sarah and _____ went to the museum together yesterday morning.",
+      "options": {
+        "A": "I",
+        "B": "me",
+        "C": "my",
+        "D": "myself"
+      },
+      "answer": "A",
+      "explanation": "空格处在句中与 Sarah 共同充当主语，因此需要使用人称代词的主格 I。"
+    },
+    {
+      "id": 7,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "My grandmother baked a delicious chocolate cake for my brother and _____.",
+      "options": {
+        "A": "I",
+        "B": "my",
+        "C": "me",
+        "D": "mine"
+      },
+      "answer": "C",
+      "explanation": "介词 for 后面需要接宾格代词，for my brother and me 表示“给我和我的兄弟”。"
+    },
+    {
+      "id": 8,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Look at those apples on the table. _____ look very fresh and sweet.",
+      "options": {
+        "A": "It",
+        "B": "Them",
+        "C": "Their",
+        "D": "They"
+      },
+      "answer": "D",
+      "explanation": "代指复数名词 apples 且在句首作主语，应使用人称代词主格 They。"
+    },
+    {
+      "id": 9,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Our class won the football match! The big shiny trophy is _____!",
+      "options": {
+        "A": "ours",
+        "B": "our",
+        "C": "us",
+        "D": "we"
+      },
+      "answer": "A",
+      "explanation": "句末没有名词，表示“是我们的（奖杯）”，需使用名词性物主代词 ours。"
+    },
+    {
+      "id": 10,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "I am very hungry after school. Can I have _____ to eat?",
+      "options": {
+        "A": "nothing",
+        "B": "something",
+        "C": "everything",
+        "D": "anything"
+      },
+      "answer": "B",
+      "explanation": "在表示请求、建议并希望得到肯定答复的疑问句中，用 something 而非 anything。"
+    },
+    {
+      "id": 11,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "We really enjoyed _____ at the summer camp last week.",
+      "options": {
+        "A": "our",
+        "B": "us",
+        "C": "ourselves",
+        "D": "ours"
+      },
+      "answer": "C",
+      "explanation": "常用固定短语 enjoy oneself 表示“玩得开心/过得愉快”，主语是 We，故用反身代词 ourselves。"
+    },
+    {
+      "id": 12,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Look at _____ birds high up in the tree over there!",
+      "options": {
+        "A": "this",
+        "B": "that",
+        "C": "these",
+        "D": "those"
+      },
+      "answer": "D",
+      "explanation": "over there 表示远处，birds 为复数名词，故应使用远指复数指示代词 those。"
+    },
+    {
+      "id": 13,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Everybody in our class _____ going to join the school singing contest.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "be",
+        "D": "were"
+      },
+      "answer": "A",
+      "explanation": "不定代词 Everybody 作主语时，视作单数，谓语动词用单数形式 is。"
+    },
+    {
+      "id": 14,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Her schoolbag is red, but _____ is dark blue.",
+      "options": {
+        "A": "my",
+        "B": "mine",
+        "C": "me",
+        "D": "I"
+      },
+      "answer": "B",
+      "explanation": "空格处作后半句的主语，意为“我的书包”，后面无名词，应使用名词性物主代词 mine。"
+    },
+    {
+      "id": 15,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The cute little cat washed _____ face with its paw after eating fish.",
+      "options": {
+        "A": "it",
+        "B": "it's",
+        "C": "its",
+        "D": "itself"
+      },
+      "answer": "C",
+      "explanation": "空格后有名词 face，需要填入形容词性物主代词 its（它的）。注意 it's 是 it is 的缩写。"
+    },
+    {
+      "id": 16,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "David has two sisters. One is a doctor in London, and _____ is a teacher in Oxford.",
+      "options": {
+        "A": "another",
+        "B": "other",
+        "C": "others",
+        "D": "the other"
+      },
+      "answer": "D",
+      "explanation": "两者中的“一个……另一个……”使用固定表达 \"one ... the other ...\"。"
+    },
+    {
+      "id": 17,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Neither of the two solutions proposed by the team _____ practical enough for the project.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "be",
+        "D": "were"
+      },
+      "answer": "A",
+      "explanation": "\"Neither of + 复数名词/代词\" 表示“两者都不”，作主语时谓语动词在标准考试中用单数形式 is。"
+    },
+    {
+      "id": 18,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The student found _____ impossible to solve the difficult math problem in ten minutes.",
+      "options": {
+        "A": "this",
+        "B": "that",
+        "C": "it",
+        "D": "one"
+      },
+      "answer": "C",
+      "explanation": "考查形式宾语结构 \"find + it + adj. + to do sth.\"，其中的 it 充当形式宾语，真正的宾语是后面的动词不定式短语。"
+    },
+    {
+      "id": 19,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The climate of Kunming is much milder than _____ of Beijing in winter.",
+      "options": {
+        "A": "it",
+        "B": "that",
+        "C": "one",
+        "D": "this"
+      },
+      "answer": "B",
+      "explanation": "在比较级句型中，为了避免重复代指前面特指的不可数名词 climate，须用代词 that。"
+    },
+    {
+      "id": 20,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Did you hear _____ about the upcoming school concert when you were at the office?",
+      "options": {
+        "A": "interesting anything",
+        "B": "interesting something",
+        "C": "something interesting",
+        "D": "anything interesting"
+      },
+      "answer": "D",
+      "explanation": "形容词修饰不定代词时必须后置；一般疑问句中通常用 anything，故为 anything interesting。"
+    },
+    {
+      "id": 21,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Welcome to our home! Please help _____ to some fresh orange juice and cookies, boys and girls.",
+      "options": {
+        "A": "yourself",
+        "B": "him",
+        "C": "yourselves",
+        "D": "them"
+      },
+      "answer": "C",
+      "explanation": "考查固定短语 help oneself to...（请随便吃/用……）。根据呼语 \"boys and girls\" 为复数，反身代词需选用 yourselves。"
+    },
+    {
+      "id": 22,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Some students prefer to study in the library, while _____ enjoy listening to music while revising.",
+      "options": {
+        "A": "another",
+        "B": "others",
+        "C": "the other",
+        "D": "other"
+      },
+      "answer": "B",
+      "explanation": "考查 \"some ... others ...\" 搭配，表示“一些人……，其他人……”（泛指其余部分人），故选 others。"
+    },
+    {
+      "id": 23,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "I lost my umbrella on the bus yesterday, so I have to buy a new _____ today.",
+      "options": {
+        "A": "one",
+        "B": "it",
+        "C": "that",
+        "D": "this"
+      },
+      "answer": "A",
+      "explanation": "one 用来替代前面提到过的同类泛指可数名词（umbrella），表示“同类异物”；而 it 表示同名同物。"
+    },
+    {
+      "id": 24,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "There are five laptops on the desk, but _____ of them belongs to Mr. Smith.",
+      "options": {
+        "A": "neither",
+        "B": "both",
+        "C": "all",
+        "D": "none"
+      },
+      "answer": "D",
+      "explanation": "范围是五台（三者及以上），表示完全否定“没有一台”，需用 none。neither 仅用于两者否定。"
+    },
+    {
+      "id": 25,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Between you and _____, I think the newly announced rule will benefit all students.",
+      "options": {
+        "A": "I",
+        "B": "me",
+        "C": "my",
+        "D": "myself"
+      },
+      "answer": "B",
+      "explanation": "between 是介词，后面接并列宾语必须用宾格代词 me。习惯短语 between you and me 意为“在同你我之间/私下里”。"
+    },
+    {
+      "id": 26,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "_____ is widely reported that the high-speed railway connecting the two cities will open next month.",
+      "options": {
+        "A": "It",
+        "B": "That",
+        "C": "This",
+        "D": "What"
+      },
+      "answer": "A",
+      "explanation": "考查形式主语句型 \"It is + p.p. + that 从句\"，句首的 It 为形式主语，真正的主语是后面的 that 从句。"
+    },
+    {
+      "id": 27,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The apples produced in Shandong are usually larger than _____ grown in southern regions.",
+      "options": {
+        "A": "it",
+        "B": "that",
+        "C": "those",
+        "D": "ones"
+      },
+      "answer": "C",
+      "explanation": "在对比句型中，替代前面提到的复数特指名词 apples，应使用代词 those（相当于 the ones）。"
+    },
+    {
+      "id": 28,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The project requires a lot of preparation, so we will need _____ two days to finish it.",
+      "options": {
+        "A": "other",
+        "B": "another",
+        "C": "more",
+        "D": "the other"
+      },
+      "answer": "B",
+      "explanation": "\"another + 数词 + 复数名词\" 表示“额外的/再需要若干个……”，another two days 意为“再需要两天”。"
+    },
+    {
+      "id": 29,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The wind was blowing very hard, and the bedroom door suddenly closed _____.",
+      "options": {
+        "A": "by itself",
+        "B": "for itself",
+        "C": "to itself",
+        "D": "of itself"
+      },
+      "answer": "D",
+      "explanation": "of itself 为固定短语，意为“自动地、自然而然地（发生）”；by oneself 意为“独自”。此处指门因风吹而“自动关上”。"
+    },
+    {
+      "id": 30,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "There are two paths leading to the top of the mountain; you can take _____ of them.",
+      "options": {
+        "A": "either",
+        "B": "neither",
+        "C": "none",
+        "D": "all"
+      },
+      "answer": "A",
+      "explanation": "两者中“任意一个”用 either；both 表示“两者都”；none/all 用于三者及以上。句意表示两条山路走任意一条均可到达山顶。"
+    }
+  ]
+}
