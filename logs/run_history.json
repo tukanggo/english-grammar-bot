@@ -166,5 +166,12 @@
     "status": "failed",
     "topic": null,
     "message": "调用 Gemini 失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "10:32:41",
+    "status": "success",
+    "topic": "形容词与副词全景突破 (Adjectives & Adverbs: Comparison, Order, Modifiers & Exam Traps)",
+    "message": "30 题"
   }
 ]

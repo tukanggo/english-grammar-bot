@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "中小学核心语法：代词全景突破 (Pronouns: Personal, Possessive, Reflexive, Indefinite & Exam Traps)",
-  "teaching_notes": "1. 【核心概念】：代词就是名词的“替身演员”！当不想重复说话中的名字或物品时，代词就会闪亮登场（如用 he 代替 Tom，用 mine 代替 my book），让句子更简洁、流畅。\n2. 【语法公式与口诀】：\n   ① 主格作主（动词前），宾格作宾（动/介后）。\n   ② 有名用形（形容词性物主代词+名词，如 my car），无名用名（名词性物主代词独立用，如 mine）。\n   ③ 两者范围用 both/neither/either，三者及以上用 all/none/any。\n3. 【中小学生易错点】：\n   ① 混淆形容词性与名词性物主代词：记住“无名用名”（错写：This book is my. 应该是 mine）。\n   ② another / the other / others 混淆：两者用 the other，三者以上泛指用 others，特指剩余全部用 the others。\n   ③ 介词后误用主格：介词后面必须跟宾格（错写：between you and I，应为 between you and me）。\n4. 【经典例句】：\n   - This is not my eraser; mine is in the pencil box.（这不是我的橡皮；我的在铅笔盒里。）\n   - Jack has two dogs; one is black and the other is white.（杰克有两只狗；一只是黑色的，另一只是白色的。）\n   - Though the task was hard, she completed it all by herself.（尽管任务很艰巨，她完全靠自己完成了。）",
+  "topic": "形容词与副词全景突破 (Adjectives & Adverbs: Comparison, Order, Modifiers & Exam Traps)",
+  "teaching_notes": "1. 【核心概念】：形容词是名词的“修饰美颜相机”，专门描绘人或物的特征与性质（如 smart boy）；副词则是动作或全句的“特效音效师”，说明动作发生的方式、地点、时间或程度（如 run fast, speak fluently）。\n2. 【语法公式与口诀】：\n   - 比较级程度修饰语公式：much / far / even / a lot / a bit + 比较级（切记：绝不能用 very/so 直接修饰比较级！）。\n   - 多重形容词排序口诀（OPSHACOM）：观感/评价 + 尺寸大小 + 形状 + 新旧/年龄 + 颜色 + 来源/国籍 + 材料 + 用途 + 名词。\n3. 【中小学生易错点】：\n   - 易错一：双重比较级（如错误使用 *more taller* 或 *more better*）。\n   - 易错二：-ed 与 -ing 形容词混淆（修饰“人”的内心感受用 -ed，如 excited/bored；修饰“事/物”的特征用 -ing，如 exciting/boring）。\n   - 易错三：同形/异义副词混淆（如 hard 努力地 vs. hardly 几乎不；late 迟到地 vs. lately 最近）。\n4. 【经典例句】：\n   - This is the most exciting basketball match I have ever watched.（这是我看过最令人兴奋的篮球比赛。）\n   - The harder you study every day, the more confident you will feel in exams.（你每天学习越努力，在考试中就会感到越自信。）\n   - She bought a beautiful small round wooden jewelry box yesterday.（她昨天买了一个美丽、小巧的圆形木制首饰盒。）",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Miss Li asked _____ to help clean the blackboard after class.",
+      "question": "Tom is 1.4 meters tall, but his elder brother is 1.6 meters tall. Tom is _____ than his elder brother.",
       "options": {
-        "A": "he",
-        "B": "him",
-        "C": "his",
-        "D": "himself"
+        "A": "shorter",
+        "B": "short",
+        "C": "shortest",
+        "D": "more short"
       },
-      "answer": "B",
-      "explanation": "动词 asked 后面需要接宾格代词作宾语，he 的宾格形式是 him。"
+      "answer": "A",
+      "explanation": "两者进行比较使用比较级。short 的比较级直接加 -er 变为 shorter。选项 D 属于双重比较级的错误表达。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Is this _____ pencil on the desk? No, it isn't. Mine is in my bag.",
+      "question": "Mount Everest is the _____ mountain in the world.",
       "options": {
-        "A": "your",
-        "B": "yours",
-        "C": "you",
-        "D": "yourself"
+        "A": "high",
+        "B": "higher",
+        "C": "highest",
+        "D": "more high"
       },
-      "answer": "A",
-      "explanation": "空格后紧跟名词 pencil，需要填入形容词性物主代词 your（你的）。yours 为名词性物主代词，不能直接修饰名词。"
+      "answer": "C",
+      "explanation": "在全世界范围（三者及以上）作比较，且前面有定冠词 the，需使用最高级 highest。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "That blue coat does not belong to me. It must be _____.",
+      "question": "All the children were very _____ when they heard about the school trip to the zoo.",
       "options": {
-        "A": "she",
-        "B": "her",
-        "C": "hers",
-        "D": "herself"
+        "A": "exciting",
+        "B": "excited",
+        "C": "excite",
+        "D": "excitement"
       },
-      "answer": "C",
-      "explanation": "空格后面没有名词，表达“是她的（外套）”，需要用名词性物主代词 hers（相当于 her coat）。"
+      "answer": "B",
+      "explanation": "描述人的内心感受（“感到兴奋的”）用 -ed 结尾的形容词 excited；-ing 结尾的 exciting 意为“令人兴奋的”，通常修饰物或事。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Little Tim is already six years old and he can dress _____ now.",
+      "question": "My sister sings _____ and won the first prize in the singing contest.",
       "options": {
-        "A": "him",
-        "B": "his",
-        "C": "he",
-        "D": "himself"
+        "A": "beautiful",
+        "B": "beauty",
+        "C": "more beautiful",
+        "D": "beautifully"
       },
       "answer": "D",
-      "explanation": "当动作的发起者和承受者是同一个人时，要用反身代词。dress himself 表示“自己穿衣服”。"
+      "explanation": "修饰动词 sings 需使用副词。beautiful 的副词形式是 beautifully。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Listen! Is there _____ knocking at the door?",
+      "question": "With daily practice, my spoken English is getting _____ than before.",
       "options": {
-        "A": "somebody",
-        "B": "anybody",
-        "C": "nobody",
-        "D": "everybody"
+        "A": "good",
+        "B": "better",
+        "C": "best",
+        "D": "well"
       },
       "answer": "B",
-      "explanation": "一般疑问句中表示“有人”通常用 anybody；somebody 多用于肯定句中。"
+      "explanation": "根据句末标志词 than before，可知需要使用比较级。good 的不规则比较级形式为 better。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Sarah and _____ went to the museum together yesterday morning.",
+      "question": "Lucy is as _____ as her twin sister, Lily. They both look like models.",
       "options": {
-        "A": "I",
-        "B": "me",
-        "C": "my",
-        "D": "myself"
+        "A": "tall",
+        "B": "taller",
+        "C": "tallest",
+        "D": "the tallest"
       },
       "answer": "A",
-      "explanation": "空格处在句中与 Sarah 共同充当主语，因此需要使用人称代词的主格 I。"
+      "explanation": "在“as + 形容词/副词原级 + as”同级比较结构中，中间必须填入形容词的原级 tall。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "My grandmother baked a delicious chocolate cake for my brother and _____.",
+      "question": "This red sports car is much _____ than that black sedan.",
       "options": {
-        "A": "I",
-        "B": "my",
-        "C": "me",
-        "D": "mine"
+        "A": "expensive",
+        "B": "expensiver",
+        "C": "more expensive",
+        "D": "most expensive"
       },
       "answer": "C",
-      "explanation": "介词 for 后面需要接宾格代词，for my brother and me 表示“给我和我的兄弟”。"
+      "explanation": "多音节形容词 expensive 的比较级要在词前加 more；much 在此处用于修饰比较级表示“……得多”。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Look at those apples on the table. _____ look very fresh and sweet.",
+      "question": "Of all the runners in our school, Tim runs _____.",
       "options": {
-        "A": "It",
-        "B": "Them",
-        "C": "Their",
-        "D": "They"
+        "A": "fast",
+        "B": "faster",
+        "C": "more fast",
+        "D": "the fastest"
       },
       "answer": "D",
-      "explanation": "代指复数名词 apples 且在句首作主语，应使用人称代词主格 They。"
+      "explanation": "句首状语 Of all the runners（在所有跑步者中）限定了比较范围为三者以上，须用最高级 the fastest。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Our class won the football match! The big shiny trophy is _____!",
+      "question": "The science movie we watched yesterday was very _____. We all learned a lot.",
       "options": {
-        "A": "ours",
-        "B": "our",
-        "C": "us",
-        "D": "we"
+        "A": "interesting",
+        "B": "interested",
+        "C": "interest",
+        "D": "interestingly"
       },
       "answer": "A",
-      "explanation": "句末没有名词，表示“是我们的（奖杯）”，需使用名词性物主代词 ours。"
+      "explanation": "主语为 The science movie（物），表示事物本身“有趣、令人感兴趣”，应使用 -ing 形容词 interesting。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I am very hungry after school. Can I have _____ to eat?",
+      "question": "The teacher asked the class to speak in a _____ voice during the presentation.",
       "options": {
-        "A": "nothing",
-        "B": "something",
-        "C": "everything",
-        "D": "anything"
+        "A": "loudly",
+        "B": "loud",
+        "C": "louder",
+        "D": "loudness"
       },
       "answer": "B",
-      "explanation": "在表示请求、建议并希望得到肯定答复的疑问句中，用 something 而非 anything。"
+      "explanation": "空格修饰名词 voice（声音），需填入形容词原级 loud（响亮的）。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "We really enjoyed _____ at the summer camp last week.",
+      "question": "Yesterday was the _____ day of the month because everything went wrong.",
       "options": {
-        "A": "our",
-        "B": "us",
-        "C": "ourselves",
-        "D": "ours"
+        "A": "bad",
+        "B": "worse",
+        "C": "badly",
+        "D": "worst"
       },
-      "answer": "C",
-      "explanation": "常用固定短语 enjoy oneself 表示“玩得开心/过得愉快”，主语是 We，故用反身代词 ourselves。"
+      "answer": "D",
+      "explanation": "bad 的不规则最高级为 worst。结合前面的定冠词 the，表示“最糟糕的一天”。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Look at _____ birds high up in the tree over there!",
+      "question": "My father is a morning person. He _____ gets up after 7:00 a.m.",
       "options": {
-        "A": "this",
-        "B": "that",
-        "C": "these",
-        "D": "those"
+        "A": "always",
+        "B": "often",
+        "C": "rarely",
+        "D": "usually"
       },
-      "answer": "D",
-      "explanation": "over there 表示远处，birds 为复数名词，故应使用远指复数指示代词 those。"
+      "answer": "C",
+      "explanation": "根据文意“我爸爸是个早起的人”，可知他“极少（rarely）”在早上 7 点以后起床。rarely 为频度副词。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Everybody in our class _____ going to join the school singing contest.",
+      "question": "Reading books quietly in the library is _____ dangerous than playing extreme sports.",
       "options": {
-        "A": "is",
-        "B": "are",
-        "C": "be",
-        "D": "were"
+        "A": "less",
+        "B": "little",
+        "C": "least",
+        "D": "few"
       },
       "answer": "A",
-      "explanation": "不定代词 Everybody 作主语时，视作单数，谓语动词用单数形式 is。"
+      "explanation": "表示“不如……危险/较少危险”用 less + 形容词原级 + than，less 是 little 的比较级。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Her schoolbag is red, but _____ is dark blue.",
+      "question": "Although David is young, he plays the violin very _____.",
       "options": {
-        "A": "my",
-        "B": "mine",
-        "C": "me",
-        "D": "I"
+        "A": "good",
+        "B": "nice",
+        "C": "well",
+        "D": "great"
       },
-      "answer": "B",
-      "explanation": "空格处作后半句的主语，意为“我的书包”，后面无名词，应使用名词性物主代词 mine。"
+      "answer": "C",
+      "explanation": "修饰动词 plays（拉小提琴）需要使用副词 well。good/nice/great 均属于形容词。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The cute little cat washed _____ face with its paw after eating fish.",
+      "question": "Shanghai is one of the _____ cities in the whole world.",
       "options": {
-        "A": "it",
-        "B": "it's",
-        "C": "its",
-        "D": "itself"
+        "A": "big",
+        "B": "biggest",
+        "C": "bigger",
+        "D": "more big"
       },
-      "answer": "C",
-      "explanation": "空格后有名词 face，需要填入形容词性物主代词 its（它的）。注意 it's 是 it is 的缩写。"
+      "answer": "B",
+      "explanation": "固定考纲句型：“one of the + 形容词最高级 + 复数名词”，意为“最……的……之一”。big 的最高级为 biggest。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "David has two sisters. One is a doctor in London, and _____ is a teacher in Oxford.",
+      "question": "The newly upgraded high-speed train travels _____ faster than the previous version.",
       "options": {
-        "A": "another",
-        "B": "other",
-        "C": "others",
-        "D": "the other"
+        "A": "very",
+        "B": "so",
+        "C": "more",
+        "D": "much"
       },
       "answer": "D",
-      "explanation": "两者中的“一个……另一个……”使用固定表达 \"one ... the other ...\"。"
+      "explanation": "比较级前不可使用 very, so, more 修饰。修饰形容词比较级 faster 须用程度副词 much（也可使用 far, even, a lot 等）。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Neither of the two solutions proposed by the team _____ practical enough for the project.",
+      "question": "The _____ you practice your public speaking skills, the _____ confident you will feel on stage.",
       "options": {
-        "A": "is",
-        "B": "are",
-        "C": "be",
-        "D": "were"
+        "A": "more; more",
+        "B": "most; most",
+        "C": "more; less",
+        "D": "much; more"
       },
       "answer": "A",
-      "explanation": "\"Neither of + 复数名词/代词\" 表示“两者都不”，作主语时谓语动词在标准考试中用单数形式 is。"
+      "explanation": "考查经典结构：“The + 比较级 ..., the + 比较级 ...”，表示“越……，就越……”。此处表达练习越多，就越感到自信。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The student found _____ impossible to solve the difficult math problem in ten minutes.",
+      "question": "He worked extremely _____ all night long, yet he could _____ complete half of the assignment.",
       "options": {
-        "A": "this",
-        "B": "that",
-        "C": "it",
-        "D": "one"
+        "A": "hardly; hard",
+        "B": "hard; hardly",
+        "C": "hard; hard",
+        "D": "hardly; hardly"
       },
-      "answer": "C",
-      "explanation": "考查形式宾语结构 \"find + it + adj. + to do sth.\"，其中的 it 充当形式宾语，真正的宾语是后面的动词不定式短语。"
+      "answer": "B",
+      "explanation": "hard 做副词意为“努力地、辛苦地”；hardly 意为“几乎不”。句意：他整晚工作非常努力（hard），然而他几乎不能（hardly）完成一半作业。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The climate of Kunming is much milder than _____ of Beijing in winter.",
+      "question": "The hostess wore a _____ dress to welcome all the honorable guests.",
       "options": {
-        "A": "it",
-        "B": "that",
-        "C": "one",
-        "D": "this"
+        "A": "red beautiful long silk",
+        "B": "long silk beautiful red",
+        "C": "beautiful long red silk",
+        "D": "silk red long beautiful"
       },
-      "answer": "B",
-      "explanation": "在比较级句型中，为了避免重复代指前面特指的不可数名词 climate，须用代词 that。"
+      "answer": "C",
+      "explanation": "考查形容词排序规则（OPSHACOM）：观感/评价（beautiful）+ 尺寸长短（long）+ 颜色（red）+ 质地/材料（silk）+ 名词（dress）。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Did you hear _____ about the upcoming school concert when you were at the office?",
+      "question": "China has a much larger land area than _____ country in East Asia.",
       "options": {
-        "A": "interesting anything",
-        "B": "interesting something",
-        "C": "something interesting",
-        "D": "anything interesting"
+        "A": "any",
+        "B": "all the",
+        "C": "other",
+        "D": "any other"
       },
       "answer": "D",
-      "explanation": "形容词修饰不定代词时必须后置；一般疑问句中通常用 anything，故为 anything interesting。"
+      "explanation": "同范围比较中，应用“比较级 + than any other + 单数名词”，排除中国自身。若用 any country 则包含了中国自身与自身比较的逻辑错误。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Welcome to our home! Please help _____ to some fresh orange juice and cookies, boys and girls.",
+      "question": "He is as _____ a student as any teacher could ever hope to have in class.",
       "options": {
-        "A": "yourself",
-        "B": "him",
-        "C": "yourselves",
-        "D": "them"
+        "A": "diligent",
+        "B": "more diligent",
+        "C": "diligently",
+        "D": "most diligent"
       },
-      "answer": "C",
-      "explanation": "考查固定短语 help oneself to...（请随便吃/用……）。根据呼语 \"boys and girls\" 为复数，反身代词需选用 yourselves。"
+      "answer": "A",
+      "explanation": "考查“as + 形容词原级 + a/an + 单数名词 + as”固定句型。空格处需填入形容词原级 diligent。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Some students prefer to study in the library, while _____ enjoy listening to music while revising.",
+      "question": "Have you seen Kevin _____? He has been arriving _____ for morning assemblies recently.",
       "options": {
-        "A": "another",
-        "B": "others",
-        "C": "the other",
-        "D": "other"
+        "A": "late; lately",
+        "B": "lately; late",
+        "C": "late; late",
+        "D": "lately; lately"
       },
       "answer": "B",
-      "explanation": "考查 \"some ... others ...\" 搭配，表示“一些人……，其他人……”（泛指其余部分人），故选 others。"
+      "explanation": "lately 为副词意为“最近、近来”（常用于现在完成时）；late 作副词意为“迟、晚”。问句意为“你最近见过 Kevin 吗？”，第二句意为“他最近晨会总是迟到”。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "I lost my umbrella on the bus yesterday, so I have to buy a new _____ today.",
+      "question": "The eagle soared _____ into the sky, and the judge spoke _____ of the pilot's extraordinary skills.",
       "options": {
-        "A": "one",
-        "B": "it",
-        "C": "that",
-        "D": "this"
+        "A": "highly; high",
+        "B": "high; high",
+        "C": "high; highly",
+        "D": "highly; highly"
       },
-      "answer": "A",
-      "explanation": "one 用来替代前面提到过的同类泛指可数名词（umbrella），表示“同类异物”；而 it 表示同名同物。"
+      "answer": "C",
+      "explanation": "high 做副词意为“具体空间高度的高”；highly 意为“抽象程度的高、高度地”（如 speak highly of 赞扬）。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "There are five laptops on the desk, but _____ of them belongs to Mr. Smith.",
+      "question": "It was _____ harsh winter weather that all flights to northern Europe were cancelled.",
       "options": {
-        "A": "neither",
-        "B": "both",
-        "C": "all",
-        "D": "none"
+        "A": "such",
+        "B": "so",
+        "C": "too",
+        "D": "very"
       },
-      "answer": "D",
-      "explanation": "范围是五台（三者及以上），表示完全否定“没有一台”，需用 none。neither 仅用于两者否定。"
+      "answer": "A",
+      "explanation": "weather 为不可数名词。考查“such + (adj) + 不可数名词 + that”结构；如使用 so，则需配合“so + adj + a/an + 可数名词单数 + that”。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Between you and _____, I think the newly announced rule will benefit all students.",
+      "question": "The dedicated professor spent no _____ than thirty years completing his masterwork on ancient history.",
       "options": {
-        "A": "I",
-        "B": "me",
-        "C": "my",
-        "D": "myself"
+        "A": "more",
+        "B": "fewer",
+        "C": "much",
+        "D": "less"
       },
-      "answer": "B",
-      "explanation": "between 是介词，后面接并列宾语必须用宾格代词 me。习惯短语 between you and me 意为“在同你我之间/私下里”。"
+      "answer": "D",
+      "explanation": "no less than 意为“不少于、足足有”（强调数量之多，带有赞叹语气）；no more than 意为“仅仅、不过”。根据 dedicated（奉献的）和 masterwork（巨著），强调三十年光阴之长，填 less。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ is widely reported that the high-speed railway connecting the two cities will open next month.",
+      "question": "Seldom _____ such an inspiring speech delivered by a teenage student.",
       "options": {
-        "A": "It",
-        "B": "That",
-        "C": "This",
-        "D": "What"
+        "A": "I have heard",
+        "B": "have I heard",
+        "C": "I heard",
+        "D": "did I hear"
       },
-      "answer": "A",
-      "explanation": "考查形式主语句型 \"It is + p.p. + that 从句\"，句首的 It 为形式主语，真正的主语是后面的 that 从句。"
+      "answer": "B",
+      "explanation": "否定副词 Seldom（极少）置于句首时，句子需采用部分倒装结构（助动词/系动词/情态动词提到主语前）。结合全句意境选用完成时 have I heard。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The apples produced in Shandong are usually larger than _____ grown in southern regions.",
+      "question": "This newly invented AI algorithm is far superior _____ traditional search tools in processing speed.",
       "options": {
-        "A": "it",
-        "B": "that",
-        "C": "those",
-        "D": "ones"
+        "A": "than",
+        "B": "from",
+        "C": "to",
+        "D": "over"
       },
       "answer": "C",
-      "explanation": "在对比句型中，替代前面提到的复数特指名词 apples，应使用代词 those（相当于 the ones）。"
+      "explanation": "来自拉丁语的形容词 superior（优于）、inferior（劣于）、senior（年长于）等本身自带比较含义，后接介词 to，而不接 than。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The project requires a lot of preparation, so we will need _____ two days to finish it.",
+      "question": "The complex physics problem turned out to be _____ impossible for middle schoolers to solve in 5 minutes.",
       "options": {
-        "A": "other",
-        "B": "another",
-        "C": "more",
-        "D": "the other"
+        "A": "completely",
+        "B": "very",
+        "C": "fairly",
+        "D": "slightly"
       },
-      "answer": "B",
-      "explanation": "\"another + 数词 + 复数名词\" 表示“额外的/再需要若干个……”，another two days 意为“再需要两天”。"
+      "answer": "A",
+      "explanation": "impossible 属于“极限/绝对形容词”（non-gradable adjectives），不可用表示程度梯度的 very, fairly, slightly 修饰，需用表示绝对强调的完全副词 completely / absolutely。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The wind was blowing very hard, and the bedroom door suddenly closed _____.",
+      "question": "Of the two competing architectural designs, the judges considered the second one _____ suitable for the eco-friendly museum.",
       "options": {
-        "A": "by itself",
-        "B": "for itself",
-        "C": "to itself",
-        "D": "of itself"
+        "A": "more",
+        "B": "most",
+        "C": "the most",
+        "D": "the more"
       },
       "answer": "D",
-      "explanation": "of itself 为固定短语，意为“自动地、自然而然地（发生）”；by oneself 意为“独自”。此处指门因风吹而“自动关上”。"
+      "explanation": "特指两者之间“更……的那一个”时，比较级前必须带定冠词 the，即“the + 比较级 + of the two”。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "There are two paths leading to the top of the mountain; you can take _____ of them.",
+      "question": "The young marathon runner didn't run _____ to qualify for the national team, but his courage was praised.",
       "options": {
-        "A": "either",
-        "B": "neither",
-        "C": "none",
-        "D": "all"
+        "A": "enough fast",
+        "B": "fast enough",
+        "C": "enough faster",
+        "D": "faster enough"
       },
-      "answer": "A",
-      "explanation": "两者中“任意一个”用 either；both 表示“两者都”；none/all 用于三者及以上。句意表示两条山路走任意一条均可到达山顶。"
+      "answer": "B",
+      "explanation": "enough 修饰形容词或副词时必须后置，即“形容词/副词 + enough”。此处修饰副词 fast，故用 fast enough。"
     }
   ]
 }
