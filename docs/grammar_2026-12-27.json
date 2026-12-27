@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-27",
+  "target_audience": "Primary & Secondary School (Ages 9-17)",
+  "topic": "主谓一致全景突破 (Subject-Verb Agreement: From Basic Rules to Advanced Exam Traps)",
+  "teaching_notes": "1. 【核心概念】：主谓一致就像是主语和谓语动词在跳双人舞，两者必须“步调一致”！主语是单数，谓语动词就用单数形式；主语是复数，谓语动词就用复数形式。\n2. 【语法公式与口诀】：\n   ① 基础律：单对单，复对复（He runs vs. They run）。\n   ② 就近律：Either...or... / Neither...nor... / Not only...but also... 看靠动词最近的主语！\n   ③ 主导律：with / together with / as well as / along with 连主语，谓语全看最前头！\n   ④ 抽象律：动名词短语/时间/距离/金钱做整体，谓语一律用单数！\n3. 【中小学生易错点】：\n   - 误区1：看到“One of the + 复数名词”就用复数动词（其实核心是 One，要用单数！）。\n   - 误区2：看到 together with 以为是两人相加用复数（实际前面的词才是主语）。\n   - 误区3：混淆 a number of（许多，接复数动词）与 the number of（……的数量，接单数动词）。\n4. 【经典例句】：\n   - Neither Tom nor his sisters are going to the party.（既不是汤姆也不是他的姐妹们去参加聚会。）\n   - The teacher, together with his students, is visiting the museum.（老师和他的学生们正在参观博物馆。）\n   - One of my best friends lives in London.（我最好的朋友之一住在伦敦。）",
+  "questions": [
+    {
+      "id": 1,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "She ______ to school on foot every morning.",
+      "options": {
+        "A": "going",
+        "B": "go",
+        "C": "goes",
+        "D": "gone"
+      },
+      "answer": "C",
+      "explanation": "主语 She 是第三人称单数，一般现在时中谓语动词须用单数形式 goes。"
+    },
+    {
+      "id": 2,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "There ______ many red apples on the wooden table.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "be",
+        "D": "was"
+      },
+      "answer": "B",
+      "explanation": "There be 句型遵循“就近原则”，后面的名词短语 many red apples 是复数，故 be 动词用 are。"
+    },
+    {
+      "id": 3,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "My brother and I ______ playing soccer in the park right now.",
+      "options": {
+        "A": "am",
+        "B": "is",
+        "C": "be",
+        "D": "are"
+      },
+      "answer": "D",
+      "explanation": "and 连接两个并列主语 My brother and I，表示两个人（复数概念），故 be 动词用 are。"
+    },
+    {
+      "id": 4,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Everyone in our classroom ______ listening to the teacher attentively.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "am",
+        "D": "be"
+      },
+      "answer": "A",
+      "explanation": "不定代词 Everyone 做主语时视作单数，谓语动词用 is。"
+    },
+    {
+      "id": 5,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Drinking fresh milk every day ______ good for growing children.",
+      "options": {
+        "A": "are",
+        "B": "be",
+        "C": "is",
+        "D": "were"
+      },
+      "answer": "C",
+      "explanation": "动名词短语 Drinking fresh milk... 做主语表示一件具体的事，视作单数，谓语用 is。"
+    },
+    {
+      "id": 6,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "One of the storybooks ______ missing from the school library.",
+      "options": {
+        "A": "are",
+        "B": "is",
+        "C": "be",
+        "D": "were"
+      },
+      "answer": "B",
+      "explanation": "“One of + 复数名词”结构中，句子的真正主语是 One（单数），故谓语动词用 is。"
+    },
+    {
+      "id": 7,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Neither Lucy nor Lily ______ eating carrots.",
+      "options": {
+        "A": "likes",
+        "B": "like",
+        "C": "liking",
+        "D": "to like"
+      },
+      "answer": "A",
+      "explanation": "neither...nor... 连接两个主语时遵循“就近原则”，靠近动词的主语 Lily 是单数，动词用 likes。"
+    },
+    {
+      "id": 8,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The news about the space station ______ very exciting to the students.",
+      "options": {
+        "A": "are",
+        "B": "were",
+        "C": "be",
+        "D": "is"
+      },
+      "answer": "D",
+      "explanation": "news（新闻、消息）是不可数名词，做主语时谓语动词须用单数 is。"
+    },
+    {
+      "id": 9,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Both Tim and Ben ______ interested in drawing cartoon animals.",
+      "options": {
+        "A": "is",
+        "B": "am",
+        "C": "are",
+        "D": "be"
+      },
+      "answer": "C",
+      "explanation": "both...and... 连接两个并列主语，总是表达复数含义，故谓语动词用 are。"
+    },
+    {
+      "id": 10,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Ten dollars ______ enough for me to buy this lovely notebook.",
+      "options": {
+        "A": "are",
+        "B": "be",
+        "C": "were",
+        "D": "is"
+      },
+      "answer": "D",
+      "explanation": "表示金钱、时间、距离等数量词做主语时，通常看作一个整体概念，谓语动词用单数 is。"
+    },
+    {
+      "id": 11,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Either you or your friend ______ to clean the blackboard after class.",
+      "options": {
+        "A": "need",
+        "B": "needs",
+        "C": "needing",
+        "D": "to need"
+      },
+      "answer": "B",
+      "explanation": "either...or... 遵循“就近原则”，靠近动词的主语 your friend 为第三人称单数，故谓语动词用 needs。"
+    },
+    {
+      "id": 12,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The mother dog, as well as its puppies, ______ running happily in the garden.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "be",
+        "D": "were"
+      },
+      "answer": "A",
+      "explanation": "当主语后跟 as well as 引出的短语时，谓语动词与前面的主语（The mother dog，单数）保持一致，故选 is。"
+    },
+    {
+      "id": 13,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Every boy and every girl in our school ______ a blue uniform.",
+      "options": {
+        "A": "wear",
+        "B": "wears",
+        "C": "wearing",
+        "D": "to wear"
+      },
+      "answer": "B",
+      "explanation": "由 every... and every... 连接两个名词时，强调“每一个”，谓语动词须用单数 wears。"
+    },
+    {
+      "id": 14,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Playing video games for hours ______ bad for your eyesight.",
+      "options": {
+        "A": "are",
+        "B": "am",
+        "C": "is",
+        "D": "be"
+      },
+      "answer": "C",
+      "explanation": "动名词短语 Playing video games 做主语，看作单数抽象行为，谓语动词用 is。"
+    },
+    {
+      "id": 15,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Two hours ______ a very long time for a small child to sit quietly.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "be",
+        "D": "were"
+      },
+      "answer": "A",
+      "explanation": "Two hours 表示一段时间，作为整体概念做主语，谓语动词用单数 is。"
+    },
+    {
+      "id": 16,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "A large number of students ______ participating in the competition, but the number of winners ______ quite small.",
+      "options": {
+        "A": "are; is",
+        "B": "is; are",
+        "C": "is; is",
+        "D": "are; are"
+      },
+      "answer": "A",
+      "explanation": "a number of + 复数名词 表示“许多……”，谓语用复数（are）；the number of + 复数名词 表示“……的数量”，谓语用单数（is）。"
+    },
+    {
+      "id": 17,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Not only the head coach but also the basketball players ______ thrilled about the unexpected championship victory.",
+      "options": {
+        "A": "was",
+        "B": "were",
+        "C": "is",
+        "D": "has"
+      },
+      "answer": "B",
+      "explanation": "not only...but also... 遵循“就近原则”，靠近谓语的主语 the basketball players 是复数，故动词用复数过去的 were。"
+    },
+    {
+      "id": 18,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The police ______ currently investigating the mysterious disappearance of the valuable artwork.",
+      "options": {
+        "A": "is",
+        "B": "was",
+        "C": "has",
+        "D": "are"
+      },
+      "answer": "D",
+      "explanation": "police 是集合名词，形式为单数，但含义恒为复数（警察们），谓语动词必须用复数 are。"
+    },
+    {
+      "id": 19,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Bread and butter ______ their daily breakfast when they lived in the countryside.",
+      "options": {
+        "A": "was",
+        "B": "were",
+        "C": "are",
+        "D": "be"
+      },
+      "answer": "A",
+      "explanation": "bread and butter（涂黄油的面包）指同一种食物/整体概念，做主语时谓语动词用单数；根据过去时境 lived，谓语用 was。"
+    },
+    {
+      "id": 20,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "About three-fourths of the earth's surface ______ covered with oceans and seas.",
+      "options": {
+        "A": "are",
+        "B": "is",
+        "C": "were",
+        "D": "be"
+      },
+      "answer": "B",
+      "explanation": "分数/百分数 + of + 名词 作主语时，谓语动词单复数取决于 of 后的名词。the earth's surface 是单数/不可数概念，故动词用 is。"
+    },
+    {
+      "id": 21,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "More than one candidate ______ failed the stringent background check.",
+      "options": {
+        "A": "have",
+        "B": "having",
+        "C": "has",
+        "D": "to have"
+      },
+      "answer": "C",
+      "explanation": "More than one + 单数名词 结构虽然表示复数意义，但语法形式上动词需与单数 candidate 保持一致，用 has。"
+    },
+    {
+      "id": 22,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Either you or Mr. Harrison ______ responsible for coordinating the upcoming annual conference.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "am",
+        "D": "be"
+      },
+      "answer": "A",
+      "explanation": "either...or... 连接主语按就近原则，离动词更近的主语是 Mr. Harrison（单数），因此谓语使用 is。"
+    },
+    {
+      "id": 23,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The family ______ passionately discussing where to spend their summer holiday, as each member has a different preference.",
+      "options": {
+        "A": "is",
+        "B": "were",
+        "C": "are",
+        "D": "has"
+      },
+      "answer": "C",
+      "explanation": "集合名词 family 强调“各个成员”（each member has a different preference），表复数含义，故谓语动词用 are。"
+    },
+    {
+      "id": 24,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Not the math teacher but the senior students ______ responsible for decorating the graduation ceremony hall.",
+      "options": {
+        "A": "is",
+        "B": "am",
+        "C": "was",
+        "D": "are"
+      },
+      "answer": "D",
+      "explanation": "not...but... 结构遵循“就近原则”，靠近动词的主语是 the senior students（复数），故谓语用 are。"
+    },
+    {
+      "id": 25,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "What the research team desperately needs at present ______ highly experienced software engineers.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "was",
+        "D": "were"
+      },
+      "answer": "B",
+      "explanation": "What 引导的主语从句做主语时，若表语为复数名词（engineers），谓语动词通常依据表语调整为复数 are。"
+    },
+    {
+      "id": 26,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Many a student ______ been inspired by Dr. Wang's remarkable speech on artificial intelligence.",
+      "options": {
+        "A": "have",
+        "B": "has",
+        "C": "having",
+        "D": "to have"
+      },
+      "answer": "B",
+      "explanation": "“Many a + 单数名词”表示“许多……”，但在语法上视为单数，谓语动词须用单数 has。"
+    },
+    {
+      "id": 27,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Fifty miles ______ considered a substantial distance to travel on foot within a single day.",
+      "options": {
+        "A": "are",
+        "B": "was",
+        "C": "is",
+        "D": "be"
+      },
+      "answer": "C",
+      "explanation": "Fifty miles 表示路程整体概念，做主语时看作单数，在描述客观事实时用单数 is。"
+    },
+    {
+      "id": 28,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "All that glitters ______ not gold, as the timeless literary quote reminds us.",
+      "options": {
+        "A": "is",
+        "B": "are",
+        "C": "be",
+        "D": "were"
+      },
+      "answer": "A",
+      "explanation": "All 做主语且指代“一切事物（单数/抽象概念）”时，谓语动词用单数 is。（谚语：发光的并不都是金子）。"
+    },
+    {
+      "id": 29,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Neither the general manager nor his assistant teachers ______ satisfied with the new overtime policy.",
+      "options": {
+        "A": "was",
+        "B": "were",
+        "C": "is",
+        "D": "has"
+      },
+      "answer": "B",
+      "explanation": "neither...nor... 就近原则，靠近谓语的主语是 assistant teachers（复数），故谓语用复数 were。"
+    },
+    {
+      "id": 30,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The principal, together with all the senior staff members, ______ going to deliver a keynote speech tomorrow.",
+      "options": {
+        "A": "are",
+        "B": "be",
+        "C": "were",
+        "D": "is"
+      },
+      "answer": "D",
+      "explanation": "主语后接 together with... 介词短语时，谓语动词只由主语 The principal（单数）决定，故选 is。"
+    }
+  ]
+}
