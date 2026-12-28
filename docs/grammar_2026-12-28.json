@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-28",
+  "target_audience": "Primary & Secondary School (Ages 9-17)",
+  "topic": "动词时态全景突破 (Verb Tenses: From Basic Present/Past to Advanced Perfect & Continuous Tenses)",
+  "teaching_notes": "1. 【核心概念】：动词时态就像一部“时间摄像机”。“时间”（过去、现在、将来）告诉我们故事发生的时刻；“状态”（一般、进行、完成）告诉我们动作是经常发生、正在进行还是已经完成。\n2. 【语法公式与口诀】：\n   - 一般现在单三变，经常习惯与客观（主语是第三人称单数时，动词需加 -s/es）；\n   - 进行时态 be + doing，正在发生别漏 be；\n   - 过去完成“过去的过去”（had + done），现在完成 has/have + done 强调对现在的影响；\n   - 主将从现：在时间/条件状语从句中，主句用将来时，从句用一般现在时。\n3. 【中小学生易错点】：\n   - 看到 look/listen/now 漏掉 be 动词（如错写成 Look! He run）；\n   - 混淆 for + 时间段与 since + 过去时间点（均常用于完成时）；\n   - 在过去时语境中误改客观真理（如错写成 Teacher said water boiled at 100℃）。\n4. 【经典例句】：\n   - Look! Tom is playing the guitar in the garden.（看！汤姆正在花园里弹吉他。——现在进行时）\n   - We have learned English for three years.（我们已经学英语三年了。——现在完成时）\n   - By the time I arrived at the station, the train had already left.（当我到达车站时，火车已经开走了。——过去完成时）",
+  "questions": [
+    {
+      "id": 1,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "My brother ___ to school by bike every morning.",
+      "options": {
+        "A": "walks",
+        "B": "walked",
+        "C": "is walking",
+        "D": "will walk"
+      },
+      "answer": "A",
+      "explanation": "句中的 every morning 提示该句描述日常习惯，应用一般现在时。主语 My brother 是第三人称单数，动词应用 walks。"
+    },
+    {
+      "id": 2,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Look! The children ___ soccer on the playground.",
+      "options": {
+        "A": "play",
+        "B": "are playing",
+        "C": "played",
+        "D": "have played"
+      },
+      "answer": "B",
+      "explanation": "提示词 Look! 表示动作正在发生，应用现在进行时，结构为 be + v-ing。主语 The children 为复数，故选 are playing。"
+    },
+    {
+      "id": 3,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "We ___ a fantastic movie at the cinema yesterday.",
+      "options": {
+        "A": "watch",
+        "B": "are watching",
+        "C": "watched",
+        "D": "will watch"
+      },
+      "answer": "C",
+      "explanation": "时间状语 yesterday 明确表示过去的时间，句子应用一般过去时。watch 的过去式为 watched。"
+    },
+    {
+      "id": 4,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "They ___ a picnic in the park tomorrow if it doesn't rain.",
+      "options": {
+        "A": "have",
+        "B": "had",
+        "C": "have had",
+        "D": "will have"
+      },
+      "answer": "D",
+      "explanation": "时间状语 tomorrow 表示将来的动作，应用一般将来时 will + 动词原形，故选 will have。"
+    },
+    {
+      "id": 5,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Listen! Someone ___ at the door.",
+      "options": {
+        "A": "is knocking",
+        "B": "knocks",
+        "C": "knocked",
+        "D": "was knocking"
+      },
+      "answer": "A",
+      "explanation": "提示词 Listen! 提醒听者注意正在发生的动作，应用现在进行时 is knocking。"
+    },
+    {
+      "id": 6,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Lucy ___ a beautiful birthday present for her mom last weekend.",
+      "options": {
+        "A": "buy",
+        "B": "bought",
+        "C": "buys",
+        "D": "is buying"
+      },
+      "answer": "B",
+      "explanation": "时间词 last weekend 提示使用一般过去时。buy 的不规则过去式为 bought。"
+    },
+    {
+      "id": 7,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "I have already ___ my homework, so I can go out now.",
+      "options": {
+        "A": "finish",
+        "B": "finishing",
+        "C": "finished",
+        "D": "finishes"
+      },
+      "answer": "C",
+      "explanation": "have + 动词过去分词（finished）构成现在完成时，表示动作在过去完成并对现在产生影响。"
+    },
+    {
+      "id": 8,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Tim usually ___ breakfast at 7:00 a.m.",
+      "options": {
+        "A": "eating",
+        "B": "eat",
+        "C": "ate",
+        "D": "eats"
+      },
+      "answer": "D",
+      "explanation": "频率副词 usually 表示经常性习惯，用一般现在时。主语 Tim 为单数第三人称，动词使用 eats。"
+    },
+    {
+      "id": 9,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "She didn't ___ to the party because she felt sick.",
+      "options": {
+        "A": "go",
+        "B": "went",
+        "C": "gone",
+        "D": "going"
+      },
+      "answer": "A",
+      "explanation": "助动词 didn't 后面必须跟动词原形 go。"
+    },
+    {
+      "id": 10,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Be quiet! The baby ___ in the bedroom.",
+      "options": {
+        "A": "sleeps",
+        "B": "is sleeping",
+        "C": "slept",
+        "D": "has slept"
+      },
+      "answer": "B",
+      "explanation": "Be quiet! 表示当前情景，提示婴儿此刻“正在睡觉”，应用现在进行时 is sleeping。"
+    },
+    {
+      "id": 11,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Look at those dark clouds! It ___ rain soon.",
+      "options": {
+        "A": "rains",
+        "B": "rained",
+        "C": "is going to",
+        "D": "was going to"
+      },
+      "answer": "C",
+      "explanation": "有明显迹象（乌云）表明即将发生的未来动作，常用 be going to 表达。故选 is going to。"
+    },
+    {
+      "id": 12,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "___ you see the fireworks display last night?",
+      "options": {
+        "A": "Do",
+        "B": "Are",
+        "C": "Have",
+        "D": "Did"
+      },
+      "answer": "D",
+      "explanation": "last night 表示过去的时间，疑问句需要借助于助动词 Did 开头。"
+    },
+    {
+      "id": 13,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Have you ever ___ to Beijing before?",
+      "options": {
+        "A": "been",
+        "B": "go",
+        "C": "gone",
+        "D": "went"
+      },
+      "answer": "A",
+      "explanation": "have been to 表示“去过某地（现已返回）”，在现在完成时中常用；have gone to 则表示“去了某地（尚未回来）”。根据语境问是否有过经历，选 been。"
+    },
+    {
+      "id": 14,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The sun ___ in the east and sets in the west.",
+      "options": {
+        "A": "rose",
+        "B": "rises",
+        "C": "is rising",
+        "D": "will rise"
+      },
+      "answer": "B",
+      "explanation": "太阳东升西落属于客观真理/自然规律，必须使用一般现在时。主语 The sun 为单数，动词用 rises。"
+    },
+    {
+      "id": 15,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Right now, my sister ___ her room.",
+      "options": {
+        "A": "cleans",
+        "B": "cleaned",
+        "C": "is cleaning",
+        "D": "will clean"
+      },
+      "answer": "C",
+      "explanation": "Right now（此时此刻）要求使用现在进行时 is cleaning。"
+    },
+    {
+      "id": 16,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "While I ___ down the street, I suddenly heard a loud noise behind me.",
+      "options": {
+        "A": "walked",
+        "B": "have walked",
+        "C": "am walking",
+        "D": "was walking"
+      },
+      "answer": "D",
+      "explanation": "本题考查过去进行时与一般过去时的结合。在过去某一具体时刻正在发生的背景动作用过去进行时 was walking；突发的动作（heard）用一般过去时。"
+    },
+    {
+      "id": 17,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "By the time the police arrived, the thief ___ away.",
+      "options": {
+        "A": "had run",
+        "B": "has run",
+        "C": "ran",
+        "D": "was running"
+      },
+      "answer": "A",
+      "explanation": "By the time + 过去时间点（arrived）时，主句表示“过去的过去”，必须使用过去完成时 had + 动词过去分词（had run）。"
+    },
+    {
+      "id": 18,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "She has red eyes because she ___ for two hours.",
+      "options": {
+        "A": "cried",
+        "B": "has been crying",
+        "C": "had cried",
+        "D": "is crying"
+      },
+      "answer": "B",
+      "explanation": "动作从过去开始，持续到现在，并且对现在造成了直接影响（眼睛红了），强调动作的持续性，应用现在完成进行时 has been crying。"
+    },
+    {
+      "id": 19,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The science teacher explained to the students that water ___ at 100 degrees Celsius.",
+      "options": {
+        "A": "boiled",
+        "B": "had boiled",
+        "C": "boils",
+        "D": "is boiling"
+      },
+      "answer": "C",
+      "explanation": "考查主从句时态一致的例外原则：当宾语从句表达的是客观真理或科学事实时，无论主句是什么时态，从句都必须使用一般现在时。故选 boils。"
+    },
+    {
+      "id": 20,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "This time next week, we ___ our vacation on a sunny beach in Hawaii.",
+      "options": {
+        "A": "enjoy",
+        "B": "are enjoying",
+        "C": "have enjoyed",
+        "D": "will be enjoying"
+      },
+      "answer": "D",
+      "explanation": "This time next week（下周的这个时候）表示将来某一特定时间点正在进行的动作，应用将来进行时 will be enjoying。"
+    },
+    {
+      "id": 21,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "By the end of this year, Mr. Smith ___ English at this school for 20 years.",
+      "options": {
+        "A": "will have taught",
+        "B": "has taught",
+        "C": "had taught",
+        "D": "teaches"
+      },
+      "answer": "A",
+      "explanation": "By the end of this year（到今年年底为止）配合时间段 for 20 years，表示在将来某个时间点将要完成的动作，应用将来完成时 will have + 过去分词（will have taught）。"
+    },
+    {
+      "id": 22,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "They were exhausted when they got home because they ___ in the garden all afternoon.",
+      "options": {
+        "A": "have been working",
+        "B": "had been working",
+        "C": "were working",
+        "D": "worked"
+      },
+      "answer": "B",
+      "explanation": "描述在过去某一时刻（got home）之前一直持续进行的动作，并对过去的那个时刻造成了影响（exhausted），应用过去完成进行时 had been working。"
+    },
+    {
+      "id": 23,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "We will go for a hike as soon as the heavy rain ___.",
+      "options": {
+        "A": "will stop",
+        "B": "stopped",
+        "C": "stops",
+        "D": "has stopped"
+      },
+      "answer": "C",
+      "explanation": "在 as soon as 引导的时间状语从句中，遵循“主将从现”原则，主句用一般将来时（will go），从句应用一般现在时表示将来，主语是 third-person singular，故用 stops。"
+    },
+    {
+      "id": 24,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Great changes have taken place in my hometown since I ___ three years ago.",
+      "options": {
+        "A": "leave",
+        "B": "have left",
+        "C": "had left",
+        "D": "left"
+      },
+      "answer": "D",
+      "explanation": "since 引导的时间状语从句如果使用动词，从句通常用一般过去时（特定时间点），主句用现在完成时（have taken place）。"
+    },
+    {
+      "id": 25,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "He promised that he ___ us as soon as he arrived in London.",
+      "options": {
+        "A": "would call",
+        "B": "will call",
+        "C": "called",
+        "D": "had called"
+      },
+      "answer": "A",
+      "explanation": "主句谓语动词 promised 是过去时，宾语从句表示从过去看将要发生的动作，需使用过去将来时 would + 动词原形（would call）。"
+    },
+    {
+      "id": 26,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "I ___ this difficult math problem now; thank you for your explanation.",
+      "options": {
+        "A": "am understanding",
+        "B": "understand",
+        "C": "have understood",
+        "D": "was understanding"
+      },
+      "answer": "B",
+      "explanation": "understand 是状态动词（表示心理/思维状态），通常不用于进行时态。即便有 now，也应用一般现在时 understand。"
+    },
+    {
+      "id": 27,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Hardly had the meeting started when the phone ___.",
+      "options": {
+        "A": "had rung",
+        "B": "was ringing",
+        "C": "rang",
+        "D": "rings"
+      },
+      "answer": "C",
+      "explanation": "考查固定句型“Hardly had + 主语 + done + when + 主语 + did”（一……就……）。when 从句的动作发生在过去，应用一般过去时 rang。"
+    },
+    {
+      "id": 28,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "It is the second time that he ___ the national singing competition.",
+      "options": {
+        "A": "wins",
+        "B": "won",
+        "C": "had won",
+        "D": "has won"
+      },
+      "answer": "D",
+      "explanation": "在“It is the first/second... time that...”句型中，that 从句的谓语动词必须使用现在完成时（has won）。若主句是 It was...，则从句用过去完成时。"
+    },
+    {
+      "id": 29,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "While my mother was cooking dinner in the kitchen, my father ___ the daily news on TV.",
+      "options": {
+        "A": "was watching",
+        "B": "watched",
+        "C": "has watched",
+        "D": "had watched"
+      },
+      "answer": "A",
+      "explanation": "While 连接两个在过去同时进行的持续性动作，主从句均可用过去进行时。故选 was watching。"
+    },
+    {
+      "id": 30,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "— Where is Mark?\n— He ___ to the library and won't be back until 5 p.m.",
+      "options": {
+        "A": "has been",
+        "B": "has gone",
+        "C": "went",
+        "D": "had gone"
+      },
+      "answer": "B",
+      "explanation": "have gone to 表示“去了某地（目前还没回来）”；have been to 表示“去过某地（现在人在此处）”。答语提到“直到下午5点才回来”，说明人还在图书馆，故选 has gone。"
+    }
+  ]
+}
