@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "动词时态全景突破 (Verb Tenses: From Basic Present/Past to Advanced Perfect & Continuous Tenses)",
-  "teaching_notes": "1. 【核心概念】：动词时态就像一部“时间摄像机”。“时间”（过去、现在、将来）告诉我们故事发生的时刻；“状态”（一般、进行、完成）告诉我们动作是经常发生、正在进行还是已经完成。\n2. 【语法公式与口诀】：\n   - 一般现在单三变，经常习惯与客观（主语是第三人称单数时，动词需加 -s/es）；\n   - 进行时态 be + doing，正在发生别漏 be；\n   - 过去完成“过去的过去”（had + done），现在完成 has/have + done 强调对现在的影响；\n   - 主将从现：在时间/条件状语从句中，主句用将来时，从句用一般现在时。\n3. 【中小学生易错点】：\n   - 看到 look/listen/now 漏掉 be 动词（如错写成 Look! He run）；\n   - 混淆 for + 时间段与 since + 过去时间点（均常用于完成时）；\n   - 在过去时语境中误改客观真理（如错写成 Teacher said water boiled at 100℃）。\n4. 【经典例句】：\n   - Look! Tom is playing the guitar in the garden.（看！汤姆正在花园里弹吉他。——现在进行时）\n   - We have learned English for three years.（我们已经学英语三年了。——现在完成时）\n   - By the time I arrived at the station, the train had already left.（当我到达车站时，火车已经开走了。——过去完成时）",
+  "topic": "状语从句与连词全景突破 (Adverbial Clauses & Conjunctions: From Basic Joining Words to Advanced Complex Clauses)",
+  "teaching_notes": "1. 【核心概念】：状语从句就像给句子加上“说明书”，用特定的从属连词把主句和从句连在一起，用来交代时间、原因、条件、结果、目的或让步（如：什么时候做？为什么做？在什么条件下做？）。\n2. 【语法公式与口诀】：主句 + 从属连词 (when / because / if / although / so that / unless...) + 状语从句。记忆口诀：“从句前面带连词，主从时态要注意；if/when/as soon as表将来，主将从现别忘记！”\n3. 【中小学易错点】：\n   ① 连词双用（汉语思维陷阱）：because 和 so 不能连用！although/though 和 but 不能连用！二者只能择其一。\n   ② 时态混淆（主将从现）：在时间、条件状语从句中，主句用一般将来时（will do），从句必须用一般现在时表将来。\n   ③ 状语从句倒装压轴：Hardly...when..., No sooner...than..., Not until... 位于句首时，主句要用部分倒装（助动词/情态动词提到主语前）。\n4. 【经典例句】：\n   ① I will call you **as soon as** I arrive in Beijing. (我一到北京就给你打电话。[时间状语从句·主将从现])\n   ② **Although** he was very tired, he still finished his homework. (尽管他很累，但他依然完成了作业。[让步状语从句·不与but连用])\n   ③ Take an umbrella with you **in case** it rains. (带上伞，以防下雨。[条件/目的状语从句])",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "My brother ___ to school by bike every morning.",
+      "question": "I usually wash my hands _____ I eat dinner.",
       "options": {
-        "A": "walks",
-        "B": "walked",
-        "C": "is walking",
-        "D": "will walk"
+        "A": "because",
+        "B": "before",
+        "C": "so",
+        "D": "but"
       },
-      "answer": "A",
-      "explanation": "句中的 every morning 提示该句描述日常习惯，应用一般现在时。主语 My brother 是第三人称单数，动词应用 walks。"
+      "answer": "B",
+      "explanation": "本题考查时间状语从句。句意为“我通常在吃晚饭‘之前’洗手”。before 意为“在……之前”，引导时间状语从句。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Look! The children ___ soccer on the playground.",
+      "question": "Tim didn't go to school yesterday _____ he had a high fever.",
       "options": {
-        "A": "play",
-        "B": "are playing",
-        "C": "played",
-        "D": "have played"
+        "A": "so",
+        "B": "but",
+        "C": "because",
+        "D": "or"
       },
-      "answer": "B",
-      "explanation": "提示词 Look! 表示动作正在发生，应用现在进行时，结构为 be + v-ing。主语 The children 为复数，故选 are playing。"
+      "answer": "C",
+      "explanation": "本题考查原因状语从句。句意为“蒂姆昨天没去上学，‘因为’他发高烧了”。because 引导原因状语从句，表达直接原因。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "We ___ a fantastic movie at the cinema yesterday.",
+      "question": "_____ it was raining heavily, the boys kept playing football outside.",
       "options": {
-        "A": "watch",
-        "B": "are watching",
-        "C": "watched",
-        "D": "will watch"
+        "A": "Because",
+        "B": "So",
+        "C": "If",
+        "D": "Although"
       },
-      "answer": "C",
-      "explanation": "时间状语 yesterday 明确表示过去的时间，句子应用一般过去时。watch 的过去式为 watched。"
+      "answer": "D",
+      "explanation": "本题考查让步状语从句。句意为“‘虽然’雨下得很大，男孩子们依然继续在户外踢足球”。Although 表示“虽然，尽管”，引导让步状语从句；注意：Although 不能与 but 连用。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "They ___ a picnic in the park tomorrow if it doesn't rain.",
+      "question": "We will go for a picnic if it _____ sunny tomorrow.",
       "options": {
-        "A": "have",
-        "B": "had",
-        "C": "have had",
-        "D": "will have"
+        "A": "is",
+        "B": "will be",
+        "C": "was",
+        "D": "has been"
       },
-      "answer": "D",
-      "explanation": "时间状语 tomorrow 表示将来的动作，应用一般将来时 will + 动词原形，故选 will have。"
+      "answer": "A",
+      "explanation": "本题考查条件状语从句中的“主将从现”原则。if 引导条件状语从句，主句用一般将来时 (will go)，从句表达将来时间时必须用一般现在时，主语 it 为第三人称单数，故填 is。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Listen! Someone ___ at the door.",
+      "question": "Don't forget to lock the door, _____ someone might come in.",
       "options": {
-        "A": "is knocking",
-        "B": "knocks",
-        "C": "knocked",
-        "D": "was knocking"
+        "A": "so",
+        "B": "and",
+        "C": "but",
+        "D": "or"
       },
-      "answer": "A",
-      "explanation": "提示词 Listen! 提醒听者注意正在发生的动作，应用现在进行时 is knocking。"
+      "answer": "D",
+      "explanation": "本题考查“祈使句 + or + 结果”结构。句意为“别忘了锁门，‘否则’可能会有人进来”。or 在此处表示“否则/要不然”。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Lucy ___ a beautiful birthday present for her mom last weekend.",
+      "question": "My mother was cooking dinner _____ I was doing my homework.",
       "options": {
-        "A": "buy",
-        "B": "bought",
-        "C": "buys",
-        "D": "is buying"
+        "A": "while",
+        "B": "after",
+        "C": "because",
+        "D": "so"
       },
-      "answer": "B",
-      "explanation": "时间词 last weekend 提示使用一般过去时。buy 的不规则过去式为 bought。"
+      "answer": "A",
+      "explanation": "本题考查时间状语从句。While 意为“当……的时候”，侧重于两个动作同时发生，且从句谓语动词通常为延续性动词（was doing）。句意：“当我在做作业时，妈妈正在做晚饭。”"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I have already ___ my homework, so I can go out now.",
+      "question": "The box was _____ heavy that the little girl couldn't carry it.",
       "options": {
-        "A": "finish",
-        "B": "finishing",
-        "C": "finished",
-        "D": "finishes"
+        "A": "very",
+        "B": "so",
+        "C": "such",
+        "D": "too"
       },
-      "answer": "C",
-      "explanation": "have + 动词过去分词（finished）构成现在完成时，表示动作在过去完成并对现在产生影响。"
+      "answer": "B",
+      "explanation": "本题考查结果状语从句固定搭配 so...that...。“so + 形容词/副词 + that 从句”表示“如此……以至于……”。heavy 是形容词，故用 so修饰。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Tim usually ___ breakfast at 7:00 a.m.",
+      "question": "Please turn off the computer _____ you leave the room.",
       "options": {
-        "A": "eating",
-        "B": "eat",
-        "C": "ate",
-        "D": "eats"
+        "A": "so",
+        "B": "although",
+        "C": "before",
+        "D": "because"
       },
-      "answer": "D",
-      "explanation": "频率副词 usually 表示经常性习惯，用一般现在时。主语 Tim 为单数第三人称，动词使用 eats。"
+      "answer": "C",
+      "explanation": "本题考查时间状语从句。句意为“请在你离开房间‘之前’关掉电脑”。before 引导时间状语从句。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "She didn't ___ to the party because she felt sick.",
+      "question": "He saved his pocket money _____ he could buy a new storybook.",
       "options": {
-        "A": "go",
-        "B": "went",
-        "C": "gone",
-        "D": "going"
+        "A": "because of",
+        "B": "although",
+        "C": "so that",
+        "D": "until"
       },
-      "answer": "A",
-      "explanation": "助动词 didn't 后面必须跟动词原形 go。"
+      "answer": "C",
+      "explanation": "本题考查目的状语从句。so that 意为“为了，以便”，后面接从句表示目的。句意：“他存下零花钱，‘以便’能够买一本新故事书。”"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Be quiet! The baby ___ in the bedroom.",
+      "question": "The little boy didn't stop crying _____ his mother gave him some candy.",
       "options": {
-        "A": "sleeps",
-        "B": "is sleeping",
-        "C": "slept",
-        "D": "has slept"
+        "A": "since",
+        "B": "if",
+        "C": "although",
+        "D": "until"
       },
-      "answer": "B",
-      "explanation": "Be quiet! 表示当前情景，提示婴儿此刻“正在睡觉”，应用现在进行时 is sleeping。"
+      "answer": "D",
+      "explanation": "本题考查 not...until 结构。not...until... 意为“直到……才……”。句意：“小男孩‘直到’妈妈给了他一些糖果，‘才’停止哭泣。”"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Look at those dark clouds! It ___ rain soon.",
+      "question": "It was _____ a wonderful party that nobody wanted to leave.",
       "options": {
-        "A": "rains",
-        "B": "rained",
-        "C": "is going to",
-        "D": "was going to"
+        "A": "so",
+        "B": "such",
+        "C": "very",
+        "D": "too"
       },
-      "answer": "C",
-      "explanation": "有明显迹象（乌云）表明即将发生的未来动作，常用 be going to 表达。故选 is going to。"
+      "answer": "B",
+      "explanation": "本题考查结果状语从句 such...that...。固定结构为：such + a/an + 形容词 + 可数名词单数 + that 从句，表示“如此棒的一个派对，以至于没有人想离开”。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "___ you see the fireworks display last night?",
+      "question": "You will fail the exam _____ you start studying right now.",
       "options": {
-        "A": "Do",
-        "B": "Are",
-        "C": "Have",
-        "D": "Did"
+        "A": "unless",
+        "B": "because",
+        "C": "if",
+        "D": "so"
       },
-      "answer": "D",
-      "explanation": "last night 表示过去的时间，疑问句需要借助于助动词 Did 开头。"
+      "answer": "A",
+      "explanation": "本题考查条件状语从句。unless 相当于 if...not，意为“除非，如果不”。句意：“‘除非’你现在立刻开始学习，‘否则’考试就会不及格。”"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Have you ever ___ to Beijing before?",
+      "question": "Hide the gift _____ your little brother cannot find it.",
       "options": {
-        "A": "been",
-        "B": "go",
-        "C": "gone",
-        "D": "went"
+        "A": "where",
+        "B": "when",
+        "C": "why",
+        "D": "how"
       },
       "answer": "A",
-      "explanation": "have been to 表示“去过某地（现已返回）”，在现在完成时中常用；have gone to 则表示“去了某地（尚未回来）”。根据语境问是否有过经历，选 been。"
+      "explanation": "本题考查地点状语从句。where 引导地点状语从句，意为“在……的地方”。句意：“把礼物藏在小弟弟找不到的地方。”"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The sun ___ in the east and sets in the west.",
+      "question": "Tom is good at math, _____ his twin sister is talented in music.",
       "options": {
-        "A": "rose",
-        "B": "rises",
-        "C": "is rising",
-        "D": "will rise"
+        "A": "so",
+        "B": "because",
+        "C": "while",
+        "D": "unless"
       },
-      "answer": "B",
-      "explanation": "太阳东升西落属于客观真理/自然规律，必须使用一般现在时。主语 The sun 为单数，动词用 rises。"
+      "answer": "C",
+      "explanation": "本题考查对比连词/状语从句。while 可表示对比，意为“而，然而”。句意：“汤姆精通数学，‘而’他的双胞胎妹妹在音乐方面有天赋。”"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Right now, my sister ___ her room.",
+      "question": "I will give you a call as soon as the package _____.",
       "options": {
-        "A": "cleans",
-        "B": "cleaned",
-        "C": "is cleaning",
-        "D": "will clean"
+        "A": "will arrive",
+        "B": "arrived",
+        "C": "arriving",
+        "D": "arrives"
       },
-      "answer": "C",
-      "explanation": "Right now（此时此刻）要求使用现在进行时 is cleaning。"
+      "answer": "D",
+      "explanation": "本题考查 as soon as 引导的时间状语从句“主将从现”法则。主句是一般将来时 (will give)，从句主语是 the package（第三人称单数），需用一般现在时，故选 arrives。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "While I ___ down the street, I suddenly heard a loud noise behind me.",
+      "question": "_____ child as he was, he showed remarkable courage in the face of danger.",
       "options": {
-        "A": "walked",
-        "B": "have walked",
-        "C": "am walking",
-        "D": "was walking"
+        "A": "Child",
+        "B": "A child",
+        "C": "The child",
+        "D": "Children"
       },
-      "answer": "D",
-      "explanation": "本题考查过去进行时与一般过去时的结合。在过去某一具体时刻正在发生的背景动作用过去进行时 was walking；突发的动作（heard）用一般过去时。"
+      "answer": "A",
+      "explanation": "本题考查 as 引导让步状语从句的倒装结构。当名词前置到句首时，单数可数名词前必须省略冠词。公式为：“名词（无冠词）/形容词/副词 + as/though + 主语 + 谓语”。句意：“尽管他还是个孩子，但在危险面前展现出了非凡的勇气。”"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "By the time the police arrived, the thief ___ away.",
+      "question": "Hardly _____ home when the power went out due to the thunderstorm.",
       "options": {
-        "A": "had run",
-        "B": "has run",
-        "C": "ran",
-        "D": "was running"
+        "A": "I had reached",
+        "B": "did I reach",
+        "C": "had I reached",
+        "D": "I reached"
       },
-      "answer": "A",
-      "explanation": "By the time + 过去时间点（arrived）时，主句表示“过去的过去”，必须使用过去完成时 had + 动词过去分词（had run）。"
+      "answer": "C",
+      "explanation": "本题考查 Hardly...when... 结构与部分倒装。Hardly 位于句首时，主句须采用部分倒装（把助动词 had 提前至主语前），且主句动作在从句之前发生，用过去完成时。故选 C。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "She has red eyes because she ___ for two hours.",
+      "question": "Take an umbrella with you _____ it rains later this afternoon.",
       "options": {
-        "A": "cried",
-        "B": "has been crying",
-        "C": "had cried",
-        "D": "is crying"
+        "A": "so that",
+        "B": "in case",
+        "C": "as long as",
+        "D": "unless"
       },
       "answer": "B",
-      "explanation": "动作从过去开始，持续到现在，并且对现在造成了直接影响（眼睛红了），强调动作的持续性，应用现在完成进行时 has been crying。"
+      "explanation": "本题考查条件/预防状语从句。in case 意为“以防万一，假使”。句意：“带上雨伞，以防下午晚些时候下雨。”"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The science teacher explained to the students that water ___ at 100 degrees Celsius.",
+      "question": "_____ you have finished all your assignments, you may go out to play football.",
       "options": {
-        "A": "boiled",
-        "B": "had boiled",
-        "C": "boils",
-        "D": "is boiling"
+        "A": "Even if",
+        "B": "In order that",
+        "C": "So long",
+        "D": "Now that"
       },
-      "answer": "C",
-      "explanation": "考查主从句时态一致的例外原则：当宾语从句表达的是客观真理或科学事实时，无论主句是什么时态，从句都必须使用一般现在时。故选 boils。"
+      "answer": "D",
+      "explanation": "本题考查原因状语从句。Now that 意为“既然，由于”，用于说明既成事实的原因。句意：“既然你已经完成了所有作业，你可以出去踢足球了。”"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "This time next week, we ___ our vacation on a sunny beach in Hawaii.",
+      "question": "No sooner _____ than the audience burst into loud applause.",
       "options": {
-        "A": "enjoy",
-        "B": "are enjoying",
-        "C": "have enjoyed",
-        "D": "will be enjoying"
+        "A": "the singer had appeared",
+        "B": "did the singer appear",
+        "C": "had the singer appeared",
+        "D": "the singer appeared"
       },
-      "answer": "D",
-      "explanation": "This time next week（下周的这个时候）表示将来某一特定时间点正在进行的动作，应用将来进行时 will be enjoying。"
+      "answer": "C",
+      "explanation": "本题考查 No sooner...than... 句型。No sooner 置于句首时，主句需部分倒装，并使用过去完成时（had + 过去分词），从句搭配 than 加一般过去时。句意：“歌手刚一登台，观众就爆发出了热烈的掌声。”"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "By the end of this year, Mr. Smith ___ English at this school for 20 years.",
+      "question": "You can borrow my laptop _____ you promise to handle it with care and return it tomorrow.",
       "options": {
-        "A": "will have taught",
-        "B": "has taught",
-        "C": "had taught",
-        "D": "teaches"
+        "A": "as far as",
+        "B": "provided that",
+        "C": "even though",
+        "D": "so that"
       },
-      "answer": "A",
-      "explanation": "By the end of this year（到今年年底为止）配合时间段 for 20 years，表示在将来某个时间点将要完成的动作，应用将来完成时 will have + 过去分词（will have taught）。"
+      "answer": "B",
+      "explanation": "本题考查条件状语从句高阶连词。provided that（或 providing that）意为“只要，在……条件下”，相当于 as long as。句意：“你可以借用我的笔记本电脑，‘只要’你保证爱惜使用并在明天归还。”"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "They were exhausted when they got home because they ___ in the garden all afternoon.",
+      "question": "_____ hard he tried, he couldn't solve the complex physics problem within ten minutes.",
       "options": {
-        "A": "have been working",
-        "B": "had been working",
-        "C": "were working",
-        "D": "worked"
+        "A": "However",
+        "B": "Whatever",
+        "C": "Whichever",
+        "D": "Whenever"
       },
-      "answer": "B",
-      "explanation": "描述在过去某一时刻（got home）之前一直持续进行的动作，并对过去的那个时刻造成了影响（exhausted），应用过去完成进行时 had been working。"
+      "answer": "A",
+      "explanation": "本题考查让步状语从句。“However + 形容词/副词 + 主语 + 谓语”结构，相当于 No matter how。hard 为副词，前面须用 However 修饰。句意：“无论他多么努力尝试，都无法在十分钟内解出那道复杂的物理题。”"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "We will go for a hike as soon as the heavy rain ___.",
+      "question": "So fast _____ that nobody could catch up with him during the race.",
       "options": {
-        "A": "will stop",
-        "B": "stopped",
-        "C": "stops",
-        "D": "has stopped"
+        "A": "he ran",
+        "B": "he runs",
+        "C": "does he run",
+        "D": "did he run"
       },
-      "answer": "C",
-      "explanation": "在 as soon as 引导的时间状语从句中，遵循“主将从现”原则，主句用一般将来时（will go），从句应用一般现在时表示将来，主语是 third-person singular，故用 stops。"
+      "answer": "D",
+      "explanation": "本题考查“so...that...”结构中 so 位于句首引发的部分倒装。当“So + 副词”置于句首时，主句需部分倒装。主句动作发生在过去（根据 could），助动词用 did，后接动词原形 run。故选 D。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Great changes have taken place in my hometown since I ___ three years ago.",
+      "question": "Speak in a whisper _____ you should wake the sleeping baby in the next room.",
       "options": {
-        "A": "leave",
-        "B": "have left",
-        "C": "had left",
-        "D": "left"
+        "A": "so that",
+        "B": "even if",
+        "C": "for fear that",
+        "D": "as if"
       },
-      "answer": "D",
-      "explanation": "since 引导的时间状语从句如果使用动词，从句通常用一般过去时（特定时间点），主句用现在完成时（have taken place）。"
+      "answer": "C",
+      "explanation": "本题考查目的/否定结果状语从句。for fear that / lest 意为“生怕，唯恐”，从句谓语常与 (should) + 动词原形连用。句意：“小声说话，生怕吵醒隔壁房间正在睡觉的婴儿。”"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "He promised that he ___ us as soon as he arrived in London.",
+      "question": "Not until he reached the station _____ that he had left his wallet at home.",
       "options": {
-        "A": "would call",
-        "B": "will call",
-        "C": "called",
-        "D": "had called"
+        "A": "he realized",
+        "B": "did he realize",
+        "C": "he had realized",
+        "D": "had he realized"
       },
-      "answer": "A",
-      "explanation": "主句谓语动词 promised 是过去时，宾语从句表示从过去看将要发生的动作，需使用过去将来时 would + 动词原形（would call）。"
+      "answer": "B",
+      "explanation": "本题考查 Not until 位于句首的主句倒装。Not until 引导的时间状语从句置于句首时，从句不倒装，主句必须采用部分倒装（助动词 did 提前）。句意：“直到到达车站，他才意识到把钱包忘在家里了。”"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "I ___ this difficult math problem now; thank you for your explanation.",
+      "question": "He talks about Paris _____ he had lived there for years, but in fact he has never been abroad.",
       "options": {
-        "A": "am understanding",
-        "B": "understand",
-        "C": "have understood",
-        "D": "was understanding"
+        "A": "as though",
+        "B": "even though",
+        "C": "in case",
+        "D": "so that"
       },
-      "answer": "B",
-      "explanation": "understand 是状态动词（表示心理/思维状态），通常不用于进行时态。即便有 now，也应用一般现在时 understand。"
+      "answer": "A",
+      "explanation": "本题考查方式状语从句与虚拟语气。as though / as if 意为“仿佛，好像”，后面从句如果与事实相反要用虚拟语气（用 had lived 表示对过去的虚构）。句意：“谈起巴黎来，他‘就像’在那里住过多年似的，但实际上他从未出过国。”"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Hardly had the meeting started when the phone ___.",
+      "question": "_____ I respect your opinion, I cannot agree with your decision in this particular case.",
       "options": {
-        "A": "had rung",
-        "B": "was ringing",
-        "C": "rang",
-        "D": "rings"
+        "A": "As",
+        "B": "Until",
+        "C": "Once",
+        "D": "While"
       },
-      "answer": "C",
-      "explanation": "考查固定句型“Hardly had + 主语 + done + when + 主语 + did”（一……就……）。when 从句的动作发生在过去，应用一般过去时 rang。"
+      "answer": "D",
+      "explanation": "本题考查 While 引导让步状语从句高阶用法。While 置于句首时，可作连词意为“虽然，尽管”，相当于 Although/Even though。句意：“‘虽然’我尊重你的意见，但在此特殊情况下我无法同意你的决定。”"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "It is the second time that he ___ the national singing competition.",
+      "question": "_____ you make a promise to someone, you should do your best to keep it.",
       "options": {
-        "A": "wins",
-        "B": "won",
-        "C": "had won",
-        "D": "has won"
+        "A": "Unless",
+        "B": "Before",
+        "C": "Once",
+        "D": "Until"
       },
-      "answer": "D",
-      "explanation": "在“It is the first/second... time that...”句型中，that 从句的谓语动词必须使用现在完成时（has won）。若主句是 It was...，则从句用过去完成时。"
+      "answer": "C",
+      "explanation": "本题考查时间/条件状语从句。Once 用作连词时意为“一旦……就……”。句意：“‘一旦’你向别人许下承诺，就应当尽全力去兑现。”"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "While my mother was cooking dinner in the kitchen, my father ___ the daily news on TV.",
+      "question": "Such a great noise _____ that the speaker had to stop several times.",
       "options": {
-        "A": "was watching",
-        "B": "watched",
-        "C": "has watched",
-        "D": "had watched"
+        "A": "did they make",
+        "B": "they made",
+        "C": "made they",
+        "D": "they make"
       },
       "answer": "A",
-      "explanation": "While 连接两个在过去同时进行的持续性动作，主从句均可用过去进行时。故选 was watching。"
+      "explanation": "本题考查 such...that... 结构中 Such 置于句首的倒装。当“Such + 名词短语”位于句首时，主句须采用部分倒装。根据上下文时态（had to），助动词用 did，主语为 they，谓语动词还原为 make。故选 A。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "— Where is Mark?\n— He ___ to the library and won't be back until 5 p.m.",
+      "question": "I will not go to the dinner party _____ I am personally invited by the host.",
       "options": {
-        "A": "has been",
-        "B": "has gone",
-        "C": "went",
-        "D": "had gone"
+        "A": "if",
+        "B": "unless",
+        "C": "because",
+        "D": "so long as"
       },
       "answer": "B",
-      "explanation": "have gone to 表示“去了某地（目前还没回来）”；have been to 表示“去过某地（现在人在此处）”。答语提到“直到下午5点才回来”，说明人还在图书馆，故选 has gone。"
+      "explanation": "本题考查条件状语从句逻辑区分。unless 意为“除非，如果不”。句意：“我不会去参加晚宴，‘除非’主人亲自邀请我。”（即：如果主人不亲自邀请我，我就不去）。"
     }
   ]
 }
