@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "状语从句与连词全景突破 (Adverbial Clauses & Conjunctions: From Basic Joining Words to Advanced Complex Clauses)",
-  "teaching_notes": "1. 【核心概念】：状语从句就像给句子加上“说明书”，用特定的从属连词把主句和从句连在一起，用来交代时间、原因、条件、结果、目的或让步（如：什么时候做？为什么做？在什么条件下做？）。\n2. 【语法公式与口诀】：主句 + 从属连词 (when / because / if / although / so that / unless...) + 状语从句。记忆口诀：“从句前面带连词，主从时态要注意；if/when/as soon as表将来，主将从现别忘记！”\n3. 【中小学易错点】：\n   ① 连词双用（汉语思维陷阱）：because 和 so 不能连用！although/though 和 but 不能连用！二者只能择其一。\n   ② 时态混淆（主将从现）：在时间、条件状语从句中，主句用一般将来时（will do），从句必须用一般现在时表将来。\n   ③ 状语从句倒装压轴：Hardly...when..., No sooner...than..., Not until... 位于句首时，主句要用部分倒装（助动词/情态动词提到主语前）。\n4. 【经典例句】：\n   ① I will call you **as soon as** I arrive in Beijing. (我一到北京就给你打电话。[时间状语从句·主将从现])\n   ② **Although** he was very tired, he still finished his homework. (尽管他很累，但他依然完成了作业。[让步状语从句·不与but连用])\n   ③ Take an umbrella with you **in case** it rains. (带上伞，以防下雨。[条件/目的状语从句])",
+  "topic": "名词性从句全景突破 (Noun Clauses: Subject, Object, Predicative & Appositive Clauses)",
+  "teaching_notes": "1. 【核心概念】：什么是名词性从句？简单来说，就是把一个完整的句子打包当作“名词”来用，放入大句子中充当主语、宾语、表语或同位语。就像给句子穿上一件“名词外套”，让它能做名词能做的一切事情！\n2. 【语法公式与口诀】：\n   ① 引导词三家族：从句不缺成分选 that（无词义不作成分）；表“是否”选 whether/if；缺“人/物/时间/地点/原因/方式”选 wh- 疑问词（what, where, when, why, how等）。\n   ② 核心口诀：“从句一律陈述句（主语在前动词在后），主句过去从句过，客观真理用一般现在时！”\n3. 【中小学生避坑指南】：\n   ① 语序陷阱：错把疑问句语序直接塞进从句中（例如：I know where is he ❌ -> I know where he is ⭕）。\n   ② 介词避坑：介词后面只能用 whether 表示“是否”，不能用 if（例如：about whether ⭕, about if ❌）。\n   ③ 同位语 vs 定语从句：同位语从句中的 that 仅起连接作用，不充当成分；定语从句中的 that 替代先行词，在从句中做主语或宾语。\n4. 【经典例句】：\n   ① 宾语从句：I believe that hard work leads to success.（我相信勤奋会导致成功。）\n   ② 主语从句：What surprised us most was his bravery.（最让我们惊讶的是他的勇敢。）\n   ③ 同位语从句：We all heard the news that our school won the match.（我们都听到了我们学校赢得比赛的消息。）",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I usually wash my hands _____ I eat dinner.",
+      "question": "I hope _____ everyone can come to my birthday party this Saturday.",
       "options": {
-        "A": "because",
-        "B": "before",
-        "C": "so",
-        "D": "but"
+        "A": "that",
+        "B": "where",
+        "C": "what",
+        "D": "who"
       },
-      "answer": "B",
-      "explanation": "本题考查时间状语从句。句意为“我通常在吃晚饭‘之前’洗手”。before 意为“在……之前”，引导时间状语从句。"
+      "answer": "A",
+      "explanation": "考查宾语从句的引导词。hope 后接宾语从句，从句句意完整、不缺少成分，应用引导词 that，在口语中 that 常常可以省略。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Tim didn't go to school yesterday _____ he had a high fever.",
+      "question": "Excuse me, can you tell me _____ the railway station is?",
       "options": {
-        "A": "so",
-        "B": "but",
-        "C": "because",
-        "D": "or"
+        "A": "when",
+        "B": "why",
+        "C": "where",
+        "D": "who"
       },
       "answer": "C",
-      "explanation": "本题考查原因状语从句。句意为“蒂姆昨天没去上学，‘因为’他发高烧了”。because 引导原因状语从句，表达直接原因。"
+      "explanation": "考查宾语从句连接词。根据句意“你能告诉我火车站在哪里吗？”，询问地点应用疑问副词 where。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "_____ it was raining heavily, the boys kept playing football outside.",
+      "question": "Tom asked his sister _____ she liked the new storybook or not.",
       "options": {
-        "A": "Because",
-        "B": "So",
-        "C": "If",
-        "D": "Although"
+        "A": "if",
+        "B": "whether",
+        "C": "that",
+        "D": "what"
       },
-      "answer": "D",
-      "explanation": "本题考查让步状语从句。句意为“‘虽然’雨下得很大，男孩子们依然继续在户外踢足球”。Although 表示“虽然，尽管”，引导让步状语从句；注意：Although 不能与 but 连用。"
+      "answer": "B",
+      "explanation": "考查表示“是否”的宾语从句引导词。句末有 or not 时，只能用 whether，不能用 if。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "We will go for a picnic if it _____ sunny tomorrow.",
+      "question": "Do you know _____ Mr. Green will come tomorrow? In the morning or in the afternoon?",
       "options": {
-        "A": "is",
-        "B": "will be",
-        "C": "was",
-        "D": "has been"
+        "A": "where",
+        "B": "who",
+        "C": "why",
+        "D": "when"
       },
-      "answer": "A",
-      "explanation": "本题考查条件状语从句中的“主将从现”原则。if 引导条件状语从句，主句用一般将来时 (will go)，从句表达将来时间时必须用一般现在时，主语 it 为第三人称单数，故填 is。"
+      "answer": "D",
+      "explanation": "考查宾语从句疑问词的选择。根据后半句“上午还是下午？”，可知是在询问具体时间，因此选 when。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Don't forget to lock the door, _____ someone might come in.",
+      "question": "Our science teacher told us yesterday that the earth _____ around the sun.",
       "options": {
-        "A": "so",
-        "B": "and",
-        "C": "but",
-        "D": "or"
+        "A": "goes",
+        "B": "went",
+        "C": "going",
+        "D": "has gone"
       },
-      "answer": "D",
-      "explanation": "本题考查“祈使句 + or + 结果”结构。句意为“别忘了锁门，‘否则’可能会有人进来”。or 在此处表示“否则/要不然”。"
+      "answer": "A",
+      "explanation": "考查宾语从句的时态呼应与特例。虽然主句谓语 told 是一般过去时，但从句“地球绕着太阳转”是客观真理，必须保持一般现在时（goes）。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "My mother was cooking dinner _____ I was doing my homework.",
+      "question": "I don't know _____. Could you please help me?",
       "options": {
-        "A": "while",
-        "B": "after",
-        "C": "because",
-        "D": "so"
+        "A": "how can I solve the problem",
+        "B": "how I can solve problem",
+        "C": "how I can solve the problem",
+        "D": "can I solve the problem"
       },
-      "answer": "A",
-      "explanation": "本题考查时间状语从句。While 意为“当……的时候”，侧重于两个动作同时发生，且从句谓语动词通常为延续性动词（was doing）。句意：“当我在做作业时，妈妈正在做晚饭。”"
+      "answer": "C",
+      "explanation": "考查宾语从句的陈述语序。宾语从句必须使用陈述语序（主语在情态动词/助动词之前），所以排除 A 和 D；同时 problem 属于可数名词单数，前面需要冠词 the，故选 C。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The box was _____ heavy that the little girl couldn't carry it.",
+      "question": "The teacher asked us _____ we had finished our drawing homework.",
       "options": {
-        "A": "very",
-        "B": "so",
-        "C": "such",
-        "D": "too"
+        "A": "that",
+        "B": "if",
+        "C": "what",
+        "D": "where"
       },
       "answer": "B",
-      "explanation": "本题考查结果状语从句固定搭配 so...that...。“so + 形容词/副词 + that 从句”表示“如此……以至于……”。heavy 是形容词，故用 so修饰。"
+      "explanation": "考查宾语从句引导词。句意为“老师问我们是否已经完成了绘画作业”，表示疑问且没有 or not 限制，用 if 表示“是否”。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Please turn off the computer _____ you leave the room.",
+      "question": "I wonder _____ made this delicious chocolate cake. It tastes fantastic!",
       "options": {
-        "A": "so",
-        "B": "although",
-        "C": "before",
-        "D": "because"
+        "A": "what",
+        "B": "which",
+        "C": "where",
+        "D": "who"
       },
-      "answer": "C",
-      "explanation": "本题考查时间状语从句。句意为“请在你离开房间‘之前’关掉电脑”。before 引导时间状语从句。"
+      "answer": "D",
+      "explanation": "考查宾语从句引导词。从句中缺少主语，且指代做蛋糕的“人”，故选用代词 who。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "He saved his pocket money _____ he could buy a new storybook.",
+      "question": "My mother said that she _____ a new bicycle for me the next week.",
       "options": {
-        "A": "because of",
-        "B": "although",
-        "C": "so that",
-        "D": "until"
+        "A": "would buy",
+        "B": "buys",
+        "C": "will buy",
+        "D": "has bought"
       },
-      "answer": "C",
-      "explanation": "本题考查目的状语从句。so that 意为“为了，以便”，后面接从句表示目的。句意：“他存下零花钱，‘以便’能够买一本新故事书。”"
+      "answer": "A",
+      "explanation": "考查宾语从句的时态呼应。主句动词 said 是一般过去时，从句的时间状语是 the next week（从过去看将来的时间），所以用过去将来时 would buy。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The little boy didn't stop crying _____ his mother gave him some candy.",
+      "question": "Excuse me, could you tell me _____?",
       "options": {
-        "A": "since",
-        "B": "if",
-        "C": "although",
-        "D": "until"
+        "A": "where is the city library",
+        "B": "where the city library is",
+        "C": "the city library is where",
+        "D": "is where the city library"
       },
-      "answer": "D",
-      "explanation": "本题考查 not...until 结构。not...until... 意为“直到……才……”。句意：“小男孩‘直到’妈妈给了他一些糖果，‘才’停止哭泣。”"
+      "answer": "B",
+      "explanation": "考查宾语从句的陈述语序。无论主句是陈述句还是疑问句（如 could you tell me），宾语从句内部一律用“连接词 + 主语 + 谓语”的陈述语序。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "It was _____ a wonderful party that nobody wanted to leave.",
+      "question": "David wants to find out _____ his little sister is crying so loudly in the room.",
       "options": {
-        "A": "so",
-        "B": "such",
-        "C": "very",
-        "D": "too"
+        "A": "where",
+        "B": "why",
+        "C": "what",
+        "D": "who"
       },
       "answer": "B",
-      "explanation": "本题考查结果状语从句 such...that...。固定结构为：such + a/an + 形容词 + 可数名词单数 + that 从句，表示“如此棒的一个派对，以至于没有人想离开”。"
+      "explanation": "考查宾语从句引导词。根据语境“妹妹在房间里哭得这么大声”，大卫想要找出“原因”，故填 why。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "You will fail the exam _____ you start studying right now.",
+      "question": "Can you explain to the class _____ you solved this difficult math problem?",
       "options": {
-        "A": "unless",
-        "B": "because",
-        "C": "if",
-        "D": "so"
+        "A": "what",
+        "B": "which",
+        "C": "who",
+        "D": "how"
       },
-      "answer": "A",
-      "explanation": "本题考查条件状语从句。unless 相当于 if...not，意为“除非，如果不”。句意：“‘除非’你现在立刻开始学习，‘否则’考试就会不及格。”"
+      "answer": "D",
+      "explanation": "考查宾语从句引导词。句意为“你能给全班解释一下你是‘怎样’解出这道难题的吗？”，表示解题方式用 how。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Hide the gift _____ your little brother cannot find it.",
+      "question": "The little boy is asking his mom _____ bag this is on the desk.",
       "options": {
-        "A": "where",
-        "B": "when",
-        "C": "why",
-        "D": "how"
+        "A": "whose",
+        "B": "whom",
+        "C": "which",
+        "D": "where"
       },
       "answer": "A",
-      "explanation": "本题考查地点状语从句。where 引导地点状语从句，意为“在……的地方”。句意：“把礼物藏在小弟弟找不到的地方。”"
+      "explanation": "考查宾语从句定语连接词。小男孩在问这是“谁的”书包，作 bag 的定语，应用疑问代词 whose。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Tom is good at math, _____ his twin sister is talented in music.",
+      "question": "My father asked me _____ I had fed our pet dog before going to school.",
       "options": {
-        "A": "so",
-        "B": "because",
-        "C": "while",
-        "D": "unless"
+        "A": "that",
+        "B": "what",
+        "C": "whether",
+        "D": "who"
       },
       "answer": "C",
-      "explanation": "本题考查对比连词/状语从句。while 可表示对比，意为“而，然而”。句意：“汤姆精通数学，‘而’他的双胞胎妹妹在音乐方面有天赋。”"
+      "explanation": "考查宾语从句引导词。爸爸询问的是“是否”在去上学前喂了宠物狗，从句成分完整且表疑问，用 whether。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I will give you a call as soon as the package _____.",
+      "question": "Do you still remember _____ we first visited the History Museum together?",
       "options": {
-        "A": "will arrive",
-        "B": "arrived",
-        "C": "arriving",
-        "D": "arrives"
+        "A": "what",
+        "B": "when",
+        "C": "who",
+        "D": "which"
       },
-      "answer": "D",
-      "explanation": "本题考查 as soon as 引导的时间状语从句“主将从现”法则。主句是一般将来时 (will give)，从句主语是 the package（第三人称单数），需用一般现在时，故选 arrives。"
+      "answer": "B",
+      "explanation": "考查宾语从句连接副词。句意“你还记得我们第一次一起参观历史博物馆的时间吗？”，询问时间用 when。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ child as he was, he showed remarkable courage in the face of danger.",
+      "question": "_____ the school sports meeting will be held as planned depends heavily on the weather conditions tomorrow.",
       "options": {
-        "A": "Child",
-        "B": "A child",
-        "C": "The child",
-        "D": "Children"
+        "A": "That",
+        "B": "If",
+        "C": "What",
+        "D": "Whether"
       },
-      "answer": "A",
-      "explanation": "本题考查 as 引导让步状语从句的倒装结构。当名词前置到句首时，单数可数名词前必须省略冠词。公式为：“名词（无冠词）/形容词/副词 + as/though + 主语 + 谓语”。句意：“尽管他还是个孩子，但在危险面前展现出了非凡的勇气。”"
+      "answer": "D",
+      "explanation": "考查主语从句。整个句子缺少主语从句的引导词，表示“是否”。注意：if 不能引导位于句首的主语从句，只有 whether 可以，故选 D。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Hardly _____ home when the power went out due to the thunderstorm.",
+      "question": "It is generally believed _____ regular exercise combined with a balanced diet can significantly boost immunity.",
       "options": {
-        "A": "I had reached",
-        "B": "did I reach",
-        "C": "had I reached",
-        "D": "I reached"
+        "A": "that",
+        "B": "which",
+        "C": "whether",
+        "D": "what"
       },
-      "answer": "C",
-      "explanation": "本题考查 Hardly...when... 结构与部分倒装。Hardly 位于句首时，主句须采用部分倒装（把助动词 had 提前至主语前），且主句动作在从句之前发生，用过去完成时。故选 C。"
+      "answer": "A",
+      "explanation": "考查形式主语 it 结构。It is + 过去分词 + that 从句，句中的 It 为形式主语，真正的主语是后面完整陈述的表达，应用不作成分、无词义的引导词 that。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Take an umbrella with you _____ it rains later this afternoon.",
+      "question": "The main reason why he failed to pass the driving test was _____ he didn't practice enough.",
       "options": {
-        "A": "so that",
-        "B": "in case",
-        "C": "as long as",
-        "D": "unless"
+        "A": "because",
+        "B": "that",
+        "C": "why",
+        "D": "whether"
       },
       "answer": "B",
-      "explanation": "本题考查条件/预防状语从句。in case 意为“以防万一，假使”。句意：“带上雨伞，以防下午晚些时候下雨。”"
+      "explanation": "考查表语从句。句型 \"The reason (why...) is/was that...\" 属于固定的考纲重点句式，表语从句中应用 that 引导，不能用 because。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ you have finished all your assignments, you may go out to play football.",
+      "question": "There is no doubt _____ renewable energy will gradually replace traditional fossil fuels in the future.",
       "options": {
-        "A": "Even if",
-        "B": "In order that",
-        "C": "So long",
-        "D": "Now that"
+        "A": "whether",
+        "B": "if",
+        "C": "that",
+        "D": "what"
       },
-      "answer": "D",
-      "explanation": "本题考查原因状语从句。Now that 意为“既然，由于”，用于说明既成事实的原因。句意：“既然你已经完成了所有作业，你可以出去踢足球了。”"
+      "answer": "C",
+      "explanation": "考查同位语从句。固定句型 \"There is no doubt that...\"（毫无疑问……），that 引导同位语从句解释说明 doubt 的具体内容；若是肯定句 \"There is some doubt whether...\" 才会用 whether。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "No sooner _____ than the audience burst into loud applause.",
+      "question": "News came through this morning _____ our school debate team won the regional championship.",
       "options": {
-        "A": "the singer had appeared",
-        "B": "did the singer appear",
-        "C": "had the singer appeared",
-        "D": "the singer appeared"
+        "A": "which",
+        "B": "where",
+        "C": "when",
+        "D": "that"
       },
-      "answer": "C",
-      "explanation": "本题考查 No sooner...than... 句型。No sooner 置于句首时，主句需部分倒装，并使用过去完成时（had + 过去分词），从句搭配 than 加一般过去时。句意：“歌手刚一登台，观众就爆发出了热烈的掌声。”"
+      "answer": "D",
+      "explanation": "考查分隔式同位语从句。that 引导的同位语从句作抽象名词 News 的同位语，因为谓语部分 came through 较短而被迫分隔到了句末。从句成分完整且表示具体消息，用 that。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "You can borrow my laptop _____ you promise to handle it with care and return it tomorrow.",
+      "question": "The student council members are actively discussing the problem of _____ we should allocate the limited budget.",
       "options": {
-        "A": "as far as",
-        "B": "provided that",
-        "C": "even though",
-        "D": "so that"
+        "A": "if",
+        "B": "how",
+        "C": "that",
+        "D": "what"
       },
       "answer": "B",
-      "explanation": "本题考查条件状语从句高阶连词。provided that（或 providing that）意为“只要，在……条件下”，相当于 as long as。句意：“你可以借用我的笔记本电脑，‘只要’你保证爱惜使用并在明天归还。”"
+      "explanation": "考查介词后的宾语从句。介词 of 后面接宾语从句，句意为“关于我们应该‘如何’分配有限预算的问题”，表方式选 how。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ hard he tried, he couldn't solve the complex physics problem within ten minutes.",
+      "question": "_____ violates the safety regulations in the laboratory will be suspended from doing experiments immediately.",
       "options": {
-        "A": "However",
+        "A": "Whoever",
         "B": "Whatever",
-        "C": "Whichever",
-        "D": "Whenever"
+        "C": "No matter who",
+        "D": "Who"
       },
       "answer": "A",
-      "explanation": "本题考查让步状语从句。“However + 形容词/副词 + 主语 + 谓语”结构，相当于 No matter how。hard 为副词，前面须用 However 修饰。句意：“无论他多么努力尝试，都无法在十分钟内解出那道复杂的物理题。”"
+      "explanation": "考查主语从句连接代词。Whoever 相当于 Anyone who，引导主语从句并在从句中作主语，意为“无论是谁/凡是……的人”。而 no matter who 只能引导让步状语从句，不能引导名词性主语从句。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "So fast _____ that nobody could catch up with him during the race.",
+      "question": "You may select _____ path leads to the summit, but make sure you stay safe along the way.",
       "options": {
-        "A": "he ran",
-        "B": "he runs",
-        "C": "does he run",
-        "D": "did he run"
+        "A": "whatever",
+        "B": "whenever",
+        "C": "whichever",
+        "D": "no matter which"
       },
-      "answer": "D",
-      "explanation": "本题考查“so...that...”结构中 so 位于句首引发的部分倒装。当“So + 副词”置于句首时，主句需部分倒装。主句动作发生在过去（根据 could），助动词用 did，后接动词原形 run。故选 D。"
+      "answer": "C",
+      "explanation": "考查宾语从句限定词。whichever 意为“无论哪一个”，后接名词 path，在特定范围内（登顶的路）做选择。whatever 没有范围限制。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Speak in a whisper _____ you should wake the sleeping baby in the next room.",
+      "question": "The biggest challenge we are currently facing is _____ we can finish the project before the deadline.",
       "options": {
-        "A": "so that",
-        "B": "even if",
-        "C": "for fear that",
-        "D": "as if"
+        "A": "that",
+        "B": "what",
+        "C": "if",
+        "D": "whether"
       },
-      "answer": "C",
-      "explanation": "本题考查目的/否定结果状语从句。for fear that / lest 意为“生怕，唯恐”，从句谓语常与 (should) + 动词原形连用。句意：“小声说话，生怕吵醒隔壁房间正在睡觉的婴儿。”"
+      "answer": "D",
+      "explanation": "考查表语从句。在系动词 is 后面引导表语从句时，表示“是否”只能用 whether，不能用 if。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Not until he reached the station _____ that he had left his wallet at home.",
+      "question": "The manager made _____ clear to all employees that any form of cheating would be punished strictly.",
       "options": {
-        "A": "he realized",
-        "B": "did he realize",
-        "C": "he had realized",
-        "D": "had he realized"
+        "A": "it",
+        "B": "this",
+        "C": "that",
+        "D": "what"
       },
-      "answer": "B",
-      "explanation": "本题考查 Not until 位于句首的主句倒装。Not until 引导的时间状语从句置于句首时，从句不倒装，主句必须采用部分倒装（助动词 did 提前）。句意：“直到到达车站，他才意识到把钱包忘在家里了。”"
+      "answer": "A",
+      "explanation": "考查形式宾语 it 结构。make / find / think / consider + it + adj/noun + that从句。这里的 it 代替后面的 that 引导的真实宾语从句。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "He talks about Paris _____ he had lived there for years, but in fact he has never been abroad.",
+      "question": "His suggestion _____ we (should) hold a charity sale to raise money for homeless children was warmly welcomed.",
       "options": {
-        "A": "as though",
-        "B": "even though",
-        "C": "in case",
-        "D": "so that"
+        "A": "which",
+        "B": "that",
+        "C": "what",
+        "D": "whether"
       },
-      "answer": "A",
-      "explanation": "本题考查方式状语从句与虚拟语气。as though / as if 意为“仿佛，好像”，后面从句如果与事实相反要用虚拟语气（用 had lived 表示对过去的虚构）。句意：“谈起巴黎来，他‘就像’在那里住过多年似的，但实际上他从未出过国。”"
+      "answer": "B",
+      "explanation": "考查同位语从句。suggestion（建议）后面接的是同位语从句，用于解释建议的具体内容，从句结构完整，用不作成分的引导词 that。注意同位语从句中常包含 (should) + 动词原形的虚拟语气。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ I respect your opinion, I cannot agree with your decision in this particular case.",
+      "question": "I have no idea _____ he will arrive at the train station, so I have to wait here for updates.",
       "options": {
-        "A": "As",
-        "B": "Until",
-        "C": "Once",
-        "D": "While"
+        "A": "that",
+        "B": "which",
+        "C": "when",
+        "D": "why"
       },
-      "answer": "D",
-      "explanation": "本题考查 While 引导让步状语从句高阶用法。While 置于句首时，可作连词意为“虽然，尽管”，相当于 Although/Even though。句意：“‘虽然’我尊重你的意见，但在此特殊情况下我无法同意你的决定。”"
+      "answer": "C",
+      "explanation": "考查疑问词引导的同位语从句。idea 后面接同位语从句，根据上下文“我不得不在这等待更新”，可知是对他 arriving 的“时间”不清楚，故用连接副词 when。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ you make a promise to someone, you should do your best to keep it.",
+      "question": "_____ caught the attention of the audience was the young pianist's remarkable performance.",
       "options": {
-        "A": "Unless",
-        "B": "Before",
-        "C": "Once",
-        "D": "Until"
+        "A": "That",
+        "B": "It",
+        "C": "Which",
+        "D": "What"
       },
-      "answer": "C",
-      "explanation": "本题考查时间/条件状语从句。Once 用作连词时意为“一旦……就……”。句意：“‘一旦’你向别人许下承诺，就应当尽全力去兑现。”"
+      "answer": "D",
+      "explanation": "考查主语从句。所填词在主语从句中作主语，意为“……的事情/东西”，用代词 what（等于 the thing that）。that 在主语从句中不做任何成分，故不选。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Such a great noise _____ that the speaker had to stop several times.",
+      "question": "Word came _____ a famous foreign professor would visit our laboratory next Monday.",
       "options": {
-        "A": "did they make",
-        "B": "they made",
-        "C": "made they",
-        "D": "they make"
+        "A": "that",
+        "B": "which",
+        "C": "whether",
+        "D": "where"
       },
       "answer": "A",
-      "explanation": "本题考查 such...that... 结构中 Such 置于句首的倒装。当“Such + 名词短语”位于句首时，主句须采用部分倒装。根据上下文时态（had to），助动词用 did，主语为 they，谓语动词还原为 make。故选 A。"
+      "explanation": "考查同位语从句。Word 作“消息、音讯”讲时是不可数名词，后可接由 that 引导的同位语从句，说明消息的具体内容。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "I will not go to the dinner party _____ I am personally invited by the host.",
+      "question": "It matters little _____ the proposal is approved by the board or not; we must prepare a Plan B anyway.",
       "options": {
         "A": "if",
-        "B": "unless",
-        "C": "because",
-        "D": "so long as"
+        "B": "whether",
+        "C": "that",
+        "D": "what"
       },
       "answer": "B",
-      "explanation": "本题考查条件状语从句逻辑区分。unless 意为“除非，如果不”。句意：“我不会去参加晚宴，‘除非’主人亲自邀请我。”（即：如果主人不亲自邀请我，我就不去）。"
+      "explanation": "考查形式主语与 whether... or not 结构。句中的 It 是形式主语，真正的主语是后面的从句。因句中有 or not，且表示“是否”，故填 whether。"
     }
   ]
 }

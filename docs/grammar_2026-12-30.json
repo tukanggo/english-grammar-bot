@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-30",
+  "target_audience": "Primary & Secondary School (Ages 9-17)",
+  "topic": "名词性从句全景突破 (Noun Clauses: Subject, Object, Predicative & Appositive Clauses)",
+  "teaching_notes": "1. 【核心概念】：什么是名词性从句？简单来说，就是把一个完整的句子打包当作“名词”来用，放入大句子中充当主语、宾语、表语或同位语。就像给句子穿上一件“名词外套”，让它能做名词能做的一切事情！\n2. 【语法公式与口诀】：\n   ① 引导词三家族：从句不缺成分选 that（无词义不作成分）；表“是否”选 whether/if；缺“人/物/时间/地点/原因/方式”选 wh- 疑问词（what, where, when, why, how等）。\n   ② 核心口诀：“从句一律陈述句（主语在前动词在后），主句过去从句过，客观真理用一般现在时！”\n3. 【中小学生避坑指南】：\n   ① 语序陷阱：错把疑问句语序直接塞进从句中（例如：I know where is he ❌ -> I know where he is ⭕）。\n   ② 介词避坑：介词后面只能用 whether 表示“是否”，不能用 if（例如：about whether ⭕, about if ❌）。\n   ③ 同位语 vs 定语从句：同位语从句中的 that 仅起连接作用，不充当成分；定语从句中的 that 替代先行词，在从句中做主语或宾语。\n4. 【经典例句】：\n   ① 宾语从句：I believe that hard work leads to success.（我相信勤奋会导致成功。）\n   ② 主语从句：What surprised us most was his bravery.（最让我们惊讶的是他的勇敢。）\n   ③ 同位语从句：We all heard the news that our school won the match.（我们都听到了我们学校赢得比赛的消息。）",
+  "questions": [
+    {
+      "id": 1,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "I hope _____ everyone can come to my birthday party this Saturday.",
+      "options": {
+        "A": "that",
+        "B": "where",
+        "C": "what",
+        "D": "who"
+      },
+      "answer": "A",
+      "explanation": "考查宾语从句的引导词。hope 后接宾语从句，从句句意完整、不缺少成分，应用引导词 that，在口语中 that 常常可以省略。"
+    },
+    {
+      "id": 2,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Excuse me, can you tell me _____ the railway station is?",
+      "options": {
+        "A": "when",
+        "B": "why",
+        "C": "where",
+        "D": "who"
+      },
+      "answer": "C",
+      "explanation": "考查宾语从句连接词。根据句意“你能告诉我火车站在哪里吗？”，询问地点应用疑问副词 where。"
+    },
+    {
+      "id": 3,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Tom asked his sister _____ she liked the new storybook or not.",
+      "options": {
+        "A": "if",
+        "B": "whether",
+        "C": "that",
+        "D": "what"
+      },
+      "answer": "B",
+      "explanation": "考查表示“是否”的宾语从句引导词。句末有 or not 时，只能用 whether，不能用 if。"
+    },
+    {
+      "id": 4,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Do you know _____ Mr. Green will come tomorrow? In the morning or in the afternoon?",
+      "options": {
+        "A": "where",
+        "B": "who",
+        "C": "why",
+        "D": "when"
+      },
+      "answer": "D",
+      "explanation": "考查宾语从句疑问词的选择。根据后半句“上午还是下午？”，可知是在询问具体时间，因此选 when。"
+    },
+    {
+      "id": 5,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Our science teacher told us yesterday that the earth _____ around the sun.",
+      "options": {
+        "A": "goes",
+        "B": "went",
+        "C": "going",
+        "D": "has gone"
+      },
+      "answer": "A",
+      "explanation": "考查宾语从句的时态呼应与特例。虽然主句谓语 told 是一般过去时，但从句“地球绕着太阳转”是客观真理，必须保持一般现在时（goes）。"
+    },
+    {
+      "id": 6,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "I don't know _____. Could you please help me?",
+      "options": {
+        "A": "how can I solve the problem",
+        "B": "how I can solve problem",
+        "C": "how I can solve the problem",
+        "D": "can I solve the problem"
+      },
+      "answer": "C",
+      "explanation": "考查宾语从句的陈述语序。宾语从句必须使用陈述语序（主语在情态动词/助动词之前），所以排除 A 和 D；同时 problem 属于可数名词单数，前面需要冠词 the，故选 C。"
+    },
+    {
+      "id": 7,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The teacher asked us _____ we had finished our drawing homework.",
+      "options": {
+        "A": "that",
+        "B": "if",
+        "C": "what",
+        "D": "where"
+      },
+      "answer": "B",
+      "explanation": "考查宾语从句引导词。句意为“老师问我们是否已经完成了绘画作业”，表示疑问且没有 or not 限制，用 if 表示“是否”。"
+    },
+    {
+      "id": 8,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "I wonder _____ made this delicious chocolate cake. It tastes fantastic!",
+      "options": {
+        "A": "what",
+        "B": "which",
+        "C": "where",
+        "D": "who"
+      },
+      "answer": "D",
+      "explanation": "考查宾语从句引导词。从句中缺少主语，且指代做蛋糕的“人”，故选用代词 who。"
+    },
+    {
+      "id": 9,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "My mother said that she _____ a new bicycle for me the next week.",
+      "options": {
+        "A": "would buy",
+        "B": "buys",
+        "C": "will buy",
+        "D": "has bought"
+      },
+      "answer": "A",
+      "explanation": "考查宾语从句的时态呼应。主句动词 said 是一般过去时，从句的时间状语是 the next week（从过去看将来的时间），所以用过去将来时 would buy。"
+    },
+    {
+      "id": 10,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Excuse me, could you tell me _____?",
+      "options": {
+        "A": "where is the city library",
+        "B": "where the city library is",
+        "C": "the city library is where",
+        "D": "is where the city library"
+      },
+      "answer": "B",
+      "explanation": "考查宾语从句的陈述语序。无论主句是陈述句还是疑问句（如 could you tell me），宾语从句内部一律用“连接词 + 主语 + 谓语”的陈述语序。"
+    },
+    {
+      "id": 11,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "David wants to find out _____ his little sister is crying so loudly in the room.",
+      "options": {
+        "A": "where",
+        "B": "why",
+        "C": "what",
+        "D": "who"
+      },
+      "answer": "B",
+      "explanation": "考查宾语从句引导词。根据语境“妹妹在房间里哭得这么大声”，大卫想要找出“原因”，故填 why。"
+    },
+    {
+      "id": 12,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Can you explain to the class _____ you solved this difficult math problem?",
+      "options": {
+        "A": "what",
+        "B": "which",
+        "C": "who",
+        "D": "how"
+      },
+      "answer": "D",
+      "explanation": "考查宾语从句引导词。句意为“你能给全班解释一下你是‘怎样’解出这道难题的吗？”，表示解题方式用 how。"
+    },
+    {
+      "id": 13,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The little boy is asking his mom _____ bag this is on the desk.",
+      "options": {
+        "A": "whose",
+        "B": "whom",
+        "C": "which",
+        "D": "where"
+      },
+      "answer": "A",
+      "explanation": "考查宾语从句定语连接词。小男孩在问这是“谁的”书包，作 bag 的定语，应用疑问代词 whose。"
+    },
+    {
+      "id": 14,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "My father asked me _____ I had fed our pet dog before going to school.",
+      "options": {
+        "A": "that",
+        "B": "what",
+        "C": "whether",
+        "D": "who"
+      },
+      "answer": "C",
+      "explanation": "考查宾语从句引导词。爸爸询问的是“是否”在去上学前喂了宠物狗，从句成分完整且表疑问，用 whether。"
+    },
+    {
+      "id": 15,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Do you still remember _____ we first visited the History Museum together?",
+      "options": {
+        "A": "what",
+        "B": "when",
+        "C": "who",
+        "D": "which"
+      },
+      "answer": "B",
+      "explanation": "考查宾语从句连接副词。句意“你还记得我们第一次一起参观历史博物馆的时间吗？”，询问时间用 when。"
+    },
+    {
+      "id": 16,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "_____ the school sports meeting will be held as planned depends heavily on the weather conditions tomorrow.",
+      "options": {
+        "A": "That",
+        "B": "If",
+        "C": "What",
+        "D": "Whether"
+      },
+      "answer": "D",
+      "explanation": "考查主语从句。整个句子缺少主语从句的引导词，表示“是否”。注意：if 不能引导位于句首的主语从句，只有 whether 可以，故选 D。"
+    },
+    {
+      "id": 17,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "It is generally believed _____ regular exercise combined with a balanced diet can significantly boost immunity.",
+      "options": {
+        "A": "that",
+        "B": "which",
+        "C": "whether",
+        "D": "what"
+      },
+      "answer": "A",
+      "explanation": "考查形式主语 it 结构。It is + 过去分词 + that 从句，句中的 It 为形式主语，真正的主语是后面完整陈述的表达，应用不作成分、无词义的引导词 that。"
+    },
+    {
+      "id": 18,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The main reason why he failed to pass the driving test was _____ he didn't practice enough.",
+      "options": {
+        "A": "because",
+        "B": "that",
+        "C": "why",
+        "D": "whether"
+      },
+      "answer": "B",
+      "explanation": "考查表语从句。句型 \"The reason (why...) is/was that...\" 属于固定的考纲重点句式，表语从句中应用 that 引导，不能用 because。"
+    },
+    {
+      "id": 19,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "There is no doubt _____ renewable energy will gradually replace traditional fossil fuels in the future.",
+      "options": {
+        "A": "whether",
+        "B": "if",
+        "C": "that",
+        "D": "what"
+      },
+      "answer": "C",
+      "explanation": "考查同位语从句。固定句型 \"There is no doubt that...\"（毫无疑问……），that 引导同位语从句解释说明 doubt 的具体内容；若是肯定句 \"There is some doubt whether...\" 才会用 whether。"
+    },
+    {
+      "id": 20,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "News came through this morning _____ our school debate team won the regional championship.",
+      "options": {
+        "A": "which",
+        "B": "where",
+        "C": "when",
+        "D": "that"
+      },
+      "answer": "D",
+      "explanation": "考查分隔式同位语从句。that 引导的同位语从句作抽象名词 News 的同位语，因为谓语部分 came through 较短而被迫分隔到了句末。从句成分完整且表示具体消息，用 that。"
+    },
+    {
+      "id": 21,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The student council members are actively discussing the problem of _____ we should allocate the limited budget.",
+      "options": {
+        "A": "if",
+        "B": "how",
+        "C": "that",
+        "D": "what"
+      },
+      "answer": "B",
+      "explanation": "考查介词后的宾语从句。介词 of 后面接宾语从句，句意为“关于我们应该‘如何’分配有限预算的问题”，表方式选 how。"
+    },
+    {
+      "id": 22,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "_____ violates the safety regulations in the laboratory will be suspended from doing experiments immediately.",
+      "options": {
+        "A": "Whoever",
+        "B": "Whatever",
+        "C": "No matter who",
+        "D": "Who"
+      },
+      "answer": "A",
+      "explanation": "考查主语从句连接代词。Whoever 相当于 Anyone who，引导主语从句并在从句中作主语，意为“无论是谁/凡是……的人”。而 no matter who 只能引导让步状语从句，不能引导名词性主语从句。"
+    },
+    {
+      "id": 23,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "You may select _____ path leads to the summit, but make sure you stay safe along the way.",
+      "options": {
+        "A": "whatever",
+        "B": "whenever",
+        "C": "whichever",
+        "D": "no matter which"
+      },
+      "answer": "C",
+      "explanation": "考查宾语从句限定词。whichever 意为“无论哪一个”，后接名词 path，在特定范围内（登顶的路）做选择。whatever 没有范围限制。"
+    },
+    {
+      "id": 24,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The biggest challenge we are currently facing is _____ we can finish the project before the deadline.",
+      "options": {
+        "A": "that",
+        "B": "what",
+        "C": "if",
+        "D": "whether"
+      },
+      "answer": "D",
+      "explanation": "考查表语从句。在系动词 is 后面引导表语从句时，表示“是否”只能用 whether，不能用 if。"
+    },
+    {
+      "id": 25,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The manager made _____ clear to all employees that any form of cheating would be punished strictly.",
+      "options": {
+        "A": "it",
+        "B": "this",
+        "C": "that",
+        "D": "what"
+      },
+      "answer": "A",
+      "explanation": "考查形式宾语 it 结构。make / find / think / consider + it + adj/noun + that从句。这里的 it 代替后面的 that 引导的真实宾语从句。"
+    },
+    {
+      "id": 26,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "His suggestion _____ we (should) hold a charity sale to raise money for homeless children was warmly welcomed.",
+      "options": {
+        "A": "which",
+        "B": "that",
+        "C": "what",
+        "D": "whether"
+      },
+      "answer": "B",
+      "explanation": "考查同位语从句。suggestion（建议）后面接的是同位语从句，用于解释建议的具体内容，从句结构完整，用不作成分的引导词 that。注意同位语从句中常包含 (should) + 动词原形的虚拟语气。"
+    },
+    {
+      "id": 27,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "I have no idea _____ he will arrive at the train station, so I have to wait here for updates.",
+      "options": {
+        "A": "that",
+        "B": "which",
+        "C": "when",
+        "D": "why"
+      },
+      "answer": "C",
+      "explanation": "考查疑问词引导的同位语从句。idea 后面接同位语从句，根据上下文“我不得不在这等待更新”，可知是对他 arriving 的“时间”不清楚，故用连接副词 when。"
+    },
+    {
+      "id": 28,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "_____ caught the attention of the audience was the young pianist's remarkable performance.",
+      "options": {
+        "A": "That",
+        "B": "It",
+        "C": "Which",
+        "D": "What"
+      },
+      "answer": "D",
+      "explanation": "考查主语从句。所填词在主语从句中作主语，意为“……的事情/东西”，用代词 what（等于 the thing that）。that 在主语从句中不做任何成分，故不选。"
+    },
+    {
+      "id": 29,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Word came _____ a famous foreign professor would visit our laboratory next Monday.",
+      "options": {
+        "A": "that",
+        "B": "which",
+        "C": "whether",
+        "D": "where"
+      },
+      "answer": "A",
+      "explanation": "考查同位语从句。Word 作“消息、音讯”讲时是不可数名词，后可接由 that 引导的同位语从句，说明消息的具体内容。"
+    },
+    {
+      "id": 30,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "It matters little _____ the proposal is approved by the board or not; we must prepare a Plan B anyway.",
+      "options": {
+        "A": "if",
+        "B": "whether",
+        "C": "that",
+        "D": "what"
+      },
+      "answer": "B",
+      "explanation": "考查形式主语与 whether... or not 结构。句中的 It 是形式主语，真正的主语是后面的从句。因句中有 or not，且表示“是否”，故填 whether。"
+    }
+  ]
+}
