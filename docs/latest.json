@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "名词性从句全景突破 (Noun Clauses: Subject, Object, Predicative & Appositive Clauses)",
-  "teaching_notes": "1. 【核心概念】：什么是名词性从句？简单来说，就是把一个完整的句子打包当作“名词”来用，放入大句子中充当主语、宾语、表语或同位语。就像给句子穿上一件“名词外套”，让它能做名词能做的一切事情！\n2. 【语法公式与口诀】：\n   ① 引导词三家族：从句不缺成分选 that（无词义不作成分）；表“是否”选 whether/if；缺“人/物/时间/地点/原因/方式”选 wh- 疑问词（what, where, when, why, how等）。\n   ② 核心口诀：“从句一律陈述句（主语在前动词在后），主句过去从句过，客观真理用一般现在时！”\n3. 【中小学生避坑指南】：\n   ① 语序陷阱：错把疑问句语序直接塞进从句中（例如：I know where is he ❌ -> I know where he is ⭕）。\n   ② 介词避坑：介词后面只能用 whether 表示“是否”，不能用 if（例如：about whether ⭕, about if ❌）。\n   ③ 同位语 vs 定语从句：同位语从句中的 that 仅起连接作用，不充当成分；定语从句中的 that 替代先行词，在从句中做主语或宾语。\n4. 【经典例句】：\n   ① 宾语从句：I believe that hard work leads to success.（我相信勤奋会导致成功。）\n   ② 主语从句：What surprised us most was his bravery.（最让我们惊讶的是他的勇敢。）\n   ③ 同位语从句：We all heard the news that our school won the match.（我们都听到了我们学校赢得比赛的消息。）",
+  "topic": "直接引语与转述言语全景突破 (Direct & Indirect / Reported Speech: Statements, Questions, Commands & Advanced Reporting Verbs)",
+  "teaching_notes": "1. 【核心概念】：直接引语是“原话照搬”（带引号），转述言语（间接引语）是用自己的话“传达意思”（无引号）。就像玩传话游戏，转述时必须根据说话者的视角调整人称、时态和时空状语！\n2. 【语法公式与口诀】：转述变身“三大变”：人称跟着句意变，时态往后推一步（现在变过去，过去变过去完成），状语随之做调整！祈使句公式：tell/ask/order sb (not) to do；疑问句公式：if/whether 或特殊疑问词 + 陈述语序！\n3. 【中小学生易错点】：① 间接疑问句误用疑问语序（记住：转述句一律用主语在前、谓语在后的陈述语序！）；② 忽视“客观真理不降格”（即使主句是过去时，表示客观事实或科学真理时从句仍用一般现在时）；③ 高级转述动词固定搭配混淆（如 suggest doing, apologize for doing, accuse sb of doing）。\n4. 【经典例句】：① Direct: He said, \"I like milk.\" -> Indirect: He said that he liked milk.（他说他喜欢牛奶。） ② Direct: \"Don't shout!\" Mom said. -> Indirect: Mom told me not to shout.（妈妈叫我不要喊叫。） ③ Direct: \"Where is the library?\" Paul asked. -> Indirect: Paul asked where the library was.（保罗询问图书馆在哪里。）",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I hope _____ everyone can come to my birthday party this Saturday.",
+      "question": "Ben said, \"I am hungry.\" -> Ben said that he ______ hungry.",
       "options": {
-        "A": "that",
-        "B": "where",
-        "C": "what",
-        "D": "who"
+        "A": "was",
+        "B": "is",
+        "C": "are",
+        "D": "were"
       },
       "answer": "A",
-      "explanation": "考查宾语从句的引导词。hope 后接宾语从句，从句句意完整、不缺少成分，应用引导词 that，在口语中 that 常常可以省略。"
+      "explanation": "直接引语为主语 I + am，转述时人称变为 he，时态由一般现在时 am 推后一步变为一般过去时 was。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Excuse me, can you tell me _____ the railway station is?",
+      "question": "Lucy said, \"This is my new bike.\" -> Lucy said that that was ______ new bike.",
       "options": {
-        "A": "when",
-        "B": "why",
-        "C": "where",
-        "D": "who"
+        "A": "my",
+        "B": "her",
+        "C": "his",
+        "D": "your"
       },
-      "answer": "C",
-      "explanation": "考查宾语从句连接词。根据句意“你能告诉我火车站在哪里吗？”，询问地点应用疑问副词 where。"
+      "answer": "B",
+      "explanation": "转述露西（Lucy，女生）的话时，物主代词 my（我的）需要调整为 her（她的）。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Tom asked his sister _____ she liked the new storybook or not.",
+      "question": "Jack said, \"I will visit my grandparents today.\" -> Jack said that he would visit his grandparents ______.",
       "options": {
-        "A": "if",
-        "B": "whether",
-        "C": "that",
-        "D": "what"
+        "A": "today",
+        "B": "tomorrow",
+        "C": "that day",
+        "D": "yesterday"
       },
-      "answer": "B",
-      "explanation": "考查表示“是否”的宾语从句引导词。句末有 or not 时，只能用 whether，不能用 if。"
+      "answer": "C",
+      "explanation": "直接引语中的时间状语 today（今天）在转述言语中通常需要变化为 that day（那天）。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Do you know _____ Mr. Green will come tomorrow? In the morning or in the afternoon?",
+      "question": "The teacher said to the students, \"Open your books.\" -> The teacher told the students ______ their books.",
       "options": {
-        "A": "where",
-        "B": "who",
-        "C": "why",
-        "D": "when"
+        "A": "open",
+        "B": "opening",
+        "C": "opened",
+        "D": "to open"
       },
       "answer": "D",
-      "explanation": "考查宾语从句疑问词的选择。根据后半句“上午还是下午？”，可知是在询问具体时间，因此选 when。"
+      "explanation": "祈使句的转述句型为：tell / ask sb to do sth（叫/让某人做某事），故用动词不定式 to open。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Our science teacher told us yesterday that the earth _____ around the sun.",
+      "question": "Dad said to me, \"Don't touch the hot stove!\" -> Dad told me ______ touch the hot stove.",
       "options": {
-        "A": "goes",
-        "B": "went",
-        "C": "going",
-        "D": "has gone"
+        "A": "not to",
+        "B": "to not",
+        "C": "don't",
+        "D": "didn't"
       },
       "answer": "A",
-      "explanation": "考查宾语从句的时态呼应与特例。虽然主句谓语 told 是一般过去时，但从句“地球绕着太阳转”是客观真理，必须保持一般现在时（goes）。"
+      "explanation": "否定祈使句转述公式为：tell sb not to do sth（叫某人不要做某事），否定词 not 放在不定式符号 to 前面。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I don't know _____. Could you please help me?",
+      "question": "Mary asked me, \"Are you ready?\" -> Mary asked me ______ I was ready.",
       "options": {
-        "A": "how can I solve the problem",
-        "B": "how I can solve problem",
-        "C": "how I can solve the problem",
-        "D": "can I solve the problem"
+        "A": "that",
+        "B": "if",
+        "C": "what",
+        "D": "which"
       },
-      "answer": "C",
-      "explanation": "考查宾语从句的陈述语序。宾语从句必须使用陈述语序（主语在情态动词/助动词之前），所以排除 A 和 D；同时 problem 属于可数名词单数，前面需要冠词 the，故选 C。"
+      "answer": "B",
+      "explanation": "一般疑问句转述时，需要用 if 或 whether（是否）作为引导词，后接陈述语序。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The teacher asked us _____ we had finished our drawing homework.",
+      "question": "Tom said, \"I am playing basketball now.\" -> Tom said that he ______ basketball then.",
       "options": {
-        "A": "that",
-        "B": "if",
-        "C": "what",
-        "D": "where"
+        "A": "is playing",
+        "B": "has played",
+        "C": "was playing",
+        "D": "plays"
       },
-      "answer": "B",
-      "explanation": "考查宾语从句引导词。句意为“老师问我们是否已经完成了绘画作业”，表示疑问且没有 or not 限制，用 if 表示“是否”。"
+      "answer": "C",
+      "explanation": "直接引语为现在进行时 am playing，转述时时态后推一步变过去进行时 was playing，now 变为 then。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I wonder _____ made this delicious chocolate cake. It tastes fantastic!",
+      "question": "Lily said, \"We will have a picnic tomorrow.\" -> Lily said that they would have a picnic ______.",
       "options": {
-        "A": "what",
-        "B": "which",
-        "C": "where",
-        "D": "who"
+        "A": "yesterday",
+        "B": "last night",
+        "C": "tomorrow",
+        "D": "the next day"
       },
       "answer": "D",
-      "explanation": "考查宾语从句引导词。从句中缺少主语，且指代做蛋糕的“人”，故选用代词 who。"
+      "explanation": "直接引语中的 tomorrow（明天）转述时应相应变为 the next day 或 the following day（第二天）。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "My mother said that she _____ a new bicycle for me the next week.",
+      "question": "Peter said, \"I can swim fast.\" -> Peter said that he ______ swim fast.",
       "options": {
-        "A": "would buy",
-        "B": "buys",
-        "C": "will buy",
-        "D": "has bought"
+        "A": "could",
+        "B": "can",
+        "C": "will",
+        "D": "must"
       },
       "answer": "A",
-      "explanation": "考查宾语从句的时态呼应。主句动词 said 是一般过去时，从句的时间状语是 the next week（从过去看将来的时间），所以用过去将来时 would buy。"
+      "explanation": "情态动词 can 在主句为过去时（said）的转述句中需调整为其过去式 could。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Excuse me, could you tell me _____?",
+      "question": "She asked me, \"Where do you live?\" -> She asked me where I ______.",
       "options": {
-        "A": "where is the city library",
-        "B": "where the city library is",
-        "C": "the city library is where",
-        "D": "is where the city library"
+        "A": "do live",
+        "B": "lived",
+        "C": "did live",
+        "D": "lives"
       },
       "answer": "B",
-      "explanation": "考查宾语从句的陈述语序。无论主句是陈述句还是疑问句（如 could you tell me），宾语从句内部一律用“连接词 + 主语 + 谓语”的陈述语序。"
+      "explanation": "特殊疑问句转述时，保留特殊疑问词 where，后接陈述语序（主语 + 谓语），助动词 do 去掉，live 变过去式 lived。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "David wants to find out _____ his little sister is crying so loudly in the room.",
+      "question": "Sam said, \"I lost my key yesterday.\" -> Sam said that he had lost his key ______.",
       "options": {
-        "A": "where",
-        "B": "why",
-        "C": "what",
-        "D": "who"
+        "A": "yesterday",
+        "B": "today",
+        "C": "the day before",
+        "D": "the day after"
       },
-      "answer": "B",
-      "explanation": "考查宾语从句引导词。根据语境“妹妹在房间里哭得这么大声”，大卫想要找出“原因”，故填 why。"
+      "answer": "C",
+      "explanation": "时间状语 yesterday（昨天）转述时需变为 the day before（前一天）或 the previous day。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Can you explain to the class _____ you solved this difficult math problem?",
+      "question": "May said to Simon, \"Please help me with my math.\" -> May asked Simon ______ her with her math.",
       "options": {
-        "A": "what",
-        "B": "which",
-        "C": "who",
-        "D": "how"
+        "A": "help",
+        "B": "helps",
+        "C": "helped",
+        "D": "to help"
       },
       "answer": "D",
-      "explanation": "考查宾语从句引导词。句意为“你能给全班解释一下你是‘怎样’解出这道难题的吗？”，表示解题方式用 how。"
+      "explanation": "带有 please 的礼貌请求祈使句，转述时用 ask sb to do sth 结构。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The little boy is asking his mom _____ bag this is on the desk.",
+      "question": "The boy said, \"I will be ten years old next week.\" -> The boy said that he ______ ten years old the following week.",
       "options": {
-        "A": "whose",
-        "B": "whom",
-        "C": "which",
-        "D": "where"
+        "A": "would be",
+        "B": "will be",
+        "C": "is",
+        "D": "was"
       },
       "answer": "A",
-      "explanation": "考查宾语从句定语连接词。小男孩在问这是“谁的”书包，作 bag 的定语，应用疑问代词 whose。"
+      "explanation": "直接引语中的一般将来时 will be 在主句为过去时（said）时变过去将来时 would be。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "My father asked me _____ I had fed our pet dog before going to school.",
+      "question": "Grandpa said, \"I live here.\" -> Grandpa said that he lived ______.",
       "options": {
-        "A": "that",
-        "B": "what",
-        "C": "whether",
-        "D": "who"
+        "A": "here",
+        "B": "there",
+        "C": "where",
+        "D": "everywhere"
       },
-      "answer": "C",
-      "explanation": "考查宾语从句引导词。爸爸询问的是“是否”在去上学前喂了宠物狗，从句成分完整且表疑问，用 whether。"
+      "answer": "B",
+      "explanation": "地点副词 here（这里）在转述言语中通常变化为 there（那里）。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Do you still remember _____ we first visited the History Museum together?",
+      "question": "Anna said, \"I have already finished my homework.\" -> Anna said that she ______ already finished her homework.",
       "options": {
-        "A": "what",
-        "B": "when",
-        "C": "who",
-        "D": "which"
+        "A": "has",
+        "B": "have",
+        "C": "had",
+        "D": "having"
       },
-      "answer": "B",
-      "explanation": "考查宾语从句连接副词。句意“你还记得我们第一次一起参观历史博物馆的时间吗？”，询问时间用 when。"
+      "answer": "C",
+      "explanation": "现在完成时 have finished 在转述句中需退后一步变为过去完成时 had finished。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ the school sports meeting will be held as planned depends heavily on the weather conditions tomorrow.",
+      "question": "The geography teacher said, \"The sun rises in the east.\" -> The geography teacher explained that the sun ______ in the east.",
       "options": {
-        "A": "That",
-        "B": "If",
-        "C": "What",
-        "D": "Whether"
+        "A": "rose",
+        "B": "had risen",
+        "C": "would rise",
+        "D": "rises"
       },
       "answer": "D",
-      "explanation": "考查主语从句。整个句子缺少主语从句的引导词，表示“是否”。注意：if 不能引导位于句首的主语从句，只有 whether 可以，故选 D。"
+      "explanation": "【考纲考点·特例原则】当转述的内容是客观真理、自然规律或普遍事实时，即使主句是过去时（explained），从句依然保留一般现在时 rises，不进行时态后退。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "It is generally believed _____ regular exercise combined with a balanced diet can significantly boost immunity.",
+      "question": "Dr. Smith said to the patient, \"You had better get some rest.\" -> Dr. Smith ______ the patient to get some rest.",
       "options": {
-        "A": "that",
-        "B": "which",
-        "C": "whether",
-        "D": "what"
+        "A": "advised",
+        "B": "insisted",
+        "C": "warned",
+        "D": "demanded"
       },
       "answer": "A",
-      "explanation": "考查形式主语 it 结构。It is + 过去分词 + that 从句，句中的 It 为形式主语，真正的主语是后面完整陈述的表达，应用不作成分、无词义的引导词 that。"
+      "explanation": "【高级转述动词】had better 表示建议，转述时宜选用更精确的高级转述动词 advise sb to do sth（建议某人做某事）。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The main reason why he failed to pass the driving test was _____ he didn't practice enough.",
+      "question": "David said, \"I am sorry I missed your birthday party.\" -> David apologized to me for ______ my birthday party.",
       "options": {
-        "A": "because",
-        "B": "that",
-        "C": "why",
-        "D": "whether"
+        "A": "miss",
+        "B": "missing",
+        "C": "missed",
+        "D": "to miss"
       },
       "answer": "B",
-      "explanation": "考查表语从句。句型 \"The reason (why...) is/was that...\" 属于固定的考纲重点句式，表语从句中应用 that 引导，不能用 because。"
+      "explanation": "【转述动词搭配】apologize to sb for doing sth 为固定结构，介词 for 后面必须接动名词形式 missing。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "There is no doubt _____ renewable energy will gradually replace traditional fossil fuels in the future.",
+      "question": "Julia said, \"Let's take a taxi to the airport.\" -> Julia suggested ______ a taxi to the airport.",
       "options": {
-        "A": "whether",
-        "B": "if",
-        "C": "that",
-        "D": "what"
+        "A": "to take",
+        "B": "take",
+        "C": "taking",
+        "D": "took"
       },
       "answer": "C",
-      "explanation": "考查同位语从句。固定句型 \"There is no doubt that...\"（毫无疑问……），that 引导同位语从句解释说明 doubt 的具体内容；若是肯定句 \"There is some doubt whether...\" 才会用 whether。"
+      "explanation": "【高频易错点】suggest 的转述用法：suggest doing sth 或 suggest that sb (should) do sth，绝不可用 suggest to do sth！故填 taking。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "News came through this morning _____ our school debate team won the regional championship.",
+      "question": "The police officer said to the suspect, \"You stole the diamond ring.\" -> The officer accused the suspect ______ stealing the diamond ring.",
       "options": {
-        "A": "which",
-        "B": "where",
-        "C": "when",
-        "D": "that"
+        "A": "for",
+        "B": "with",
+        "C": "on",
+        "D": "of"
       },
       "answer": "D",
-      "explanation": "考查分隔式同位语从句。that 引导的同位语从句作抽象名词 News 的同位语，因为谓语部分 came through 较短而被迫分隔到了句末。从句成分完整且表示具体消息，用 that。"
+      "explanation": "【转述动词与介词搭配】accuse sb of doing sth 是中考/高考核心考点，意为“指控/指责某人做某事”。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The student council members are actively discussing the problem of _____ we should allocate the limited budget.",
+      "question": "He asked, \"What time does the train leave?\" -> He inquired what time the train ______.",
       "options": {
-        "A": "if",
-        "B": "how",
-        "C": "that",
-        "D": "what"
+        "A": "left",
+        "B": "did leave",
+        "C": "leaves",
+        "D": "has left"
       },
-      "answer": "B",
-      "explanation": "考查介词后的宾语从句。介词 of 后面接宾语从句，句意为“关于我们应该‘如何’分配有限预算的问题”，表方式选 how。"
+      "answer": "A",
+      "explanation": "【转述疑问句语序与时态】转述特殊疑问句须恢复陈述语序（主语 North/train + 谓语 left），原句一般现在时 does leave 转述后变一般过去时 left，否定多余助动词 did。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ violates the safety regulations in the laboratory will be suspended from doing experiments immediately.",
+      "question": "She said, \"You must hand in your assignment before 5 p.m.\" -> She insisted that we ______ hand in our assignment before 5 p.m.",
       "options": {
-        "A": "Whoever",
-        "B": "Whatever",
-        "C": "No matter who",
-        "D": "Who"
+        "A": "would",
+        "B": "must",
+        "C": "ought",
+        "D": "will"
       },
-      "answer": "A",
-      "explanation": "考查主语从句连接代词。Whoever 相当于 Anyone who，引导主语从句并在从句中作主语，意为“无论是谁/凡是……的人”。而 no matter who 只能引导让步状语从句，不能引导名词性主语从句。"
+      "answer": "B",
+      "explanation": "【情态动词转述】表规章制度、义务命令的 must 在转述句中既可保持不变（must），也可变为 had to。备选项中只有 B 选项 must 合符语法逻辑。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "You may select _____ path leads to the summit, but make sure you stay safe along the way.",
+      "question": "Tim said, \"If I had more time, I would learn French.\" -> Tim said that if he had more time, he ______ French.",
       "options": {
-        "A": "whatever",
-        "B": "whenever",
-        "C": "whichever",
-        "D": "no matter which"
+        "A": "will learn",
+        "B": "learnt",
+        "C": "would learn",
+        "D": "had learnt"
       },
       "answer": "C",
-      "explanation": "考查宾语从句限定词。whichever 意为“无论哪一个”，后接名词 path，在特定范围内（登顶的路）做选择。whatever 没有范围限制。"
+      "explanation": "【虚拟语气转述规则】转述包含虚拟语气的条件句时，条件句和主句的虚拟时态（had ... would learn）保持不变，无需再向前退后时态。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The biggest challenge we are currently facing is _____ we can finish the project before the deadline.",
+      "question": "The boy said, \"I didn't break the window!\" -> The boy denied ______ the window.",
       "options": {
-        "A": "that",
-        "B": "what",
-        "C": "if",
-        "D": "whether"
+        "A": "break",
+        "B": "to break",
+        "C": "broken",
+        "D": "breaking"
       },
       "answer": "D",
-      "explanation": "考查表语从句。在系动词 is 后面引导表语从句时，表示“是否”只能用 whether，不能用 if。"
+      "explanation": "【转述动词结构】deny 意为“否认”，后接动名词形式（deny doing sth / deny having done sth），故选 breaking。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The manager made _____ clear to all employees that any form of cheating would be punished strictly.",
+      "question": "\"What a wonderful victory!\" the coach shouted. -> The coach exclaimed with delight that it ______ a wonderful victory.",
       "options": {
-        "A": "it",
-        "B": "this",
-        "C": "that",
-        "D": "what"
+        "A": "was",
+        "B": "is",
+        "C": "had been",
+        "D": "would be"
       },
       "answer": "A",
-      "explanation": "考查形式宾语 it 结构。make / find / think / consider + it + adj/noun + that从句。这里的 it 代替后面的 that 引导的真实宾语从句。"
+      "explanation": "【感叹句转述】感叹句转述可转化为 that 引导的宾语从句（exclaimed that...），时态由系动词 is 退后为过去时 was。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "His suggestion _____ we (should) hold a charity sale to raise money for homeless children was warmly welcomed.",
+      "question": "The guide said to us, \"Don't walk on the thin ice.\" -> The guide warned us ______ on the thin ice.",
       "options": {
-        "A": "which",
-        "B": "that",
-        "C": "what",
-        "D": "whether"
+        "A": "to not walk",
+        "B": "against walking",
+        "C": "don't walk",
+        "D": "not walking"
       },
       "answer": "B",
-      "explanation": "考查同位语从句。suggestion（建议）后面接的是同位语从句，用于解释建议的具体内容，从句结构完整，用不作成分的引导词 that。注意同位语从句中常包含 (should) + 动词原形的虚拟语气。"
+      "explanation": "【高级警示动词搭配】warn sb against doing sth = warn sb not to do sth（警告某人不要做某事）。选项 A 否定词位置错误（应为 not to walk），故正确答案为 B。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "I have no idea _____ he will arrive at the train station, so I have to wait here for updates.",
+      "question": "An hour ago, Mark said to me, \"I am leaving for Paris today.\" (Reported on the same day) -> Mark told me an hour ago that he was leaving for Paris ______.",
       "options": {
-        "A": "that",
-        "B": "which",
-        "C": "when",
-        "D": "why"
+        "A": "that day",
+        "B": "the day before",
+        "C": "today",
+        "D": "the next day"
       },
       "answer": "C",
-      "explanation": "考查疑问词引导的同位语从句。idea 后面接同位语从句，根据上下文“我不得不在这等待更新”，可知是对他 arriving 的“时间”不清楚，故用连接副词 when。"
+      "explanation": "【语境时空特例】如果在讲话的“同一天内”进行转述（an hour ago ... on the same day），时间状语 today（今天）无需改变为 that day，保持 today 即可。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "_____ caught the attention of the audience was the young pianist's remarkable performance.",
+      "question": "The manager said, \"All employees must attend the safety training.\" -> The manager insisted that all employees ______ the safety training.",
       "options": {
-        "A": "That",
-        "B": "It",
-        "C": "Which",
-        "D": "What"
+        "A": "attended",
+        "B": "would attend",
+        "C": "must attend",
+        "D": "(should) attend"
       },
       "answer": "D",
-      "explanation": "考查主语从句。所填词在主语从句中作主语，意为“……的事情/东西”，用代词 what（等于 the thing that）。that 在主语从句中不做任何成分，故不选。"
+      "explanation": "【转述中的虚拟语气】insist 意为“坚决要求”时，其后的转述从句须使用虚拟语气结构：(should) + 动词原形 attend。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Word came _____ a famous foreign professor would visit our laboratory next Monday.",
+      "question": "Jane said to Alex, \"Congratulations on passing the driving test!\" -> Jane congratulated Alex ______ passing the driving test.",
       "options": {
-        "A": "that",
-        "B": "which",
-        "C": "whether",
-        "D": "where"
+        "A": "on",
+        "B": "for",
+        "C": "at",
+        "D": "with"
       },
       "answer": "A",
-      "explanation": "考查同位语从句。Word 作“消息、音讯”讲时是不可数名词，后可接由 that 引导的同位语从句，说明消息的具体内容。"
+      "explanation": "【祝贺转述搭配】congratulate sb on (doing) sth 为固定转述搭配，介词务必使用 on。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "It matters little _____ the proposal is approved by the board or not; we must prepare a Plan B anyway.",
+      "question": "The inspector asked, \"How long have you been working on this project?\" -> The inspector inquired how long ______ on that project.",
       "options": {
-        "A": "if",
-        "B": "whether",
-        "C": "that",
-        "D": "what"
+        "A": "have I been working",
+        "B": "I had been working",
+        "C": "had I been working",
+        "D": "I have been working"
       },
       "answer": "B",
-      "explanation": "考查形式主语与 whether... or not 结构。句中的 It 是形式主语，真正的主语是后面的从句。因句中有 or not，且表示“是否”，故填 whether。"
+      "explanation": "【压轴复合转述】转述现在完成进行时（have been working），时态推后为过去完成进行时（had been working）；同时必须使用陈述语序（主语 I + 谓语 had been working），不能倒装。"
     }
   ]
 }

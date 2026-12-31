@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-31",
+  "target_audience": "Primary & Secondary School (Ages 9-17)",
+  "topic": "直接引语与转述言语全景突破 (Direct & Indirect / Reported Speech: Statements, Questions, Commands & Advanced Reporting Verbs)",
+  "teaching_notes": "1. 【核心概念】：直接引语是“原话照搬”（带引号），转述言语（间接引语）是用自己的话“传达意思”（无引号）。就像玩传话游戏，转述时必须根据说话者的视角调整人称、时态和时空状语！\n2. 【语法公式与口诀】：转述变身“三大变”：人称跟着句意变，时态往后推一步（现在变过去，过去变过去完成），状语随之做调整！祈使句公式：tell/ask/order sb (not) to do；疑问句公式：if/whether 或特殊疑问词 + 陈述语序！\n3. 【中小学生易错点】：① 间接疑问句误用疑问语序（记住：转述句一律用主语在前、谓语在后的陈述语序！）；② 忽视“客观真理不降格”（即使主句是过去时，表示客观事实或科学真理时从句仍用一般现在时）；③ 高级转述动词固定搭配混淆（如 suggest doing, apologize for doing, accuse sb of doing）。\n4. 【经典例句】：① Direct: He said, \"I like milk.\" -> Indirect: He said that he liked milk.（他说他喜欢牛奶。） ② Direct: \"Don't shout!\" Mom said. -> Indirect: Mom told me not to shout.（妈妈叫我不要喊叫。） ③ Direct: \"Where is the library?\" Paul asked. -> Indirect: Paul asked where the library was.（保罗询问图书馆在哪里。）",
+  "questions": [
+    {
+      "id": 1,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Ben said, \"I am hungry.\" -> Ben said that he ______ hungry.",
+      "options": {
+        "A": "was",
+        "B": "is",
+        "C": "are",
+        "D": "were"
+      },
+      "answer": "A",
+      "explanation": "直接引语为主语 I + am，转述时人称变为 he，时态由一般现在时 am 推后一步变为一般过去时 was。"
+    },
+    {
+      "id": 2,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Lucy said, \"This is my new bike.\" -> Lucy said that that was ______ new bike.",
+      "options": {
+        "A": "my",
+        "B": "her",
+        "C": "his",
+        "D": "your"
+      },
+      "answer": "B",
+      "explanation": "转述露西（Lucy，女生）的话时，物主代词 my（我的）需要调整为 her（她的）。"
+    },
+    {
+      "id": 3,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Jack said, \"I will visit my grandparents today.\" -> Jack said that he would visit his grandparents ______.",
+      "options": {
+        "A": "today",
+        "B": "tomorrow",
+        "C": "that day",
+        "D": "yesterday"
+      },
+      "answer": "C",
+      "explanation": "直接引语中的时间状语 today（今天）在转述言语中通常需要变化为 that day（那天）。"
+    },
+    {
+      "id": 4,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The teacher said to the students, \"Open your books.\" -> The teacher told the students ______ their books.",
+      "options": {
+        "A": "open",
+        "B": "opening",
+        "C": "opened",
+        "D": "to open"
+      },
+      "answer": "D",
+      "explanation": "祈使句的转述句型为：tell / ask sb to do sth（叫/让某人做某事），故用动词不定式 to open。"
+    },
+    {
+      "id": 5,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Dad said to me, \"Don't touch the hot stove!\" -> Dad told me ______ touch the hot stove.",
+      "options": {
+        "A": "not to",
+        "B": "to not",
+        "C": "don't",
+        "D": "didn't"
+      },
+      "answer": "A",
+      "explanation": "否定祈使句转述公式为：tell sb not to do sth（叫某人不要做某事），否定词 not 放在不定式符号 to 前面。"
+    },
+    {
+      "id": 6,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Mary asked me, \"Are you ready?\" -> Mary asked me ______ I was ready.",
+      "options": {
+        "A": "that",
+        "B": "if",
+        "C": "what",
+        "D": "which"
+      },
+      "answer": "B",
+      "explanation": "一般疑问句转述时，需要用 if 或 whether（是否）作为引导词，后接陈述语序。"
+    },
+    {
+      "id": 7,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Tom said, \"I am playing basketball now.\" -> Tom said that he ______ basketball then.",
+      "options": {
+        "A": "is playing",
+        "B": "has played",
+        "C": "was playing",
+        "D": "plays"
+      },
+      "answer": "C",
+      "explanation": "直接引语为现在进行时 am playing，转述时时态后推一步变过去进行时 was playing，now 变为 then。"
+    },
+    {
+      "id": 8,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Lily said, \"We will have a picnic tomorrow.\" -> Lily said that they would have a picnic ______.",
+      "options": {
+        "A": "yesterday",
+        "B": "last night",
+        "C": "tomorrow",
+        "D": "the next day"
+      },
+      "answer": "D",
+      "explanation": "直接引语中的 tomorrow（明天）转述时应相应变为 the next day 或 the following day（第二天）。"
+    },
+    {
+      "id": 9,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Peter said, \"I can swim fast.\" -> Peter said that he ______ swim fast.",
+      "options": {
+        "A": "could",
+        "B": "can",
+        "C": "will",
+        "D": "must"
+      },
+      "answer": "A",
+      "explanation": "情态动词 can 在主句为过去时（said）的转述句中需调整为其过去式 could。"
+    },
+    {
+      "id": 10,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "She asked me, \"Where do you live?\" -> She asked me where I ______.",
+      "options": {
+        "A": "do live",
+        "B": "lived",
+        "C": "did live",
+        "D": "lives"
+      },
+      "answer": "B",
+      "explanation": "特殊疑问句转述时，保留特殊疑问词 where，后接陈述语序（主语 + 谓语），助动词 do 去掉，live 变过去式 lived。"
+    },
+    {
+      "id": 11,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Sam said, \"I lost my key yesterday.\" -> Sam said that he had lost his key ______.",
+      "options": {
+        "A": "yesterday",
+        "B": "today",
+        "C": "the day before",
+        "D": "the day after"
+      },
+      "answer": "C",
+      "explanation": "时间状语 yesterday（昨天）转述时需变为 the day before（前一天）或 the previous day。"
+    },
+    {
+      "id": 12,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "May said to Simon, \"Please help me with my math.\" -> May asked Simon ______ her with her math.",
+      "options": {
+        "A": "help",
+        "B": "helps",
+        "C": "helped",
+        "D": "to help"
+      },
+      "answer": "D",
+      "explanation": "带有 please 的礼貌请求祈使句，转述时用 ask sb to do sth 结构。"
+    },
+    {
+      "id": 13,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "The boy said, \"I will be ten years old next week.\" -> The boy said that he ______ ten years old the following week.",
+      "options": {
+        "A": "would be",
+        "B": "will be",
+        "C": "is",
+        "D": "was"
+      },
+      "answer": "A",
+      "explanation": "直接引语中的一般将来时 will be 在主句为过去时（said）时变过去将来时 would be。"
+    },
+    {
+      "id": 14,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Grandpa said, \"I live here.\" -> Grandpa said that he lived ______.",
+      "options": {
+        "A": "here",
+        "B": "there",
+        "C": "where",
+        "D": "everywhere"
+      },
+      "answer": "B",
+      "explanation": "地点副词 here（这里）在转述言语中通常变化为 there（那里）。"
+    },
+    {
+      "id": 15,
+      "level": "Primary (P4-P6)",
+      "type": "multiple_choice",
+      "question": "Anna said, \"I have already finished my homework.\" -> Anna said that she ______ already finished her homework.",
+      "options": {
+        "A": "has",
+        "B": "have",
+        "C": "had",
+        "D": "having"
+      },
+      "answer": "C",
+      "explanation": "现在完成时 have finished 在转述句中需退后一步变为过去完成时 had finished。"
+    },
+    {
+      "id": 16,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The geography teacher said, \"The sun rises in the east.\" -> The geography teacher explained that the sun ______ in the east.",
+      "options": {
+        "A": "rose",
+        "B": "had risen",
+        "C": "would rise",
+        "D": "rises"
+      },
+      "answer": "D",
+      "explanation": "【考纲考点·特例原则】当转述的内容是客观真理、自然规律或普遍事实时，即使主句是过去时（explained），从句依然保留一般现在时 rises，不进行时态后退。"
+    },
+    {
+      "id": 17,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Dr. Smith said to the patient, \"You had better get some rest.\" -> Dr. Smith ______ the patient to get some rest.",
+      "options": {
+        "A": "advised",
+        "B": "insisted",
+        "C": "warned",
+        "D": "demanded"
+      },
+      "answer": "A",
+      "explanation": "【高级转述动词】had better 表示建议，转述时宜选用更精确的高级转述动词 advise sb to do sth（建议某人做某事）。"
+    },
+    {
+      "id": 18,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "David said, \"I am sorry I missed your birthday party.\" -> David apologized to me for ______ my birthday party.",
+      "options": {
+        "A": "miss",
+        "B": "missing",
+        "C": "missed",
+        "D": "to miss"
+      },
+      "answer": "B",
+      "explanation": "【转述动词搭配】apologize to sb for doing sth 为固定结构，介词 for 后面必须接动名词形式 missing。"
+    },
+    {
+      "id": 19,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Julia said, \"Let's take a taxi to the airport.\" -> Julia suggested ______ a taxi to the airport.",
+      "options": {
+        "A": "to take",
+        "B": "take",
+        "C": "taking",
+        "D": "took"
+      },
+      "answer": "C",
+      "explanation": "【高频易错点】suggest 的转述用法：suggest doing sth 或 suggest that sb (should) do sth，绝不可用 suggest to do sth！故填 taking。"
+    },
+    {
+      "id": 20,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The police officer said to the suspect, \"You stole the diamond ring.\" -> The officer accused the suspect ______ stealing the diamond ring.",
+      "options": {
+        "A": "for",
+        "B": "with",
+        "C": "on",
+        "D": "of"
+      },
+      "answer": "D",
+      "explanation": "【转述动词与介词搭配】accuse sb of doing sth 是中考/高考核心考点，意为“指控/指责某人做某事”。"
+    },
+    {
+      "id": 21,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "He asked, \"What time does the train leave?\" -> He inquired what time the train ______.",
+      "options": {
+        "A": "left",
+        "B": "did leave",
+        "C": "leaves",
+        "D": "has left"
+      },
+      "answer": "A",
+      "explanation": "【转述疑问句语序与时态】转述特殊疑问句须恢复陈述语序（主语 North/train + 谓语 left），原句一般现在时 does leave 转述后变一般过去时 left，否定多余助动词 did。"
+    },
+    {
+      "id": 22,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "She said, \"You must hand in your assignment before 5 p.m.\" -> She insisted that we ______ hand in our assignment before 5 p.m.",
+      "options": {
+        "A": "would",
+        "B": "must",
+        "C": "ought",
+        "D": "will"
+      },
+      "answer": "B",
+      "explanation": "【情态动词转述】表规章制度、义务命令的 must 在转述句中既可保持不变（must），也可变为 had to。备选项中只有 B 选项 must 合符语法逻辑。"
+    },
+    {
+      "id": 23,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Tim said, \"If I had more time, I would learn French.\" -> Tim said that if he had more time, he ______ French.",
+      "options": {
+        "A": "will learn",
+        "B": "learnt",
+        "C": "would learn",
+        "D": "had learnt"
+      },
+      "answer": "C",
+      "explanation": "【虚拟语气转述规则】转述包含虚拟语气的条件句时，条件句和主句的虚拟时态（had ... would learn）保持不变，无需再向前退后时态。"
+    },
+    {
+      "id": 24,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The boy said, \"I didn't break the window!\" -> The boy denied ______ the window.",
+      "options": {
+        "A": "break",
+        "B": "to break",
+        "C": "broken",
+        "D": "breaking"
+      },
+      "answer": "D",
+      "explanation": "【转述动词结构】deny 意为“否认”，后接动名词形式（deny doing sth / deny having done sth），故选 breaking。"
+    },
+    {
+      "id": 25,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "\"What a wonderful victory!\" the coach shouted. -> The coach exclaimed with delight that it ______ a wonderful victory.",
+      "options": {
+        "A": "was",
+        "B": "is",
+        "C": "had been",
+        "D": "would be"
+      },
+      "answer": "A",
+      "explanation": "【感叹句转述】感叹句转述可转化为 that 引导的宾语从句（exclaimed that...），时态由系动词 is 退后为过去时 was。"
+    },
+    {
+      "id": 26,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The guide said to us, \"Don't walk on the thin ice.\" -> The guide warned us ______ on the thin ice.",
+      "options": {
+        "A": "to not walk",
+        "B": "against walking",
+        "C": "don't walk",
+        "D": "not walking"
+      },
+      "answer": "B",
+      "explanation": "【高级警示动词搭配】warn sb against doing sth = warn sb not to do sth（警告某人不要做某事）。选项 A 否定词位置错误（应为 not to walk），故正确答案为 B。"
+    },
+    {
+      "id": 27,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "An hour ago, Mark said to me, \"I am leaving for Paris today.\" (Reported on the same day) -> Mark told me an hour ago that he was leaving for Paris ______.",
+      "options": {
+        "A": "that day",
+        "B": "the day before",
+        "C": "today",
+        "D": "the next day"
+      },
+      "answer": "C",
+      "explanation": "【语境时空特例】如果在讲话的“同一天内”进行转述（an hour ago ... on the same day），时间状语 today（今天）无需改变为 that day，保持 today 即可。"
+    },
+    {
+      "id": 28,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The manager said, \"All employees must attend the safety training.\" -> The manager insisted that all employees ______ the safety training.",
+      "options": {
+        "A": "attended",
+        "B": "would attend",
+        "C": "must attend",
+        "D": "(should) attend"
+      },
+      "answer": "D",
+      "explanation": "【转述中的虚拟语气】insist 意为“坚决要求”时，其后的转述从句须使用虚拟语气结构：(should) + 动词原形 attend。"
+    },
+    {
+      "id": 29,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "Jane said to Alex, \"Congratulations on passing the driving test!\" -> Jane congratulated Alex ______ passing the driving test.",
+      "options": {
+        "A": "on",
+        "B": "for",
+        "C": "at",
+        "D": "with"
+      },
+      "answer": "A",
+      "explanation": "【祝贺转述搭配】congratulate sb on (doing) sth 为固定转述搭配，介词务必使用 on。"
+    },
+    {
+      "id": 30,
+      "level": "Secondary (Form 1-5)",
+      "type": "multiple_choice",
+      "question": "The inspector asked, \"How long have you been working on this project?\" -> The inspector inquired how long ______ on that project.",
+      "options": {
+        "A": "have I been working",
+        "B": "I had been working",
+        "C": "had I been working",
+        "D": "I have been working"
+      },
+      "answer": "B",
+      "explanation": "【压轴复合转述】转述现在完成进行时（have been working），时态推后为过去完成进行时（had been working）；同时必须使用陈述语序（主语 I + 谓语 had been working），不能倒装。"
+    }
+  ]
+}
