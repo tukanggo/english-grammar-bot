@@ -1,428 +1,428 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "直接引语与转述言语全景突破 (Direct & Indirect / Reported Speech: Statements, Questions, Commands & Advanced Reporting Verbs)",
-  "teaching_notes": "1. 【核心概念】：直接引语是“原话照搬”（带引号），转述言语（间接引语）是用自己的话“传达意思”（无引号）。就像玩传话游戏，转述时必须根据说话者的视角调整人称、时态和时空状语！\n2. 【语法公式与口诀】：转述变身“三大变”：人称跟着句意变，时态往后推一步（现在变过去，过去变过去完成），状语随之做调整！祈使句公式：tell/ask/order sb (not) to do；疑问句公式：if/whether 或特殊疑问词 + 陈述语序！\n3. 【中小学生易错点】：① 间接疑问句误用疑问语序（记住：转述句一律用主语在前、谓语在后的陈述语序！）；② 忽视“客观真理不降格”（即使主句是过去时，表示客观事实或科学真理时从句仍用一般现在时）；③ 高级转述动词固定搭配混淆（如 suggest doing, apologize for doing, accuse sb of doing）。\n4. 【经典例句】：① Direct: He said, \"I like milk.\" -> Indirect: He said that he liked milk.（他说他喜欢牛奶。） ② Direct: \"Don't shout!\" Mom said. -> Indirect: Mom told me not to shout.（妈妈叫我不要喊叫。） ③ Direct: \"Where is the library?\" Paul asked. -> Indirect: Paul asked where the library was.（保罗询问图书馆在哪里。）",
+  "topic": "虚拟语气与条件句全景突破 (Subjunctive Mood & Conditionals: From Basic Real Conditionals to Advanced Subjunctive Structures)",
+  "teaching_notes": "1. 【核心概念】：条件句与虚拟语气就像是英语中的“平行宇宙门”。如果是真实可能发生的事，用“真实条件句”；如果是想象、假想或与事实相反的“做梦时刻”，就要进入“虚拟语气”，动词普遍要向过去退一步！\n2. 【语法公式与口诀】：\n① 真实条件句（主将从现）：If + 一般现在时，主句 + will + 动词原形。\n② 与现在事实相反：If + 一般过去时（be动词多用were），主句 + would/could + 动词原形。\n③ 与过去事实相反：If + had + 过去分词，主句 + would/could + have + 过去分词。\n3. 【避坑指南】：\n① 混淆“主将从现”：在 if 引导的真实条件句中，从句千万不能直接加 will！\n② be 动词虚拟混淆：虚拟语气中与现在相反时，主语无论是谁，be 动词通常统一用 were（如 If I were you...）。\n③ 虚拟命令词漏用原形：suggest/demand/insist 后接从句时，谓语动词要用 (should) + 动词原形，不要误加 -s 或 -ed。\n4. 【经典例句】：\n① If it is sunny tomorrow, we will go on a picnic.（如果明天晴朗，我们将去野餐。）\n② If I were a superhero, I would protect the world.（如果我是超级英雄，我就会保护世界。）\n③ If you had studied harder, you would have passed the test.（如果你当时更努力，你本可以考过试的。）",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Ben said, \"I am hungry.\" -> Ben said that he ______ hungry.",
+      "question": "If it rains tomorrow, we ____ at home and watch TV.",
       "options": {
-        "A": "was",
-        "B": "is",
-        "C": "are",
-        "D": "were"
+        "A": "stayed",
+        "B": "will stay",
+        "C": "would stay",
+        "D": "stay"
       },
-      "answer": "A",
-      "explanation": "直接引语为主语 I + am，转述时人称变为 he，时态由一般现在时 am 推后一步变为一般过去时 was。"
+      "answer": "B",
+      "explanation": "考查真实条件句的“主将从现”原则。If 引导的条件状语从句用一般现在时（rains），主句用一般将来时（will stay）。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Lucy said, \"This is my new bike.\" -> Lucy said that that was ______ new bike.",
+      "question": "If you heat ice, it ____ into water.",
       "options": {
-        "A": "my",
-        "B": "her",
-        "C": "his",
-        "D": "your"
+        "A": "turning",
+        "B": "turned",
+        "C": "turns",
+        "D": "will turn"
       },
-      "answer": "B",
-      "explanation": "转述露西（Lucy，女生）的话时，物主代词 my（我的）需要调整为 her（她的）。"
+      "answer": "C",
+      "explanation": "考查零级条件句（Zero Conditional）。表示客观真理或科学事实时，从句和主句都用一般现在时（turns）。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Jack said, \"I will visit my grandparents today.\" -> Jack said that he would visit his grandparents ______.",
+      "question": "I will call you as soon as possible if I ____ free this afternoon.",
       "options": {
-        "A": "today",
-        "B": "tomorrow",
-        "C": "that day",
-        "D": "yesterday"
+        "A": "will be",
+        "B": "was",
+        "C": "had been",
+        "D": "am"
       },
-      "answer": "C",
-      "explanation": "直接引语中的时间状语 today（今天）在转述言语中通常需要变化为 that day（那天）。"
+      "answer": "D",
+      "explanation": "考查条件状语从句“主将从现”。主句是一般将来时（will call），if 从句表示将来的情况时须使用一般现在时（am）。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The teacher said to the students, \"Open your books.\" -> The teacher told the students ______ their books.",
+      "question": "If she ____ hard every day, she will pass the final exam easily.",
       "options": {
-        "A": "open",
-        "B": "opening",
-        "C": "opened",
-        "D": "to open"
+        "A": "studies",
+        "B": "studied",
+        "C": "study",
+        "D": "will study"
       },
-      "answer": "D",
-      "explanation": "祈使句的转述句型为：tell / ask sb to do sth（叫/让某人做某事），故用动词不定式 to open。"
+      "answer": "A",
+      "explanation": "考查真实条件句的动词变化。If 从句主语是第三人称单数 she，在“主将从现”规则下用一般现在时单三形式 studies。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Dad said to me, \"Don't touch the hot stove!\" -> Dad told me ______ touch the hot stove.",
+      "question": "What will you do if you ____ a grand prize in the school lucky draw?",
       "options": {
-        "A": "not to",
-        "B": "to not",
-        "C": "don't",
-        "D": "didn't"
+        "A": "won",
+        "B": "win",
+        "C": "had won",
+        "D": "winning"
       },
-      "answer": "A",
-      "explanation": "否定祈使句转述公式为：tell sb not to do sth（叫某人不要做某事），否定词 not 放在不定式符号 to 前面。"
+      "answer": "B",
+      "explanation": "考查真实条件句的特殊疑问句。主句用一般将来时 What will you do，if 从句使用一般现在时 win。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Mary asked me, \"Are you ready?\" -> Mary asked me ______ I was ready.",
+      "question": "If I ____ a bird, I would fly high in the blue sky.",
       "options": {
-        "A": "that",
-        "B": "if",
-        "C": "what",
-        "D": "which"
+        "A": "am",
+        "B": "will be",
+        "C": "were",
+        "D": "had been"
       },
-      "answer": "B",
-      "explanation": "一般疑问句转述时，需要用 if 或 whether（是否）作为引导词，后接陈述语序。"
+      "answer": "C",
+      "explanation": "考查基础虚拟语气（与现在事实相反）。在虚拟语气中表示与现在事实相反假设时，无论主语是谁，be 动词统一用 were。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Tom said, \"I am playing basketball now.\" -> Tom said that he ______ basketball then.",
+      "question": "If he had more free time, he ____ us with our science project.",
       "options": {
-        "A": "is playing",
-        "B": "has played",
-        "C": "was playing",
-        "D": "plays"
+        "A": "helps",
+        "B": "will help",
+        "C": "helped",
+        "D": "would help"
       },
-      "answer": "C",
-      "explanation": "直接引语为现在进行时 am playing，转述时时态后推一步变过去进行时 was playing，now 变为 then。"
+      "answer": "D",
+      "explanation": "考查基础虚拟语气。If 从句用了过去时 had（表示与现在相反的假设），主句对应的结构是 would + 动词原形（would help）。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Lily said, \"We will have a picnic tomorrow.\" -> Lily said that they would have a picnic ______.",
+      "question": "I wish I ____ how to swim as fast as a dolphin!",
       "options": {
-        "A": "yesterday",
-        "B": "last night",
-        "C": "tomorrow",
-        "D": "the next day"
+        "A": "know",
+        "B": "knew",
+        "C": "will know",
+        "D": "had known"
       },
-      "answer": "D",
-      "explanation": "直接引语中的 tomorrow（明天）转述时应相应变为 the next day 或 the following day（第二天）。"
+      "answer": "B",
+      "explanation": "考查 wish 引导的虚拟语气。表示与现在事实相反的愿望，wish 后的宾语从句谓语动词用一般过去时 knew。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Peter said, \"I can swim fast.\" -> Peter said that he ______ swim fast.",
+      "question": "Don't worry! If you ask him politely, he ____ you immediately.",
       "options": {
-        "A": "could",
-        "B": "can",
-        "C": "will",
-        "D": "must"
+        "A": "helped",
+        "B": "will help",
+        "C": "would help",
+        "D": "helps"
       },
-      "answer": "A",
-      "explanation": "情态动词 can 在主句为过去时（said）的转述句中需调整为其过去式 could。"
+      "answer": "B",
+      "explanation": "考查真实条件句“主将从现”。If 从句用一般现在时 ask，主句用一般将来时 will help。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "She asked me, \"Where do you live?\" -> She asked me where I ______.",
+      "question": "If the sun comes out, we ____ to the seaside for lunch.",
       "options": {
-        "A": "do live",
-        "B": "lived",
-        "C": "did live",
-        "D": "lives"
+        "A": "went",
+        "B": "go",
+        "C": "would go",
+        "D": "will go"
       },
-      "answer": "B",
-      "explanation": "特殊疑问句转述时，保留特殊疑问词 where，后接陈述语序（主语 + 谓语），助动词 do 去掉，live 变过去式 lived。"
+      "answer": "D",
+      "explanation": "考查真实条件句。从句 comes out 是一般现在时，主句用一般将来时 will go。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Sam said, \"I lost my key yesterday.\" -> Sam said that he had lost his key ______.",
+      "question": "If I were in your position, I ____ that silly mistake again.",
       "options": {
-        "A": "yesterday",
-        "B": "today",
-        "C": "the day before",
-        "D": "the day after"
+        "A": "won't make",
+        "B": "don't make",
+        "C": "wouldn't make",
+        "D": "hadn't made"
       },
       "answer": "C",
-      "explanation": "时间状语 yesterday（昨天）转述时需变为 the day before（前一天）或 the previous day。"
+      "explanation": "考查虚拟语气给出建议的经典结构“If I were you/in your position”。主句需使用 wouldn't + 动词原形（wouldn't make）。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "May said to Simon, \"Please help me with my math.\" -> May asked Simon ______ her with her math.",
+      "question": "Unless it ____, we will hold the sports day on the playground tomorrow.",
       "options": {
-        "A": "help",
-        "B": "helps",
-        "C": "helped",
-        "D": "to help"
+        "A": "rains",
+        "B": "won't rain",
+        "C": "doesn't rain",
+        "D": "rained"
       },
-      "answer": "D",
-      "explanation": "带有 please 的礼貌请求祈使句，转述时用 ask sb to do sth 结构。"
+      "answer": "A",
+      "explanation": "考查连词 unless（除非/如果不）引导的条件状语从句。Unless 本身包含否定，同样遵循“主将从现”，用一般现在时肯定形式 rains。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "The boy said, \"I will be ten years old next week.\" -> The boy said that he ______ ten years old the following week.",
+      "question": "If you mix yellow and blue paints together, you ____ green.",
       "options": {
-        "A": "would be",
-        "B": "will be",
-        "C": "is",
-        "D": "was"
+        "A": "got",
+        "B": "will get",
+        "C": "get",
+        "D": "would get"
       },
-      "answer": "A",
-      "explanation": "直接引语中的一般将来时 will be 在主句为过去时（said）时变过去将来时 would be。"
+      "answer": "C",
+      "explanation": "考查零级条件句（表示常识/规律）。混合颜料是客观事实，主从句均用一般现在时（mix ... get）。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Grandpa said, \"I live here.\" -> Grandpa said that he lived ______.",
+      "question": "I wish today ____ Sunday so we could stay in bed longer!",
       "options": {
-        "A": "here",
-        "B": "there",
-        "C": "where",
-        "D": "everywhere"
+        "A": "is",
+        "B": "will be",
+        "C": "had been",
+        "D": "were"
       },
-      "answer": "B",
-      "explanation": "地点副词 here（这里）在转述言语中通常变化为 there（那里）。"
+      "answer": "D",
+      "explanation": "考查 wish 宾语从句表示对现在的虚拟。与现在事实相反（今天并不是周日），be 动词使用 were。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Anna said, \"I have already finished my homework.\" -> Anna said that she ______ already finished her homework.",
+      "question": "If Tom ____ his house key, he won't be able to get into his room.",
       "options": {
-        "A": "has",
-        "B": "have",
-        "C": "had",
-        "D": "having"
+        "A": "loses",
+        "B": "lost",
+        "C": "will lose",
+        "D": "had lost"
       },
-      "answer": "C",
-      "explanation": "现在完成时 have finished 在转述句中需退后一步变为过去完成时 had finished。"
+      "answer": "A",
+      "explanation": "考查真实条件句“主将从现”。主句 won't be 表将来，If 从句使用一般现在时单三形式 loses。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The geography teacher said, \"The sun rises in the east.\" -> The geography teacher explained that the sun ______ in the east.",
+      "question": "If I ____ about the traffic jam earlier, I would have taken the subway instead.",
       "options": {
-        "A": "rose",
-        "B": "had risen",
-        "C": "would rise",
-        "D": "rises"
+        "A": "knew",
+        "B": "had known",
+        "C": "know",
+        "D": "would know"
       },
-      "answer": "D",
-      "explanation": "【考纲考点·特例原则】当转述的内容是客观真理、自然规律或普遍事实时，即使主句是过去时（explained），从句依然保留一般现在时 rises，不进行时态后退。"
+      "answer": "B",
+      "explanation": "考查虚拟语气（与过去事实相反）。主句为 would have taken，If 从句需使用过去完成时 had known。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Dr. Smith said to the patient, \"You had better get some rest.\" -> Dr. Smith ______ the patient to get some rest.",
+      "question": "If you had listened to the teacher carefully yesterday, you ____ the question now.",
       "options": {
-        "A": "advised",
-        "B": "insisted",
-        "C": "warned",
-        "D": "demanded"
+        "A": "can answer",
+        "B": "could have answered",
+        "C": "answer",
+        "D": "could answer"
       },
-      "answer": "A",
-      "explanation": "【高级转述动词】had better 表示建议，转述时宜选用更精确的高级转述动词 advise sb to do sth（建议某人做某事）。"
+      "answer": "D",
+      "explanation": "考查错综时间条件句（混合虚拟）。If 从句是对过去的假设（had listened），而主句带有时间状语 now（对现在的假设），因此主句用 could + 动词原形（could answer）。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "David said, \"I am sorry I missed your birthday party.\" -> David apologized to me for ______ my birthday party.",
+      "question": "Had it not been for your timely help, we ____ the experiment on time.",
       "options": {
-        "A": "miss",
-        "B": "missing",
-        "C": "missed",
-        "D": "to miss"
+        "A": "wouldn't have finished",
+        "B": "couldn't finish",
+        "C": "won't finish",
+        "D": "haven't finished"
       },
-      "answer": "B",
-      "explanation": "【转述动词搭配】apologize to sb for doing sth 为固定结构，介词 for 后面必须接动名词形式 missing。"
+      "answer": "A",
+      "explanation": "考查虚拟条件句的倒装结构。“Had it not been for...” 相当于 “If it had not been for...”（要不是因为……），主句用 wouldn't have finished。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Julia said, \"Let's take a taxi to the airport.\" -> Julia suggested ______ a taxi to the airport.",
+      "question": "The doctor strongly recommended that the patient ____ a comprehensive medical examination.",
       "options": {
-        "A": "to take",
-        "B": "take",
-        "C": "taking",
-        "D": "took"
+        "A": "undergoes",
+        "B": "underwent",
+        "C": "undergo",
+        "D": "will undergo"
       },
       "answer": "C",
-      "explanation": "【高频易错点】suggest 的转述用法：suggest doing sth 或 suggest that sb (should) do sth，绝不可用 suggest to do sth！故填 taking。"
+      "explanation": "考查推荐/建议类动词后的名词性从句虚拟语气。recommend 后接 that 从句，谓语动词用 (should) + 动词原形，此处省略了 should，直接用 undergo。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The police officer said to the suspect, \"You stole the diamond ring.\" -> The officer accused the suspect ______ stealing the diamond ring.",
+      "question": "I wish I ____ so much money on non-essential online shopping last week.",
       "options": {
-        "A": "for",
-        "B": "with",
-        "C": "on",
-        "D": "of"
+        "A": "didn't spend",
+        "B": "wouldn't spend",
+        "C": "haven't spent",
+        "D": "hadn't spent"
       },
       "answer": "D",
-      "explanation": "【转述动词与介词搭配】accuse sb of doing sth 是中考/高考核心考点，意为“指控/指责某人做某事”。"
+      "explanation": "考查 wish 引导的虚拟语气（与过去事实相反）。由时间状语 last week 可知是对过去的遗憾，从句用过去完成时 hadn't spent。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "He asked, \"What time does the train leave?\" -> He inquired what time the train ______.",
+      "question": "Should any unexpected technical problems ____ during the test, please notify the supervisor.",
       "options": {
-        "A": "left",
-        "B": "did leave",
-        "C": "leaves",
-        "D": "has left"
+        "A": "arise",
+        "B": "arose",
+        "C": "had arisen",
+        "D": "will arise"
       },
       "answer": "A",
-      "explanation": "【转述疑问句语序与时态】转述特殊疑问句须恢复陈述语序（主语 North/train + 谓语 left），原句一般现在时 does leave 转述后变一般过去时 left，否定多余助动词 did。"
+      "explanation": "考查条件句倒装（省略 if）。Should + 主语 + 动词原形 表示对将来情况的假设（相当于 If any problems should arise...），故选动词原形 arise。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "She said, \"You must hand in your assignment before 5 p.m.\" -> She insisted that we ______ hand in our assignment before 5 p.m.",
+      "question": "Look at him! He talks as if he ____ everything about quantum physics, but in fact he knows little.",
       "options": {
-        "A": "would",
-        "B": "must",
-        "C": "ought",
-        "D": "will"
+        "A": "knows",
+        "B": "would know",
+        "C": "knew",
+        "D": "had known"
       },
-      "answer": "B",
-      "explanation": "【情态动词转述】表规章制度、义务命令的 must 在转述句中既可保持不变（must），也可变为 had to。备选项中只有 B 选项 must 合符语法逻辑。"
+      "answer": "C",
+      "explanation": "考查 as if 引导的状语从句虚拟语气。根据实际情况“but in fact he knows little”可知其说法与当前事实不符，对现在的虚拟用一般过去时 knew。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Tim said, \"If I had more time, I would learn French.\" -> Tim said that if he had more time, he ______ French.",
+      "question": "It is high time that we ____ effective measures to reduce plastic pollution in ocean environments.",
       "options": {
-        "A": "will learn",
-        "B": "learnt",
-        "C": "would learn",
-        "D": "had learnt"
+        "A": "take",
+        "B": "took",
+        "C": "have taken",
+        "D": "will take"
       },
-      "answer": "C",
-      "explanation": "【虚拟语气转述规则】转述包含虚拟语气的条件句时，条件句和主句的虚拟时态（had ... would learn）保持不变，无需再向前退后时态。"
+      "answer": "B",
+      "explanation": "考查经典句型 “It is high time that...”。从句谓语动词通常用一般过去时 took（或 should + 动词原形，should 不可省略）。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The boy said, \"I didn't break the window!\" -> The boy denied ______ the window.",
+      "question": "____ you need any further assistance with your application, do not hesitate to contact our team.",
       "options": {
-        "A": "break",
-        "B": "to break",
-        "C": "broken",
-        "D": "breaking"
+        "A": "Were",
+        "B": "Had",
+        "C": "Should",
+        "D": "Would"
       },
-      "answer": "D",
-      "explanation": "【转述动词结构】deny 意为“否认”，后接动名词形式（deny doing sth / deny having done sth），故选 breaking。"
+      "answer": "C",
+      "explanation": "考查倒装条件句。“Should you need...” 是 “If you should need...” 的省略 if 倒装形式，常用于正式信函表示假设。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "\"What a wonderful victory!\" the coach shouted. -> The coach exclaimed with delight that it ______ a wonderful victory.",
+      "question": "Without electric power, modern city society ____ completely motionless within hours.",
       "options": {
-        "A": "was",
-        "B": "is",
-        "C": "had been",
-        "D": "would be"
+        "A": "comes",
+        "B": "had come",
+        "C": "will come",
+        "D": "would come"
       },
-      "answer": "A",
-      "explanation": "【感叹句转述】感叹句转述可转化为 that 引导的宾语从句（exclaimed that...），时态由系动词 is 退后为过去时 was。"
+      "answer": "D",
+      "explanation": "考查含蓄虚拟语气。介词短语 without electric power（如果没有电力）替代了条件从句，表达对现在/一般情况的假设，主句用 would + 动词原形（would come）。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The guide said to us, \"Don't walk on the thin ice.\" -> The guide warned us ______ on the thin ice.",
+      "question": "If the firefighter ____ into the burning house without hesitation, the boy would not be alive today.",
       "options": {
-        "A": "to not walk",
-        "B": "against walking",
-        "C": "don't walk",
-        "D": "not walking"
+        "A": "had not rushed",
+        "B": "didn't rush",
+        "C": "wasn't rushing",
+        "D": "has not rushed"
       },
-      "answer": "B",
-      "explanation": "【高级警示动词搭配】warn sb against doing sth = warn sb not to do sth（警告某人不要做某事）。选项 A 否定词位置错误（应为 not to walk），故正确答案为 B。"
+      "answer": "A",
+      "explanation": "考查错综时间条件句。If 从句是对过去的假设（消防员当时冲进火场），用过去完成时 had not rushed；主句是对现在的假设（男孩今天还活着），用 would not be alive today。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "An hour ago, Mark said to me, \"I am leaving for Paris today.\" (Reported on the same day) -> Mark told me an hour ago that he was leaving for Paris ______.",
+      "question": "The teacher demanded that all assignments ____ handed in before 5:00 PM today.",
       "options": {
-        "A": "that day",
-        "B": "the day before",
-        "C": "today",
-        "D": "the next day"
+        "A": "is",
+        "B": "was",
+        "C": "be",
+        "D": "will be"
       },
       "answer": "C",
-      "explanation": "【语境时空特例】如果在讲话的“同一天内”进行转述（an hour ago ... on the same day），时间状语 today（今天）无需改变为 that day，保持 today 即可。"
+      "explanation": "考查 demand 后宾语从句的虚拟语气。结构为 demand that + 主语 + (should) be + 过去分词，此处省略了 should，直接用原形 be。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The manager said, \"All employees must attend the safety training.\" -> The manager insisted that all employees ______ the safety training.",
+      "question": "But for his encouragement, I ____ up trying to solve the challenging physics problem.",
       "options": {
-        "A": "attended",
-        "B": "would attend",
-        "C": "must attend",
-        "D": "(should) attend"
+        "A": "would give",
+        "B": "will give",
+        "C": "gave",
+        "D": "would have given"
       },
       "answer": "D",
-      "explanation": "【转述中的虚拟语气】insist 意为“坚决要求”时，其后的转述从句须使用虚拟语气结构：(should) + 动词原形 attend。"
+      "explanation": "考查含蓄虚拟语气。“But for”（要不是因为）相当于 if it had not been for，表示对过去事实的虚拟假设，主句用 would have + 过去分词（would have given）。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Jane said to Alex, \"Congratulations on passing the driving test!\" -> Jane congratulated Alex ______ passing the driving test.",
+      "question": "Were I ____ the team captain, I would organize weekly interactive sports for everyone.",
       "options": {
-        "A": "on",
-        "B": "for",
-        "C": "at",
-        "D": "with"
+        "A": "to be",
+        "B": "be",
+        "C": "being",
+        "D": "been"
       },
       "answer": "A",
-      "explanation": "【祝贺转述搭配】congratulate sb on (doing) sth 为固定转述搭配，介词务必使用 on。"
+      "explanation": "考查倒装条件句（对将来的虚拟假设）。“Were I to be...” 相当于 “If I were to be...”，用 were to do 表示对将来极小可能情况的推测。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The inspector asked, \"How long have you been working on this project?\" -> The inspector inquired how long ______ on that project.",
+      "question": "If only I ____ the precious opportunity to study abroad when I was younger!",
       "options": {
-        "A": "have I been working",
-        "B": "I had been working",
-        "C": "had I been working",
-        "D": "I have been working"
+        "A": "have",
+        "B": "had had",
+        "C": "had",
+        "D": "would have"
       },
       "answer": "B",
-      "explanation": "【压轴复合转述】转述现在完成进行时（have been working），时态推后为过去完成进行时（had been working）；同时必须使用陈述语序（主语 I + 谓语 had been working），不能倒装。"
+      "explanation": "考查 if only（要是……就好了）引导的虚拟语气。根据从句时间概念 when I was younger 可知是对过去的遗憾，谓语用过去完成时 had had。"
     }
   ]
 }
