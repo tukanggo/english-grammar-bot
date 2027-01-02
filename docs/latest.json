@@ -1,428 +1,428 @@
 {
-  "date": "2027-01-01",
-  "target_audience": "Primary & Secondary School (Ages 9-17)",
-  "topic": "虚拟语气与条件句全景突破 (Subjunctive Mood & Conditionals: From Basic Real Conditionals to Advanced Subjunctive Structures)",
-  "teaching_notes": "1. 【核心概念】：条件句与虚拟语气就像是英语中的“平行宇宙门”。如果是真实可能发生的事，用“真实条件句”；如果是想象、假想或与事实相反的“做梦时刻”，就要进入“虚拟语气”，动词普遍要向过去退一步！\n2. 【语法公式与口诀】：\n① 真实条件句（主将从现）：If + 一般现在时，主句 + will + 动词原形。\n② 与现在事实相反：If + 一般过去时（be动词多用were），主句 + would/could + 动词原形。\n③ 与过去事实相反：If + had + 过去分词，主句 + would/could + have + 过去分词。\n3. 【避坑指南】：\n① 混淆“主将从现”：在 if 引导的真实条件句中，从句千万不能直接加 will！\n② be 动词虚拟混淆：虚拟语气中与现在相反时，主语无论是谁，be 动词通常统一用 were（如 If I were you...）。\n③ 虚拟命令词漏用原形：suggest/demand/insist 后接从句时，谓语动词要用 (should) + 动词原形，不要误加 -s 或 -ed。\n4. 【经典例句】：\n① If it is sunny tomorrow, we will go on a picnic.（如果明天晴朗，我们将去野餐。）\n② If I were a superhero, I would protect the world.（如果我是超级英雄，我就会保护世界。）\n③ If you had studied harder, you would have passed the test.（如果你当时更努力，你本可以考过试的。）",
+  "date": "2027-01-02",
+  "target_audience": "Primary & Secondary School (Ages 7-18)",
+  "topic": "介词与介词短语全景突破 (Prepositions & Prepositional Phrases: From Basic Time/Place to Advanced Exam Collocations)",
+  "teaching_notes": "1. 核心概念：介词就像句子中的“关系粘合剂”或“定位导航仪”，它不能单独作谓语，必须与名词、代词或动名词结合组成介词短语，用以指明时间、地点、方向或逻辑关系。\n2. 语法公式与口诀：【时间介词三字经】in年in月in季节，on接具体某一天；at紧跟时间点，具体到分不要乱。【介词后接词形】介词后接名词、代词宾格与动名词（Prep. + N. / Pron.(obj) / V-ing）。\n3. 中小学生易错点：① 时间介词混淆：如具体某一天的早晨应用 on（如 on Friday morning），而误用 in；② 固定搭配记错：如 in spite of（有 of）与 despite（无 of）混用，because of（接名词/短语）与 because（接句子）不分；③ 多用/漏用介词：如 discuss 是及物动词，后误加 about；marry sb. 后误加 with。\n4. 经典例句：\n- We usually go on a family picnic at 10:00 a.m. on Saturdays.（我们通常在每周六上午十点去家庭野餐。）\n- Thanks to her hard work, Amy passed the English exam with flying colors.（多亏了她的努力，艾米以优异的成绩通过了英语考试。）\n- Despite the heavy rain, the students arrived at school on time.（尽管下着大雨，同学们还是按时到达了学校。）",
   "questions": [
     {
       "id": 1,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "If it rains tomorrow, we ____ at home and watch TV.",
+      "question": "My sister was born _____ May 15th, 2018.",
       "options": {
-        "A": "stayed",
-        "B": "will stay",
-        "C": "would stay",
-        "D": "stay"
+        "A": "in",
+        "B": "at",
+        "C": "on",
+        "D": "for"
       },
-      "answer": "B",
-      "explanation": "考查真实条件句的“主将从现”原则。If 引导的条件状语从句用一般现在时（rains），主句用一般将来时（will stay）。"
+      "answer": "C",
+      "explanation": "考查时间介词。在具体的某一天或具体日期的前面，介词要用 on。"
     },
     {
       "id": 2,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "If you heat ice, it ____ into water.",
+      "question": "Our class usually starts _____ 8:00 a.m. every weekday morning.",
       "options": {
-        "A": "turning",
-        "B": "turned",
-        "C": "turns",
-        "D": "will turn"
+        "A": "at",
+        "B": "in",
+        "C": "on",
+        "D": "to"
       },
-      "answer": "C",
-      "explanation": "考查零级条件句（Zero Conditional）。表示客观真理或科学事实时，从句和主句都用一般现在时（turns）。"
+      "answer": "A",
+      "explanation": "考查时间介词。表示在具体的时间点（时刻）前，介词要用 at。"
     },
     {
       "id": 3,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I will call you as soon as possible if I ____ free this afternoon.",
+      "question": "Look! The lazy cat is sleeping _____ the table because it is cool there.",
       "options": {
-        "A": "will be",
-        "B": "was",
-        "C": "had been",
-        "D": "am"
+        "A": "on",
+        "B": "under",
+        "C": "above",
+        "D": "over"
       },
-      "answer": "D",
-      "explanation": "考查条件状语从句“主将从现”。主句是一般将来时（will call），if 从句表示将来的情况时须使用一般现在时（am）。"
+      "answer": "B",
+      "explanation": "考查方位介词。根据语境“因为那里凉快”，猫咪是在桌子“下面”，故选 under。"
     },
     {
       "id": 4,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "If she ____ hard every day, she will pass the final exam easily.",
+      "question": "Lily is very helpful and she is good _____ playing the piano.",
       "options": {
-        "A": "studies",
-        "B": "studied",
-        "C": "study",
-        "D": "will study"
+        "A": "in",
+        "B": "for",
+        "C": "with",
+        "D": "at"
       },
-      "answer": "A",
-      "explanation": "考查真实条件句的动词变化。If 从句主语是第三人称单数 she，在“主将从现”规则下用一般现在时单三形式 studies。"
+      "answer": "D",
+      "explanation": "考查形容词与介词的固定搭配。be good at 意为“擅长做某事”，后接动名词。"
     },
     {
       "id": 5,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "What will you do if you ____ a grand prize in the school lucky draw?",
+      "question": "It snows a lot in northern China _____ winter.",
       "options": {
-        "A": "won",
-        "B": "win",
-        "C": "had won",
-        "D": "winning"
+        "A": "in",
+        "B": "on",
+        "C": "at",
+        "D": "by"
       },
-      "answer": "B",
-      "explanation": "考查真实条件句的特殊疑问句。主句用一般将来时 What will you do，if 从句使用一般现在时 win。"
+      "answer": "A",
+      "explanation": "考查时间介词。在季节（如 winter, summer）、月份和年份前，介词要用 in。"
     },
     {
       "id": 6,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "If I ____ a bird, I would fly high in the blue sky.",
+      "question": "The new bookstore is situated _____ the bank and the sweet shop.",
       "options": {
-        "A": "am",
-        "B": "will be",
-        "C": "were",
-        "D": "had been"
+        "A": "among",
+        "B": "next",
+        "C": "between",
+        "D": "opposite"
       },
       "answer": "C",
-      "explanation": "考查基础虚拟语气（与现在事实相反）。在虚拟语气中表示与现在事实相反假设时，无论主语是谁，be 动词统一用 were。"
+      "explanation": "考查介词搭配。between...and... 意为“在……和……之间”，用于两者之间。"
     },
     {
       "id": 7,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "If he had more free time, he ____ us with our science project.",
+      "question": "The brave swimmer dived _____ the deep water to save the little dog.",
       "options": {
-        "A": "helps",
-        "B": "will help",
-        "C": "helped",
-        "D": "would help"
+        "A": "onto",
+        "B": "into",
+        "C": "out of",
+        "D": "across"
       },
-      "answer": "D",
-      "explanation": "考查基础虚拟语气。If 从句用了过去时 had（表示与现在相反的假设），主句对应的结构是 would + 动词原形（would help）。"
+      "answer": "B",
+      "explanation": "考查方向介词。into 强调从外面向内部的动作变化，意为“跳入/钻进水里”。"
     },
     {
       "id": 8,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I wish I ____ how to swim as fast as a dolphin!",
+      "question": "Please turn off your mobile phones and listen _____ the guide carefully.",
       "options": {
-        "A": "know",
-        "B": "knew",
-        "C": "will know",
-        "D": "had known"
+        "A": "for",
+        "B": "with",
+        "C": "at",
+        "D": "to"
       },
-      "answer": "B",
-      "explanation": "考查 wish 引导的虚拟语气。表示与现在事实相反的愿望，wish 后的宾语从句谓语动词用一般过去时 knew。"
+      "answer": "D",
+      "explanation": "考查动词与介词搭配。listen to 是固定短语，意为“倾听……”。"
     },
     {
       "id": 9,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Don't worry! If you ask him politely, he ____ you immediately.",
+      "question": "Tom spent half an hour looking _____ his lost schoolbag in the playground.",
       "options": {
-        "A": "helped",
-        "B": "will help",
-        "C": "would help",
-        "D": "helps"
+        "A": "for",
+        "B": "after",
+        "C": "at",
+        "D": "up"
       },
-      "answer": "B",
-      "explanation": "考查真实条件句“主将从现”。If 从句用一般现在时 ask，主句用一般将来时 will help。"
+      "answer": "A",
+      "explanation": "考查动词短语。look for 意为“寻找”；look after 是照顾；look at 是看；look up 是查阅。"
     },
     {
       "id": 10,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "If the sun comes out, we ____ to the seaside for lunch.",
+      "question": "We have a science project presentation _____ Friday morning.",
       "options": {
-        "A": "went",
-        "B": "go",
-        "C": "would go",
-        "D": "will go"
+        "A": "in",
+        "B": "on",
+        "C": "at",
+        "D": "from"
       },
-      "answer": "D",
-      "explanation": "考查真实条件句。从句 comes out 是一般现在时，主句用一般将来时 will go。"
+      "answer": "B",
+      "explanation": "考查时间介词易错点。虽然“在早上”用 in the morning，但若有具体星期或日期修饰（Friday morning），则必须用 on。"
     },
     {
       "id": 11,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "If I were in your position, I ____ that silly mistake again.",
+      "question": "There is a beautiful small garden _____ our house where we play every afternoon.",
       "options": {
-        "A": "won't make",
-        "B": "don't make",
-        "C": "wouldn't make",
-        "D": "hadn't made"
+        "A": "behind of",
+        "B": "between",
+        "C": "in front of",
+        "D": "next"
       },
       "answer": "C",
-      "explanation": "考查虚拟语气给出建议的经典结构“If I were you/in your position”。主句需使用 wouldn't + 动词原形（wouldn't make）。"
+      "explanation": "考查方位介词短语。in front of 意为“在……的前面”；A选项表达有误（应无of或为behind）。"
     },
     {
       "id": 12,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "Unless it ____, we will hold the sports day on the playground tomorrow.",
+      "question": "Jack's parents were extremely proud _____ his excellent exam results.",
       "options": {
-        "A": "rains",
-        "B": "won't rain",
-        "C": "doesn't rain",
-        "D": "rained"
+        "A": "with",
+        "B": "for",
+        "C": "about",
+        "D": "of"
       },
-      "answer": "A",
-      "explanation": "考查连词 unless（除非/如果不）引导的条件状语从句。Unless 本身包含否定，同样遵循“主将从现”，用一般现在时肯定形式 rains。"
+      "answer": "D",
+      "explanation": "考查固定搭配。be proud of 意为“以……为骄傲/自豪”。"
     },
     {
       "id": 13,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "If you mix yellow and blue paints together, you ____ green.",
+      "question": "My father goes to his office _____ subway every day to avoid traffic jams.",
       "options": {
-        "A": "got",
-        "B": "will get",
-        "C": "get",
-        "D": "would get"
+        "A": "by",
+        "B": "on",
+        "C": "in",
+        "D": "with"
       },
-      "answer": "C",
-      "explanation": "考查零级条件句（表示常识/规律）。混合颜料是客观事实，主从句均用一般现在时（mix ... get）。"
+      "answer": "A",
+      "explanation": "考查交通方式介词。by + 交通工具名称（单数无冠词），表示“乘坐……”。"
     },
     {
       "id": 14,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "I wish today ____ Sunday so we could stay in bed longer!",
+      "question": "Let's wait _____ the bus under the shelter because it's raining hard.",
       "options": {
-        "A": "is",
-        "B": "will be",
-        "C": "had been",
-        "D": "were"
+        "A": "to",
+        "B": "with",
+        "C": "for",
+        "D": "at"
       },
-      "answer": "D",
-      "explanation": "考查 wish 宾语从句表示对现在的虚拟。与现在事实相反（今天并不是周日），be 动词使用 were。"
+      "answer": "C",
+      "explanation": "考查固定搭配。wait for 意为“等待……”。"
     },
     {
       "id": 15,
       "level": "Primary (P4-P6)",
       "type": "multiple_choice",
-      "question": "If Tom ____ his house key, he won't be able to get into his room.",
+      "question": "The tourists arrived _____ the railway station just in time for their train.",
       "options": {
-        "A": "loses",
-        "B": "lost",
-        "C": "will lose",
-        "D": "had lost"
+        "A": "in",
+        "B": "at",
+        "C": "to",
+        "D": "on"
       },
-      "answer": "A",
-      "explanation": "考查真实条件句“主将从现”。主句 won't be 表将来，If 从句使用一般现在时单三形式 loses。"
+      "answer": "B",
+      "explanation": "考查动词搭配。arrive at 用于小地点（如车站、机场）；arrive in 用于大地点（如国家、城市）。"
     },
     {
       "id": 16,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "If I ____ about the traffic jam earlier, I would have taken the subway instead.",
+      "question": "_____ the unexpectedly bad weather conditions, the rescue operation continued overnight.",
       "options": {
-        "A": "knew",
-        "B": "had known",
-        "C": "know",
-        "D": "would know"
+        "A": "Although",
+        "B": "Even though",
+        "C": "In spite",
+        "D": "Despite"
       },
-      "answer": "B",
-      "explanation": "考查虚拟语气（与过去事实相反）。主句为 would have taken，If 从句需使用过去完成时 had known。"
+      "answer": "D",
+      "explanation": "考查让步介词。Despite 为介词，后接名词短语；In spite 后面缺少 of（应为 in spite of）；Although/Even though 为从属连词，后需跟句子。"
     },
     {
       "id": 17,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "If you had listened to the teacher carefully yesterday, you ____ the question now.",
+      "question": "_____ overall exam results, the school has achieved a remarkable improvement this year.",
       "options": {
-        "A": "can answer",
-        "B": "could have answered",
-        "C": "answer",
-        "D": "could answer"
+        "A": "In terms of",
+        "B": "In place of",
+        "C": "By way of",
+        "D": "On behalf of"
       },
-      "answer": "D",
-      "explanation": "考查错综时间条件句（混合虚拟）。If 从句是对过去的假设（had listened），而主句带有时间状语 now（对现在的假设），因此主句用 could + 动词原形（could answer）。"
+      "answer": "A",
+      "explanation": "考查复合介词短语辨析。In terms of 意为“就……而言/在……方面”；In place of 代替；By way of 经由；On behalf of 代表。"
     },
     {
       "id": 18,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Had it not been for your timely help, we ____ the experiment on time.",
+      "question": "Heavy snowstorms prevented the medical team _____ reaching the remote mountainous area.",
       "options": {
-        "A": "wouldn't have finished",
-        "B": "couldn't finish",
-        "C": "won't finish",
-        "D": "haven't finished"
+        "A": "to",
+        "B": "against",
+        "C": "from",
+        "D": "with"
       },
-      "answer": "A",
-      "explanation": "考查虚拟条件句的倒装结构。“Had it not been for...” 相当于 “If it had not been for...”（要不是因为……），主句用 wouldn't have finished。"
+      "answer": "C",
+      "explanation": "考查动词短语。prevent sb./sth. from doing sth. 意为“阻止/防止……做某事”。"
     },
     {
       "id": 19,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The doctor strongly recommended that the patient ____ a comprehensive medical examination.",
+      "question": "The principal warmly congratulated the students _____ winning the first prize in the national robotics contest.",
       "options": {
-        "A": "undergoes",
-        "B": "underwent",
-        "C": "undergo",
-        "D": "will undergo"
+        "A": "for",
+        "B": "on",
+        "C": "with",
+        "D": "at"
       },
-      "answer": "C",
-      "explanation": "考查推荐/建议类动词后的名词性从句虚拟语气。recommend 后接 that 从句，谓语动词用 (should) + 动词原形，此处省略了 should，直接用 undergo。"
+      "answer": "B",
+      "explanation": "考查动词搭配。congratulate sb. on (doing) sth. 意为“就某事向某人祝贺”。"
     },
     {
       "id": 20,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "I wish I ____ so much money on non-essential online shopping last week.",
+      "question": "The international flights were canceled _____ the sudden strike by airport staff.",
       "options": {
-        "A": "didn't spend",
-        "B": "wouldn't spend",
-        "C": "haven't spent",
-        "D": "hadn't spent"
+        "A": "due to",
+        "B": "because",
+        "C": "thanks for",
+        "D": "as for"
       },
-      "answer": "D",
-      "explanation": "考查 wish 引导的虚拟语气（与过去事实相反）。由时间状语 last week 可知是对过去的遗憾，从句用过去完成时 hadn't spent。"
+      "answer": "A",
+      "explanation": "考查原因介词短语。due to 意为“由于/因为”，后接名词短语；because 是连词，后跟句子；thanks for 表示“因……而感谢”。"
     },
     {
       "id": 21,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Should any unexpected technical problems ____ during the test, please notify the supervisor.",
+      "question": "Many teenagers tend to become addicted _____ online gaming if they lack proper guidance.",
       "options": {
-        "A": "arise",
-        "B": "arose",
-        "C": "had arisen",
-        "D": "will arise"
+        "A": "with",
+        "B": "for",
+        "C": "in",
+        "D": "to"
       },
-      "answer": "A",
-      "explanation": "考查条件句倒装（省略 if）。Should + 主语 + 动词原形 表示对将来情况的假设（相当于 If any problems should arise...），故选动词原形 arise。"
+      "answer": "D",
+      "explanation": "考查形容词固定搭配。be/become addicted to 意为“对……沉迷/上瘾”，其中的 to 为介词。"
     },
     {
       "id": 22,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Look at him! He talks as if he ____ everything about quantum physics, but in fact he knows little.",
+      "question": "The company expanded its market share rapidement, but unfortunately _____ the environment.",
       "options": {
-        "A": "knows",
-        "B": "would know",
-        "C": "knew",
-        "D": "had known"
+        "A": "in favor of",
+        "B": "in view of",
+        "C": "at the expense of",
+        "D": "with the help of"
       },
       "answer": "C",
-      "explanation": "考查 as if 引导的状语从句虚拟语气。根据实际情况“but in fact he knows little”可知其说法与当前事实不符，对现在的虚拟用一般过去时 knew。"
+      "explanation": "考查复合介词短语。at the expense of 意为“以……为代价”；in favor of 支持；in view of 鉴于/考虑到。"
     },
     {
       "id": 23,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "It is high time that we ____ effective measures to reduce plastic pollution in ocean environments.",
+      "question": "This is the ancient laboratory _____ famous scientists conducted groundbreaking experiments in the 19th century.",
       "options": {
-        "A": "take",
-        "B": "took",
-        "C": "have taken",
-        "D": "will take"
+        "A": "which",
+        "B": "in which",
+        "C": "at which",
+        "D": "that"
       },
       "answer": "B",
-      "explanation": "考查经典句型 “It is high time that...”。从句谓语动词通常用一般过去时 took（或 should + 动词原形，should 不可省略）。"
+      "explanation": "考查定语从句中的介词。先行词是 lab，在从句中作地点状语，表示“在实验室里”，故用介词 in + relative pronoun = in which。"
     },
     {
       "id": 24,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "____ you need any further assistance with your application, do not hesitate to contact our team.",
+      "question": "The engineering team successfully lifted the heavy beam _____ a hydraulic crane.",
       "options": {
-        "A": "Were",
-        "B": "Had",
-        "C": "Should",
-        "D": "Would"
+        "A": "by means of",
+        "B": "in spite of",
+        "C": "in front of",
+        "D": "for the purpose of"
       },
-      "answer": "C",
-      "explanation": "考查倒装条件句。“Should you need...” 是 “If you should need...” 的省略 if 倒装形式，常用于正式信函表示假设。"
+      "answer": "A",
+      "explanation": "考查介词短语辨析。by means of 意为“借助/通过……手段（工具）”；in spite of 尽管；for the purpose of 为了……目的。"
     },
     {
       "id": 25,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Without electric power, modern city society ____ completely motionless within hours.",
+      "question": "The suspect was officially charged _____ stealing confidential documents from the tech firm.",
       "options": {
-        "A": "comes",
-        "B": "had come",
-        "C": "will come",
-        "D": "would come"
+        "A": "for",
+        "B": "of",
+        "C": "about",
+        "D": "with"
       },
       "answer": "D",
-      "explanation": "考查含蓄虚拟语气。介词短语 without electric power（如果没有电力）替代了条件从句，表达对现在/一般情况的假设，主句用 would + 动词原形（would come）。"
+      "explanation": "考查动词搭配辨析。charge sb. with sth. 意为“控告/起诉某人犯某罪”；注：accuse sb. of sth. 才是用 of。"
     },
     {
       "id": 26,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "If the firefighter ____ into the burning house without hesitation, the boy would not be alive today.",
+      "question": "_____ blaming others for the failure, we should analyze the root cause together.",
       "options": {
-        "A": "had not rushed",
-        "B": "didn't rush",
-        "C": "wasn't rushing",
-        "D": "has not rushed"
+        "A": "Apart from",
+        "B": "As for",
+        "C": "Instead of",
+        "D": "According to"
       },
-      "answer": "A",
-      "explanation": "考查错综时间条件句。If 从句是对过去的假设（消防员当时冲进火场），用过去完成时 had not rushed；主句是对现在的假设（男孩今天还活着），用 would not be alive today。"
+      "answer": "C",
+      "explanation": "考查介词短语。instead of 意为“代替/而不是”，后接动名词结构表示排除该行为。"
     },
     {
       "id": 27,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "The teacher demanded that all assignments ____ handed in before 5:00 PM today.",
+      "question": "Deeply absorbed _____ his research work, Professor Davis lost all track of time.",
       "options": {
-        "A": "is",
-        "B": "was",
-        "C": "be",
-        "D": "will be"
+        "A": "with",
+        "B": "in",
+        "C": "to",
+        "D": "at"
       },
-      "answer": "C",
-      "explanation": "考查 demand 后宾语从句的虚拟语气。结构为 demand that + 主语 + (should) be + 过去分词，此处省略了 should，直接用原形 be。"
+      "answer": "B",
+      "explanation": "考查固定搭配。be absorbed in... 意为“全神贯注于/沉溺于……”，此句为过去分词短语作状语。"
     },
     {
       "id": 28,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "But for his encouragement, I ____ up trying to solve the challenging physics problem.",
+      "question": "When confronted with such an unexpected question during the interview, the applicant was completely _____ a loss.",
       "options": {
-        "A": "would give",
-        "B": "will give",
-        "C": "gave",
-        "D": "would have given"
+        "A": "at",
+        "B": "in",
+        "C": "for",
+        "D": "with"
       },
-      "answer": "D",
-      "explanation": "考查含蓄虚拟语气。“But for”（要不是因为）相当于 if it had not been for，表示对过去事实的虚拟假设，主句用 would have + 过去分词（would have given）。"
+      "answer": "A",
+      "explanation": "考查介词成语搭配。at a loss 意为“不知所措/茫然无措”。"
     },
     {
       "id": 29,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "Were I ____ the team captain, I would organize weekly interactive sports for everyone.",
+      "question": "Fresh organic vegetables can serve as a healthy substitute _____ processed snacks.",
       "options": {
-        "A": "to be",
-        "B": "be",
-        "C": "being",
-        "D": "been"
+        "A": "to",
+        "B": "with",
+        "C": "of",
+        "D": "for"
       },
-      "answer": "A",
-      "explanation": "考查倒装条件句（对将来的虚拟假设）。“Were I to be...” 相当于 “If I were to be...”，用 were to do 表示对将来极小可能情况的推测。"
+      "answer": "D",
+      "explanation": "考查名词固定搭配。a substitute for... 意为“……的替代品”。"
     },
     {
       "id": 30,
       "level": "Secondary (Form 1-5)",
       "type": "multiple_choice",
-      "question": "If only I ____ the precious opportunity to study abroad when I was younger!",
+      "question": "Students must conduct the chemistry experiment _____ the strict supervision of their lab instructor.",
       "options": {
-        "A": "have",
-        "B": "had had",
-        "C": "had",
-        "D": "would have"
+        "A": "with",
+        "B": "in",
+        "C": "under",
+        "D": "by"
       },
-      "answer": "B",
-      "explanation": "考查 if only（要是……就好了）引导的虚拟语气。根据从句时间概念 when I was younger 可知是对过去的遗憾，谓语用过去完成时 had had。"
+      "answer": "C",
+      "explanation": "考查固定介词短语。under the supervision of... 意为“在……的监督/指导之下”。"
     }
   ]
 }
